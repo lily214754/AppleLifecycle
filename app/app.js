@@ -103,6 +103,14 @@ app.use('/api', protocolRoutes);
 
 app.use('/api/stage', naturalRoutes);
 
+// AppleMind, the KB answer model: the /ask page and a forwarding proxy to the Mac that runs it
+// (see routes/applemindRoutes.js for why it cannot run here).
+app.use('/api/applemind', require('./routes/applemindRoutes'));
+app.get('/ask', (req, res) => {
+    res.setHeader('Cache-Control', 'no-cache');
+    res.sendFile(path.join(__dirname, 'templates', 'ask.html'));
+});
+
 // Keyword search over the portal's own cards and measurements (the sidebar box).
 const { searchPortal, warmSearchIndex } = require('./models/portalSearch');
 app.get('/api/search', async (req, res) => {

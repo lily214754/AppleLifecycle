@@ -1,0 +1,11 @@
+services:
+  answer-server:
+    build: .
+    env_file: .env
+    ports:
+      - "127.0.0.1:8781:8781"   # only this computer; the portal reaches it through the tunnel
+    volumes:
+      - kb:/kb                  # the downloaded KB is kept here between restarts
+    restart: unless-stopped
+volumes:
+  kb:

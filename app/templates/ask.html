@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ask a question · Digital Apple Tree Life Cycle</title>
+<style>
+  :root { --green:#2e7d32; --green-l:#e8f5e9; --ink:#2d2d2d; --mute:#666; --line:#dde3dd; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#f8f9fa; color:var(--ink); font-family:Arial, sans-serif; line-height:1.5; }
+  header { position:sticky; top:0; z-index:10; background:#fff; box-shadow:0 4px 6px rgba(0,0,0,.1);
+           display:flex; align-items:center; gap:1rem; padding:.8rem 1.2rem; }
+  header h1 { margin:0; font-size:1.25rem; color:var(--green); flex:1; }
+  header a { color:var(--green); text-decoration:none; font-size:.95rem; }
+  main { max-width:900px; margin:1.5rem auto 4rem; padding:0 1rem; }
+  .intro { color:var(--mute); margin:0 0 1rem; }
+  .box { background:#fff; border:1px solid var(--line); border-radius:10px; padding:1rem 1.2rem; margin-bottom:1rem; }
+  label { font-size:.85rem; color:var(--mute); display:block; margin-bottom:.25rem; }
+  input, textarea { width:100%; font:inherit; font-size:16px; padding:.6rem .7rem; border:1px solid #ccc; border-radius:8px; }
+  textarea { min-height:84px; resize:vertical; }
+  .row { display:flex; gap:.7rem; flex-wrap:wrap; }
+  .row > div { flex:1 1 180px; }
+  button { font:inherit; background:var(--green); color:#fff; border:0; border-radius:8px; padding:.6rem 1.2rem; cursor:pointer; }
+  button.ghost { background:#fff; color:var(--green); border:1px solid var(--green); }
+  button:disabled { opacity:.5; cursor:default; }
+  .actions { display:flex; gap:.6rem; align-items:center; margin-top:.7rem; flex-wrap:wrap; }
+  .status { color:var(--mute); font-size:.9rem; }
+  .err { color:#b3261e; }
+  .examples button { background:var(--green-l); color:var(--green); padding:.35rem .7rem; font-size:.85rem; margin:.2rem .3rem .2rem 0; }
+  .turn { border-left:4px solid var(--green); }
+  .q { font-weight:bold; margin-bottom:.6rem; }
+  .answer { white-space:pre-wrap; }
+  sup.cite { color:var(--green); cursor:pointer; font-weight:bold; padding:0 1px; }
+  sup.cite:hover, sup.cite.on { background:var(--green-l); }
+  .badge { display:inline-block; font-size:.78rem; background:#f1f3f1; border-radius:999px; padding:.1rem .6rem; margin:.4rem .3rem 0 0; color:var(--mute); }
+  .badge.wait { background:#fff4e5; color:#8a5300; }
+  details.sources { margin-top:.8rem; }
+  details.sources summary { cursor:pointer; color:var(--green); }
+  .src { border-top:1px solid var(--line); padding:.55rem 0; font-size:.9rem; }
+  .src.on { background:var(--green-l); }
+  .src .n { font-weight:bold; color:var(--green); margin-right:.3rem; }
+  .src .meta { color:var(--mute); font-size:.82rem; }
+  .note { font-size:.8rem; color:var(--mute); margin-top:1.5rem; }
+  .hidden { display:none; }
+  html.embed header h1, html.embed header a:not(#logout):not(#settingsLink) { display:none; }
+  html.embed header { position:static; box-shadow:none; justify-content:flex-end; padding:.3rem 1rem; background:transparent; }
+  html.embed main { margin-top:.5rem; }
+</style>
+<script>if (/[?&]embed=1/.test(location.search)) document.documentElement.classList.add('embed');</script>
+</head>
+<body>
+<header>
+  <h1>Ask a question</h1>
+  <a href="/">Home</a>
+  <a href="/tree_lifecycle?env=orchard">Orchard lifecycle</a>
+  <a href="#" id="settingsLink">Settings</a>
+  <a href="#" id="logout" class="hidden">Sign out</a>
+</header>
+<main>
+  <p class="intro">Answers apple-orchard questions from our apple knowledge base. Every sentence of an answer
+    is linked to the source passage it was written from; click a green <sup class="cite">[n]</sup> to see it.</p>
+
+  <div class="box hidden" id="settingsBox">
+    <form id="settingsForm">
+      <label for="serverUrl">Answer server address (leave empty to use the shared server)</label>
+      <input id="serverUrl" placeholder="https://xxxx.trycloudflare.com" autocomplete="off">
+      <div class="row" style="margin-top:.7rem">
+        <div><label for="provider">Answer model</label>
+          <select id="provider" style="width:100%;font:inherit;font-size:15px;padding:.55rem;border:1px solid #ccc;border-radius:8px;background:#fff">
+            <option value="">Server default</option><option value="openai">OpenAI (GPT)</option><option value="anthropic">Anthropic (Claude)</option>
+          </select></div>
+        <div><label for="modelName">Model name</label><input id="modelName" placeholder="e.g. gpt-5-mini or claude-opus-5-5" autocomplete="off"></div>
+      </div>
+      <label for="openaiKey" style="margin-top:.7rem">OpenAI API key (needed to search the knowledge base with your own key)</label>
+      <input id="openaiKey" type="password" placeholder="sk-…" autocomplete="off">
+      <label for="anthropicKey" style="margin-top:.7rem">Anthropic API key (only if the answer model is Claude)</label>
+      <input id="anthropicKey" type="password" placeholder="sk-ant-…" autocomplete="off">
+      <div class="actions"><button type="submit">Save</button><button type="button" class="ghost" id="settingsClose">Close</button>
+        <button type="button" class="ghost" id="clearKeys">Forget my keys</button>
+        <span class="status" id="settingsStatus"></span></div>
+      <p class="status" style="margin:.5rem 0 0">Running your own answer server? Paste the address it prints. Keys and settings are kept only in this browser and sent only with your own questions, to the answer server you use.</p>
+    </form>
+  </div>
+
+  <div class="box hidden" id="loginBox">
+    <form id="loginForm">
+      <div class="row">
+        <div><label for="user">Username</label><input id="user" autocomplete="username" required></div>
+        <div><label for="pass">Password</label><input id="pass" type="password" autocomplete="current-password" required></div>
+      </div>
+      <div class="actions"><button type="submit">Sign in</button><span class="status" id="loginStatus"></span></div>
+    </form>
+  </div>
+
+  <div id="askArea" class="hidden">
+    <div id="thread"></div>
+    <div class="box">
+      <form id="askForm">
+        <label for="question" id="qLabel">Your question</label>
+        <textarea id="question" placeholder="Type your question, or pick one below" required></textarea>
+        <label for="qset" style="margin-top:.6rem">Or pick one from our question set (answered instantly from saved answers)</label>
+        <select id="qset" style="width:100%;font:inherit;font-size:15px;padding:.5rem;border:1px solid #ccc;border-radius:8px;background:#fff">
+          <option value="">— choose a question —</option>
+        </select>
+        <div class="actions">
+          <button type="submit" id="askBtn">Ask</button>
+          <button type="button" class="ghost hidden" id="stopBtn">Stop</button>
+          <button type="button" class="ghost hidden" id="newBtn">New conversation</button>
+          <span class="status" id="askStatus"></span>
+        </div>
+      </form>
+    </div>
+  </div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => (s == null ? '' : String(s)).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let AUTH = sessionStorage.getItem('applemindAuth') || '';
+(() => {   // ?answer_server=… from the link the Docker answer server prints: remember it in this browser
+  const v = (new URLSearchParams(location.search).get('answer_server') || '').trim().replace(/\/+$/, '').toLowerCase();
+  if (/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(v)) localStorage.setItem('answerServer', v);
+})();
+let CONV = null, RID = null, busy = false, turnNo = 0;
+
+// Leading spaces are keep-alive padding from the server; JSON.parse tolerates them, but a tunnel
+// error page is not JSON, so parse defensively and report it.
+async function call(path, body) {
+  const headers = { 'content-type': 'application/json', 'x-applemind-auth': AUTH };
+  const own = localStorage.getItem('answerServer') || '';
+  if (own) headers['x-answer-server'] = own;
+  for (const [k, h] of [['openaiKey', 'x-openai-key'], ['anthropicKey', 'x-anthropic-key'],
+                        ['answerProvider', 'x-answer-provider'], ['answerModel', 'x-answer-model']]) {
+    const v = localStorage.getItem(k); if (v) headers[h] = v;
+  }
+  if (RID) headers['x-request-id'] = RID;
+  const r = await fetch('/api/applemind/' + path, body === undefined
+      ? { headers } : { method: 'POST', headers, body: JSON.stringify(body) });
+  const text = await r.text();
+  let x;
+  try { x = JSON.parse(text); } catch (e) { x = { error: 'The answer server returned an unexpected reply (' + r.status + ').' }; }
+  const status = x && x._status ? x._status : r.status;
+  return { status, x };
+}
+
+function showAsk() { $('loginBox').classList.add('hidden'); $('askArea').classList.remove('hidden'); $('logout').classList.remove('hidden'); }
+function showLogin(msg) {
+  $('askArea').classList.add('hidden'); $('loginBox').classList.remove('hidden'); $('logout').classList.add('hidden');
+  $('loginStatus').innerHTML = msg ? '<span class="err">' + esc(msg) + '</span>' : '';
+}
+
+$('loginForm').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  AUTH = btoa(unescape(encodeURIComponent($('user').value + ':' + $('pass').value)));
+  $('loginStatus').textContent = 'Checking…';
+  try {
+    const { status, x } = await call('health');
+    if (status === 200) { sessionStorage.setItem('applemindAuth', AUTH); showAsk(); return; }
+    showLogin(status === 401 ? 'Wrong username or password.' : (x.error || 'The answer server is not available.'));
+  } catch (e) { showLogin('The answer server is not available.'); }
+});
+$('logout').addEventListener('click', (ev) => { ev.preventDefault(); sessionStorage.removeItem('applemindAuth'); AUTH = ''; showLogin(); });
+fetch('/question-set.json').then(r => r.json()).then(list => {
+  const sel = $('qset');
+  list.forEach((x, i) => { const o = document.createElement('option'); o.value = x.q; o.textContent = (i + 1) + '. ' + x.q; sel.appendChild(o); });
+}).catch(() => {});
+let SAVED = {}, LIVE = false, LIVE_ONCE = false;
+fetch('/saved-answers/index.json').then(r => r.json()).then(x => { SAVED = x || {}; }).catch(() => {});
+async function showSaved(qid, question) {
+  const tid = ++turnNo;
+  const turn = document.createElement('div'); turn.className = 'box turn'; turn.id = 't' + tid;
+  turn.innerHTML = '<div class="q">' + esc(question) + '</div><div class="status">Loading the saved answer…</div>';
+  $('thread').appendChild(turn);
+  try {
+    const x = await (await fetch('/saved-answers/' + encodeURIComponent(qid) + '.json')).json();
+    renderTurn(tid, question, x.answer, x.answer_claims, x.selected,
+      '<span class="badge">Saved answer · ' + esc(x.system) + ' · answered ' + esc(x.answered) + '</span>' +
+      '<span class="badge">' + (x.answer_claims || []).length + ' sentences linked to sources</span>' +
+      '' +
+      (LIVE ? '<p><button type="button" class="ghost liveagain">Ask it live instead</button></p>' : ''));
+    const b = turn.querySelector('.liveagain');
+    if (b) b.addEventListener('click', () => { LIVE_ONCE = true; $('question').value = question; $('askForm').requestSubmit(); });
+  } catch (e) { turn.innerHTML += '<p class="err">The saved answer could not be loaded.</p>'; }
+}
+$('qset').addEventListener('change', (ev) => { if (ev.target.value) { $('question').value = ev.target.value; $('question').focus(); } });
+$('newBtn').addEventListener('click', () => { CONV = null; $('thread').innerHTML = ''; $('newBtn').classList.add('hidden'); $('qLabel').textContent = 'Your question'; });
+$('stopBtn').addEventListener('click', async () => {
+  if (!RID) return;
+  try { await call('cancel', { rid: RID }); } catch (e) {}
+  $('askStatus').textContent = 'Stopped.';
+});
+
+// ---- citations: the same rules as the AppleMind page -------------------------------------
+// Numbers follow first appearance in answer_claims; a marker goes at the end of each attributed
+// sentence found in the answer text. A sentence that cannot be found is counted, not hidden.
+function citeMap(claims) {
+  const num = {}; let n = 0;
+  (claims || []).forEach(c => (c.supporting_evidence_ids || []).forEach(id => { if (id && !(id in num)) num[id] = ++n; }));
+  return num;
+}
+function annotate(text, claims, num, tid) {
+  text = text == null ? '' : String(text);
+  const marks = []; let cursor = 0, unanchored = 0;
+  (claims || []).forEach(c => {
+    const s = (c.sentence || '').trim(); if (!s) return;
+    let at = text.indexOf(s, cursor); if (at < 0) at = text.indexOf(s);
+    if (at < 0) { unanchored++; return; }
+    marks.push({ end: at + s.length, ids: (c.supporting_evidence_ids || []).filter(Boolean) });
+    cursor = at + s.length;
+  });
+  marks.sort((a, b) => a.end - b.end);
+  let html = '', prev = 0;
+  marks.forEach(m => {
+    html += esc(text.slice(prev, m.end));
+    html += m.ids.map(id => '<sup class="cite" data-t="' + tid + '" data-ev="' + esc(id) + '">[' + (num[id] || '?') + ']</sup>').join('');
+    prev = m.end;
+  });
+  return { html: html + esc(text.slice(prev)), unanchored };
+}
+function sourceLine(p) {
+  p = p || {}; const loc = p.source_locator || {};
+  const bits = [p.source_title || 'untitled source'];
+  if (p.year) bits.push(String(p.year));
+  if (loc.section) bits.push('section ' + loc.section);
+  if (loc.page != null) bits.push('p.' + loc.page);
+  return bits.map(esc).join(' · ');
+}
+function sourcesHTML(selected, num, tid) {
+  const byId = {};
+  (selected || []).forEach(e => { const v = e.evidence || {}; if (v.evidence_id) byId[v.evidence_id] = e; });
+  const ids = Object.keys(num).sort((a, b) => num[a] - num[b]);
+  if (!ids.length) return '';
+  return '<details class="sources" open><summary>Sources (' + ids.length + ')</summary>' + ids.map(id => {
+    const e = byId[id], v = (e || {}).evidence || {}, p = v.provenance || {}, cond = v.conditions || {};
+    if (!e) return '<div class="src" id="s' + tid + '-' + esc(id) + '"><span class="n">[' + num[id] + ']</span>' +
+                   '<span class="err">cited evidence not in the retrieved set (' + esc(id) + ')</span></div>';
+    const quote = v.verbatim || e.sentence || v.statement || '';
+    const url = p.url || p.source_url || '';
+    const meta = [cond.applicability_region || cond.region, (cond.cultivar || []).join(', '), (cond.stage_codes || []).join(', ')]
+                 .filter(Boolean).map(esc).join(' · ');
+    return '<div class="src" id="s' + tid + '-' + esc(id) + '"><span class="n">[' + num[id] + ']</span>' +
+      '“' + esc(quote) + '”<div class="meta">' + sourceLine(p) +
+      (url ? ' · <a href="' + esc(url) + '" target="_blank" rel="noopener">open source</a>' : '') +
+      (meta ? '<br>' + meta : '') + '</div></div>';
+  }).join('') + '</details>';
+}
+document.addEventListener('click', (ev) => {
+  const m = ev.target.closest && ev.target.closest('sup.cite');
+  if (!m || !m.dataset.ev) return;
+  document.querySelectorAll('.on').forEach(el => el.classList.remove('on'));
+  const box = document.getElementById('s' + m.dataset.t + '-' + m.dataset.ev);
+  if (!box) return;
+  m.classList.add('on'); box.classList.add('on');
+  box.closest('details').open = true;
+  box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+
+function renderTurn(tid, question, answer, claims, selected, state) {
+  const num = citeMap(claims);
+  const a = annotate(answer, claims, num, tid);
+  $('t' + tid).innerHTML = '<div class="q">' + esc(question) + '</div>' +
+    '<div class="answer">' + a.html + '</div>' + state +
+    (a.unanchored ? '<span class="badge">' + a.unanchored + ' attributed sentence(s) could not be marked</span>' : '') +
+    sourcesHTML(selected, num, tid);
+}
+
+$('askForm').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  if (busy) return;
+  const question = $('question').value.trim(); if (!question) return;
+  const forceLive = LIVE_ONCE; LIVE_ONCE = false;
+  if (!forceLive && !CONV) {
+    const qid = SAVED[question];
+    if (qid) { $('question').value = ''; return showSaved(qid, question); }
+  }
+  if (!LIVE) { $('askStatus').innerHTML = '<span class="err">Live answers are not available right now (the answer computer is off). Questions from the question set still have saved answers.</span>'; return; }
+  busy = true; $('askBtn').disabled = true; $('stopBtn').classList.remove('hidden');
+  RID = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random()).slice(0, 64);
+  const tid = ++turnNo, t0 = Date.now();
+  const turn = document.createElement('div'); turn.className = 'box turn'; turn.id = 't' + tid;
+  turn.innerHTML = '<div class="q">' + esc(question) + '</div><div class="status">Searching the knowledge base…</div>';
+  $('thread').appendChild(turn); $('question').value = '';
+  const tick = setInterval(() => { $('askStatus').textContent = ((Date.now() - t0) / 1000).toFixed(0) + ' s'; }, 500);
+  const done = (msg) => { clearInterval(tick); busy = false; RID = null; $('askBtn').disabled = false; $('stopBtn').classList.add('hidden'); $('askStatus').textContent = msg || ''; };
+  try {
+    // Phase 1: retrieval and an extractive draft (no model call), shown at once.
+    const r1 = await call('ask', { question, conversation_id: CONV });
+    if (r1.status === 401) { done(); sessionStorage.removeItem('applemindAuth'); turn.remove(); return showLogin('Please sign in again.'); }
+    if (r1.status !== 200) { turn.innerHTML += '<p class="err">' + esc(r1.x.error || ('Error ' + r1.status)) + '</p>'; return done(); }
+    const x = r1.x, selected = (x.retrieval || {}).selected || [];
+    if (x.conversation_id) { CONV = x.conversation_id; $('newBtn').classList.remove('hidden'); $('qLabel').textContent = 'Follow-up question'; }
+    renderTurn(tid, question, x.answer, x.answer_claims, selected,
+      '<span class="badge wait">Draft from the evidence · writing the full answer…</span>');
+    if (!x.write_token) return done();
+    // Phase 2: the written answer (~1 minute), about exactly the same evidence.
+    const r2 = await call('write', { write_token: x.write_token, conversation_id: x.conversation_id || null });
+    if (r2.status !== 200 || !r2.x.answer) {
+      renderTurn(tid, question, x.answer, x.answer_claims, selected,
+        '<span class="badge">Writing failed (' + esc(r2.x.error || r2.x.writer_error || r2.status) + '); the draft above stands</span>');
+      return done();
+    }
+    const v = r2.x.verification || {};
+    renderTurn(tid, question, r2.x.answer, r2.x.answer_claims, selected,
+      '<span class="badge">' + (r2.x.answer_claims || []).length + ' sentences linked to sources</span>' +
+      '<span class="badge">' + ((v.unsourced_sentences || []).length) + ' without a source</span>' +
+      '<span class="badge">' + ((Date.now() - t0) / 1000).toFixed(0) + ' s</span>' +
+      '');
+    done();
+  } catch (e) {
+    turn.innerHTML += '<p class="err">The answer server could not be reached.</p>';
+    done();
+  }
+});
+
+$('settingsLink').addEventListener('click', (ev) => { ev.preventDefault();
+  $('serverUrl').value = localStorage.getItem('answerServer') || ''; $('settingsStatus').textContent = '';
+  $('provider').value = localStorage.getItem('answerProvider') || '';
+  $('modelName').value = localStorage.getItem('answerModel') || '';
+  $('openaiKey').value = localStorage.getItem('openaiKey') || '';
+  $('anthropicKey').value = localStorage.getItem('anthropicKey') || '';
+  $('settingsBox').classList.toggle('hidden'); });
+$('settingsClose').addEventListener('click', () => $('settingsBox').classList.add('hidden'));
+$('clearKeys').addEventListener('click', () => {
+  ['openaiKey', 'anthropicKey', 'answerProvider', 'answerModel'].forEach(k => localStorage.removeItem(k));
+  $('openaiKey').value = ''; $('anthropicKey').value = ''; $('provider').value = ''; $('modelName').value = '';
+  $('settingsStatus').textContent = 'Keys removed from this browser.';
+});
+$('settingsForm').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const v = $('serverUrl').value.trim().replace(/\/+$/, '').toLowerCase();
+  if (v && !/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(v)) {
+    $('settingsStatus').innerHTML = '<span class="err">Use the address your server printed: https://xxxx.trycloudflare.com</span>'; return; }
+  if (v) localStorage.setItem('answerServer', v); else localStorage.removeItem('answerServer');
+  const model = $('modelName').value.trim();
+  if (model && !/^[A-Za-z0-9._:-]{1,64}$/.test(model)) { $('settingsStatus').innerHTML = '<span class="err">Model name: letters, digits and . _ : - only</span>'; return; }
+  for (const [k, val] of [['answerProvider', $('provider').value], ['answerModel', model],
+                          ['openaiKey', $('openaiKey').value.trim()], ['anthropicKey', $('anthropicKey').value.trim()]]) {
+    if (val) localStorage.setItem(k, val); else localStorage.removeItem(k);
+  }
+  $('settingsStatus').textContent = 'Checking…';
+  try {
+    const { status } = await call('health');
+    LIVE = status === 200;
+    $('settingsStatus').innerHTML = LIVE ? 'Connected' + (v ? ' to your server.' : ' to the shared server.')
+      : '<span class="err">Saved, but the server did not answer (' + status + '). Is it running?</span>';
+    if (status === 401) showLogin();
+  } catch (e) { LIVE = false; $('settingsStatus').innerHTML = '<span class="err">Saved, but the server could not be reached.</span>'; }
+});
+// No sign-in when the answer server is open; the login box is only shown if it asks for one.
+(async () => {
+  try {
+    const { status } = await call('health');
+    if (status === 200) { LIVE = true; showAsk(); if (!AUTH) $('logout').classList.add('hidden');
+      if (localStorage.getItem('answerServer')) $('askStatus').textContent = 'Connected to your own answer server.'; return; }
+    if (status === 401) { AUTH = ''; sessionStorage.removeItem('applemindAuth'); return showLogin(); }
+    offline();
+  } catch (e) { offline(); }
+  function offline() {
+    showAsk(); $('logout').classList.add('hidden');
+    $('askStatus').textContent = 'Live answers are off right now; questions from the question set show their saved answers.';
+  }
+})();
+</script>
+</body>
+</html>
