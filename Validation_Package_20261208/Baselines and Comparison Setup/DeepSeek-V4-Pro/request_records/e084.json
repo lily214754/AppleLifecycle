@@ -1,0 +1,18 @@
+{
+ "qid": "e084",
+ "question": "Does using a dwarfing apple rootstock necessarily produce small apples?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Does using a dwarfing apple rootstock necessarily produce small apples?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

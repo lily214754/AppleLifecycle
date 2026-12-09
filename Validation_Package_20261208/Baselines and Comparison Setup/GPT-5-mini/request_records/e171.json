@@ -1,0 +1,16 @@
+{
+ "qid": "e171",
+ "question": "Why can fire-blight outbreaks differ greatly among years and orchards?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why can fire-blight outbreaks differ greatly among years and orchards?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

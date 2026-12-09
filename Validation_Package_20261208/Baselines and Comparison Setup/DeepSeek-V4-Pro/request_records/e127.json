@@ -1,0 +1,18 @@
+{
+ "qid": "e127",
+ "question": "How does quince rust alter apple fruit near the calyx?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does quince rust alter apple fruit near the calyx?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

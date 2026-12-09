@@ -1,0 +1,16 @@
+{
+ "qid": "e125",
+ "question": "What distinguishes apple powdery mildew from fungal diseases that require wet leaves?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What distinguishes apple powdery mildew from fungal diseases that require wet leaves?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

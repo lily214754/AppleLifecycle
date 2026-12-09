@@ -1,0 +1,18 @@
+{
+ "qid": "e006",
+ "question": "How can necrotic leaf blotch on Golden Delicious be recognised from its leaf symptoms?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can necrotic leaf blotch on Golden Delicious be recognised from its leaf symptoms?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e113",
+ "question": "Can an apple cultivar labelled scab resistant later become susceptible?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can an apple cultivar labelled scab resistant later become susceptible?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

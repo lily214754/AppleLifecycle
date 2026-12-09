@@ -1,0 +1,16 @@
+{
+ "qid": "e191",
+ "question": "Why can two seedlings grown from the same apple differ from each other and from the parent tree?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why can two seedlings grown from the same apple differ from each other and from the parent tree?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

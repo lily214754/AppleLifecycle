@@ -1,0 +1,18 @@
+{
+ "qid": "e155",
+ "question": "How does Nectria canker produce a perennial target-like lesion on an apple tree?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does Nectria canker produce a perennial target-like lesion on an apple tree?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

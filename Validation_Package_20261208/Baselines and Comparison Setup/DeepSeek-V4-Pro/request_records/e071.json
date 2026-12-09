@@ -1,0 +1,18 @@
+{
+ "qid": "e071",
+ "question": "How can apple trees be incorporated into a multi-species windbreak?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can apple trees be incorporated into a multi-species windbreak?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

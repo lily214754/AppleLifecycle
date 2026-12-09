@@ -1,0 +1,16 @@
+{
+ "qid": "e221",
+ "question": "What is a stool bed in apple rootstock production?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What is a stool bed in apple rootstock production?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e229",
+ "question": "When in the season does bitter rot damage apples, and which other crops does the bitter rot fungus attack?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "When in the season does bitter rot damage apples, and which other crops does the bitter rot fungus attack?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

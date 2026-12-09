@@ -1,0 +1,16 @@
+{
+ "qid": "e083",
+ "question": "How can small and large apples of the same cultivar differ in eating quality and storage risk?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How can small and large apples of the same cultivar differ in eating quality and storage risk?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

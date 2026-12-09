@@ -1,0 +1,16 @@
+{
+ "qid": "e064",
+ "question": "What parts of an apple tree can show black pox symptoms?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What parts of an apple tree can show black pox symptoms?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

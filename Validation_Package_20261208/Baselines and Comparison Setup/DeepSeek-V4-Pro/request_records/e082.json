@@ -1,0 +1,18 @@
+{
+ "qid": "e082",
+ "question": "Do scab-resistant apple cultivars always eliminate the need for scab management?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Do scab-resistant apple cultivars always eliminate the need for scab management?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

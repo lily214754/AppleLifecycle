@@ -1,0 +1,18 @@
+{
+ "qid": "e148",
+ "question": "What disease can make apple shoots look scorched, and what sanitation precautions are described?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What disease can make apple shoots look scorched, and what sanitation precautions are described?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

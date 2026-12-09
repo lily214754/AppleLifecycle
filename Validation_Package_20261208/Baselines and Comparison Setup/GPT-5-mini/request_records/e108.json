@@ -1,0 +1,16 @@
+{
+ "qid": "e108",
+ "question": "What should be checked before planting apples in a small backyard?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What should be checked before planting apples in a small backyard?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

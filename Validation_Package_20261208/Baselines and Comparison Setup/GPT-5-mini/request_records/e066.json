@@ -1,0 +1,16 @@
+{
+ "qid": "e066",
+ "question": "How does frogeye leaf spot associated with apple black rot develop?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How does frogeye leaf spot associated with apple black rot develop?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

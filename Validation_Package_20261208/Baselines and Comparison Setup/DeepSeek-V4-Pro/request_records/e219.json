@@ -1,0 +1,18 @@
+{
+ "qid": "e219",
+ "question": "In apple propagation, what is meant by the rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In apple propagation, what is meant by the rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

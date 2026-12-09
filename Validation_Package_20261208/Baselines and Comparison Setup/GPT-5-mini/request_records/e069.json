@@ -1,0 +1,16 @@
+{
+ "qid": "e069",
+ "question": "What fruit signs help distinguish Brooks spot from cork spot or bitter pit?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What fruit signs help distinguish Brooks spot from cork spot or bitter pit?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

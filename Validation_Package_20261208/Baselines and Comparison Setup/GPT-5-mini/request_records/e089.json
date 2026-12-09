@@ -1,0 +1,16 @@
+{
+ "qid": "e089",
+ "question": "Why can some apple rootstock–scion combinations fail in strong wind?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why can some apple rootstock–scion combinations fail in strong wind?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

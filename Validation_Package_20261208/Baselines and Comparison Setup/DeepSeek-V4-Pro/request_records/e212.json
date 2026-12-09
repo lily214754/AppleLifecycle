@@ -1,0 +1,18 @@
+{
+ "qid": "e212",
+ "question": "What traits are breeders aiming for in new Cornell-Geneva apple rootstocks, and how are candidate rootstocks selected and tested before growers adopt them?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What traits are breeders aiming for in new Cornell-Geneva apple rootstocks, and how are candidate rootstocks selected and tested before growers adopt them?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

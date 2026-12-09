@@ -1,0 +1,18 @@
+{
+ "qid": "e195",
+ "question": "Why do some stored apples shrivel, and how can this be reduced?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why do some stored apples shrivel, and how can this be reduced?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

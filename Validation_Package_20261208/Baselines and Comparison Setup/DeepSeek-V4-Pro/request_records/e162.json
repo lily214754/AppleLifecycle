@@ -1,0 +1,18 @@
+{
+ "qid": "e162",
+ "question": "How does apple scab reduce orchard production directly and indirectly?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does apple scab reduce orchard production directly and indirectly?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

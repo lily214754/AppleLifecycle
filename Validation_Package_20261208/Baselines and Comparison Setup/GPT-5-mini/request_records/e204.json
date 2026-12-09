@@ -1,0 +1,16 @@
+{
+ "qid": "e204",
+ "question": "What are the origin, parentage and general orchard traits of B.10 apple rootstock?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What are the origin, parentage and general orchard traits of B.10 apple rootstock?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

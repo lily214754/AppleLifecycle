@@ -1,0 +1,18 @@
+{
+ "qid": "e001",
+ "question": "What determines when apple trees bloom, and why can the bloom date change between years?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What determines when apple trees bloom, and why can the bloom date change between years?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

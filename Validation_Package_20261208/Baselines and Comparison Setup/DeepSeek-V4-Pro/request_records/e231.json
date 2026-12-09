@@ -1,0 +1,18 @@
+{
+ "qid": "e231",
+ "question": "What causes apple powdery mildew, and how does cultivar susceptibility relate to how severe it gets and whether control is needed?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What causes apple powdery mildew, and how does cultivar susceptibility relate to how severe it gets and whether control is needed?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

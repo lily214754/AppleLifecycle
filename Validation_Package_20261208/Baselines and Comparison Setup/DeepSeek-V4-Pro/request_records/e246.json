@@ -1,0 +1,18 @@
+{
+ "qid": "e246",
+ "question": "Are scab-resistant apple cultivars also protected against other apple diseases?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Are scab-resistant apple cultivars also protected against other apple diseases?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e207",
+ "question": "What should I check before choosing a nursery to order apple trees from?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What should I check before choosing a nursery to order apple trees from?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

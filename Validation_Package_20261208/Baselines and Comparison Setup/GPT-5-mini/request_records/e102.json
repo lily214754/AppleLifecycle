@@ -1,0 +1,16 @@
+{
+ "qid": "e102",
+ "question": "What general orchard observation is reported about fruit size on M.9 compared with more vigorous rootstocks?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What general orchard observation is reported about fruit size on M.9 compared with more vigorous rootstocks?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

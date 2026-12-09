@@ -1,0 +1,18 @@
+{
+ "qid": "e073",
+ "question": "Why are both apple and cedar or juniper relevant to cedar-apple rust?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why are both apple and cedar or juniper relevant to cedar-apple rust?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

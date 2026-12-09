@@ -1,0 +1,16 @@
+{
+ "qid": "e024",
+ "question": "How is G.202 characterised for tree size and disease or pest resistance?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How is G.202 characterised for tree size and disease or pest resistance?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

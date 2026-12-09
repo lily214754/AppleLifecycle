@@ -1,0 +1,18 @@
+{
+ "qid": "e029",
+ "question": "What limitations restrict the use of G.65 as an apple rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What limitations restrict the use of G.65 as an apple rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

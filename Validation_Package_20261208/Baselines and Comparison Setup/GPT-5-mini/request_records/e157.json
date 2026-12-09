@@ -1,0 +1,16 @@
+{
+ "qid": "e157",
+ "question": "Which factors determine how much powdery-mildew control an apple planting needs?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Which factors determine how much powdery-mildew control an apple planting needs?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

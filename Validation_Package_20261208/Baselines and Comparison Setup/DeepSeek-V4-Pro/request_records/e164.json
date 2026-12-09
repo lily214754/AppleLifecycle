@@ -1,0 +1,18 @@
+{
+ "qid": "e164",
+ "question": "What weather pattern favours a rapid bitter-rot outbreak before apple harvest?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What weather pattern favours a rapid bitter-rot outbreak before apple harvest?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "qid": "e176",
+ "question": "Can established apple sunburn be reversed, and what preventive methods are described?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Can established apple sunburn be reversed, and what preventive methods are described?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

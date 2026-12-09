@@ -1,0 +1,18 @@
+{
+ "qid": "e074",
+ "question": "What broad criteria should guide selection of apple cultivars for an orchard?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What broad criteria should guide selection of apple cultivars for an orchard?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

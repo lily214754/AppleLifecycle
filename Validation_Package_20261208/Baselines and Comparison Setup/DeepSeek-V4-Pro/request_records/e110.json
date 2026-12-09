@@ -1,0 +1,18 @@
+{
+ "qid": "e110",
+ "question": "What rootstock and bearing-habit considerations matter for an espalier apple?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What rootstock and bearing-habit considerations matter for an espalier apple?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

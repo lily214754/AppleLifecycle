@@ -1,0 +1,18 @@
+{
+ "qid": "e103",
+ "question": "Why should the number of apples retained on a young tree be related to trunk size?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why should the number of apples retained on a young tree be related to trunk size?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

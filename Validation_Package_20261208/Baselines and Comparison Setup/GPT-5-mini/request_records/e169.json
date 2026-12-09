@@ -1,0 +1,16 @@
+{
+ "qid": "e169",
+ "question": "Why is blue mold a concern for apples destined for processing as well as for fresh storage?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why is blue mold a concern for apples destined for processing as well as for fresh storage?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

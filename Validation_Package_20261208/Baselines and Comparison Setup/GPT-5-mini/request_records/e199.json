@@ -1,0 +1,16 @@
+{
+ "qid": "e199",
+ "question": "How does woolly apple aphid damage roots, and what role can rootstock choice play?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How does woolly apple aphid damage roots, and what role can rootstock choice play?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

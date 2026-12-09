@@ -1,0 +1,16 @@
+{
+ "qid": "e022",
+ "question": "What are the general growth, support and pest-resistance traits of G.11?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What are the general growth, support and pest-resistance traits of G.11?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e173",
+ "question": "How does the quince-rust cycle connect infected apples with red cedar?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does the quince-rust cycle connect infected apples with red cedar?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

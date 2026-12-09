@@ -1,0 +1,16 @@
+{
+ "qid": "e178",
+ "question": "How do cork spot and bitter pit differ in appearance and timing of calcium deficiency?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How do cork spot and bitter pit differ in appearance and timing of calcium deficiency?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

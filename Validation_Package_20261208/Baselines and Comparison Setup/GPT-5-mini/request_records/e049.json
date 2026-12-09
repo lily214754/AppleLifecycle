@@ -1,0 +1,16 @@
+{
+ "qid": "e049",
+ "question": "What general traits are reported for V.1 compared with M.26?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What general traits are reported for V.1 compared with M.26?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

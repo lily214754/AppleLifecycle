@@ -1,0 +1,18 @@
+{
+ "qid": "e133",
+ "question": "How large can an unrestrained apple tree on standard rootstock become?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How large can an unrestrained apple tree on standard rootstock become?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e023",
+ "question": "What nursery and orchard precautions are important for G.16 rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What nursery and orchard precautions are important for G.16 rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

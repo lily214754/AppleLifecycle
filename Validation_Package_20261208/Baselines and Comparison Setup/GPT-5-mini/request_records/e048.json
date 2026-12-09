@@ -1,0 +1,16 @@
+{
+ "qid": "e048",
+ "question": "How do European descriptions characterise Supporter 4 for vigour and fire blight?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How do European descriptions characterise Supporter 4 for vigour and fire blight?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

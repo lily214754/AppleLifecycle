@@ -1,0 +1,18 @@
+{
+ "qid": "e089",
+ "question": "Why can some apple rootstock–scion combinations fail in strong wind?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why can some apple rootstock–scion combinations fail in strong wind?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

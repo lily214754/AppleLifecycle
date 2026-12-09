@@ -1,0 +1,18 @@
+{
+ "qid": "e197",
+ "question": "Why is the lower trunk of a young apple tree vulnerable to early winter injury?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why is the lower trunk of a young apple tree vulnerable to early winter injury?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

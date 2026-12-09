@@ -1,0 +1,18 @@
+{
+ "qid": "e215",
+ "question": "What are the tree size, precocity, winter hardiness, suckering and support characteristics of apple trees on an M.27 or M.9 interstem over MM.111 rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are the tree size, precocity, winter hardiness, suckering and support characteristics of apple trees on an M.27 or M.9 interstem over MM.111 rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

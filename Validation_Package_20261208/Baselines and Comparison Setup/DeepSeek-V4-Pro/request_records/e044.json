@@ -1,0 +1,18 @@
+{
+ "qid": "e044",
+ "question": "What tree-size and resistance traits are described for P.2?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What tree-size and resistance traits are described for P.2?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

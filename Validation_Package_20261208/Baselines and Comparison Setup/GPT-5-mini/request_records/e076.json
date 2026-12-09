@@ -1,0 +1,16 @@
+{
+ "qid": "e076",
+ "question": "Why does mild water or nitrogen stress reduce apple shoot growth, and what is the management limitation?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why does mild water or nitrogen stress reduce apple shoot growth, and what is the management limitation?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

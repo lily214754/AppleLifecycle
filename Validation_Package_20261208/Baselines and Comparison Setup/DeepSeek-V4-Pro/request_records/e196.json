@@ -1,0 +1,18 @@
+{
+ "qid": "e196",
+ "question": "What are the trade-offs of planting an apple graft union too low or too high?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are the trade-offs of planting an apple graft union too low or too high?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

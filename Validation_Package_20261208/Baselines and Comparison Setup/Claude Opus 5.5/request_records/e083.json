@@ -1,0 +1,21 @@
+{
+ "qid": "e083",
+ "question": "How can small and large apples of the same cultivar differ in eating quality and storage risk?",
+ "arm": "claude_cb",
+ "turn": "initial",
+ "command": [
+  "claude",
+  "-p",
+  "--tools",
+  "",
+  "--strict-mcp-config",
+  "--setting-sources",
+  "",
+  "--no-session-persistence",
+  "--output-format",
+  "stream-json",
+  "--verbose"
+ ],
+ "cwd": "/private/tmp/claude-501/-Users-choya-Thesis-application-Make-source-complete/b73b5085-8457-46d2-b738-aee4217d7d74/scratchpad/closedbook_cwd",
+ "model": "claude-opus-5-5"
+}

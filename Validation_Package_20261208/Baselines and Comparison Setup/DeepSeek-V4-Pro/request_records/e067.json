@@ -1,0 +1,18 @@
+{
+ "qid": "e067",
+ "question": "When are Mutsu apples especially susceptible to blister spot, and where does its bacterium survive?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "When are Mutsu apples especially susceptible to blister spot, and where does its bacterium survive?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

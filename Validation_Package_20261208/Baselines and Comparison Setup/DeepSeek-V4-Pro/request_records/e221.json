@@ -1,0 +1,18 @@
+{
+ "qid": "e221",
+ "question": "What is a stool bed in apple rootstock production?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is a stool bed in apple rootstock production?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

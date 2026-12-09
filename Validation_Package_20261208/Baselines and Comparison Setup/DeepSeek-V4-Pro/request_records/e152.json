@@ -1,0 +1,18 @@
+{
+ "qid": "e152",
+ "question": "What range of direct physical damage can hail cause in an apple orchard?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What range of direct physical damage can hail cause in an apple orchard?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

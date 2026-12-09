@@ -1,0 +1,16 @@
+{
+ "qid": "e197",
+ "question": "Why is the lower trunk of a young apple tree vulnerable to early winter injury?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why is the lower trunk of a young apple tree vulnerable to early winter injury?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

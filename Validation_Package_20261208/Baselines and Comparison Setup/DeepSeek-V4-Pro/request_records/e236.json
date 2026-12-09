@@ -1,0 +1,18 @@
+{
+ "qid": "e236",
+ "question": "What are the disease-resistant apple cultivars recommended for Wisconsin?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are the disease-resistant apple cultivars recommended for Wisconsin?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

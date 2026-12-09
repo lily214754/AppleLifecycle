@@ -1,0 +1,16 @@
+{
+ "qid": "e053",
+ "question": "What leaf signs are characteristic of apple scab?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What leaf signs are characteristic of apple scab?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

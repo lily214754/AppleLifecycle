@@ -1,0 +1,18 @@
+{
+ "qid": "e014",
+ "question": "What are apple root suckers, and why should they be distinguished from water sprouts?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are apple root suckers, and why should they be distinguished from water sprouts?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e034",
+ "question": "What are the main strengths and disease limitations of M.26 rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are the main strengths and disease limitations of M.26 rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

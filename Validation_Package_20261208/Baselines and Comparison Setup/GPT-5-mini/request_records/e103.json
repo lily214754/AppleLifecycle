@@ -1,0 +1,16 @@
+{
+ "qid": "e103",
+ "question": "Why should the number of apples retained on a young tree be related to trunk size?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why should the number of apples retained on a young tree be related to trunk size?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

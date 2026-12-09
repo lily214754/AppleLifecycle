@@ -1,0 +1,16 @@
+{
+ "qid": "e060",
+ "question": "How is yield efficiency used to compare apple trees of different sizes?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How is yield efficiency used to compare apple trees of different sizes?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

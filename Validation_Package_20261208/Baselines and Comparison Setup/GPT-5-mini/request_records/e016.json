@@ -1,0 +1,16 @@
+{
+ "qid": "e016",
+ "question": "What size, anchorage and health traits are described for Alnarp 2 apple rootstock?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What size, anchorage and health traits are described for Alnarp 2 apple rootstock?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "index": "agent-schema-20261026-110703.sqlite",
+ "built": "2026-10-26T00:10:13+00:00",
+ "claims": 288175,
+ "fragments": 178628,
+ "sources": 3264,
+ "claims_by_TOKM_module": {
+  "observation": 118323,
+  "measurement": 106824,
+  "management": 59141,
+  "time": 3887
+ },
+ "farm_records": "not exported (private pilot-farm data)"
+}

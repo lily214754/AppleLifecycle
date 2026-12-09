@@ -1,0 +1,16 @@
+{
+ "qid": "e193",
+ "question": "Why might an apple tree produce few blossoms in spring?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why might an apple tree produce few blossoms in spring?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

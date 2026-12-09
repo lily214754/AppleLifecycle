@@ -1,0 +1,16 @@
+{
+ "qid": "e075",
+ "question": "How can codling moth damage and seasonal activity be recognised and monitored?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How can codling moth damage and seasonal activity be recognised and monitored?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

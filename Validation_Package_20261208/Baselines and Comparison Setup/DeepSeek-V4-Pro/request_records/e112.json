@@ -1,0 +1,18 @@
+{
+ "qid": "e112",
+ "question": "What does an iodine starch test reveal about apple maturity?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What does an iodine starch test reveal about apple maturity?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

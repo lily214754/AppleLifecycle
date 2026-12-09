@@ -1,0 +1,16 @@
+{
+ "qid": "e081",
+ "question": "Should an apple retain its stem when it is harvested?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Should an apple retain its stem when it is harvested?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

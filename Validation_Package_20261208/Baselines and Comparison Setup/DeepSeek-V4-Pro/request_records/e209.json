@@ -1,0 +1,18 @@
+{
+ "qid": "e209",
+ "question": "When and how should I order apple nursery trees, and what tree type, size and nursery production method should I specify?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "When and how should I order apple nursery trees, and what tree type, size and nursery production method should I specify?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e063",
+ "question": "What fruit symptoms are characteristic of bitter rot of apple?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What fruit symptoms are characteristic of bitter rot of apple?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

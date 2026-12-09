@@ -1,0 +1,16 @@
+{
+ "qid": "e148",
+ "question": "What disease can make apple shoots look scorched, and what sanitation precautions are described?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What disease can make apple shoots look scorched, and what sanitation precautions are described?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

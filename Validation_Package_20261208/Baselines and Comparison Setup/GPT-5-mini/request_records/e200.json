@@ -1,0 +1,16 @@
+{
+ "qid": "e200",
+ "question": "How certain is the causal explanation for apple X-spot?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How certain is the causal explanation for apple X-spot?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

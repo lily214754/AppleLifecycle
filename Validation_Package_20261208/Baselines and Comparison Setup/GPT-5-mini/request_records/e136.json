@@ -1,0 +1,16 @@
+{
+ "qid": "e136",
+ "question": "How does the stage of tarnished plant bug feeding affect apple injury?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How does the stage of tarnished plant bug feeding affect apple injury?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e020",
+ "question": "What are the main support and disease limitations of B.491 rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are the main support and disease limitations of B.491 rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

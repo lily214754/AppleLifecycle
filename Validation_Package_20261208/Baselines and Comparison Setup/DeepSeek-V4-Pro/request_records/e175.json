@@ -1,0 +1,18 @@
+{
+ "qid": "e175",
+ "question": "Why is southern blight especially dangerous to young apple trees?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why is southern blight especially dangerous to young apple trees?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

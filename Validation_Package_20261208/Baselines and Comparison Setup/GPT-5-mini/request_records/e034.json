@@ -1,0 +1,16 @@
+{
+ "qid": "e034",
+ "question": "What are the main strengths and disease limitations of M.26 rootstock?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What are the main strengths and disease limitations of M.26 rootstock?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

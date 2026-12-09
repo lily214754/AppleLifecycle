@@ -1,0 +1,18 @@
+{
+ "qid": "e223",
+ "question": "When is control needed for bitter rot on apple cultivars of different susceptibility, and how are some common cultivars rated?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "When is control needed for bitter rot on apple cultivars of different susceptibility, and how are some common cultivars rated?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "qid": "e004",
+ "question": "Why should apple fruit be thinned, and what should a grower consider when choosing the timing of thinning?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why should apple fruit be thinned, and what should a grower consider when choosing the timing of thinning?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

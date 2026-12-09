@@ -1,0 +1,18 @@
+{
+ "qid": "e233",
+ "question": "How susceptible are apple cultivars in general to cedar-apple rust, which tissues are infected, and is there a well-known cultivar that largely escapes it?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How susceptible are apple cultivars in general to cedar-apple rust, which tissues are infected, and is there a well-known cultivar that largely escapes it?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

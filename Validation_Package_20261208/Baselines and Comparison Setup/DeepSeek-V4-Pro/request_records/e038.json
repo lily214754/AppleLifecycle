@@ -1,0 +1,18 @@
+{
+ "qid": "e038",
+ "question": "Why do M.9 trees need support, and what important pest or disease limitations accompany this rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why do M.9 trees need support, and what important pest or disease limitations accompany this rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

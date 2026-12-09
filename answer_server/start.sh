@@ -15,7 +15,7 @@ fi
 
 # 1. The KB (~8 GB). Downloaded once into the kb volume; resumes if interrupted.
 if [ ! -f "$KB/.download_complete" ] || [ "${KB_UPDATE:-0}" = "1" ]; then
-  [ -n "${HF_TOKEN:-}" ] || { echo "HF_TOKEN is missing in .env (needed to download the KB)"; exit 1; }
+  [ -n "${HF_TOKEN:-}" ] || unset HF_TOKEN   # the dataset is public; a token is only needed if it is made private again
   say "Downloading the KB from huggingface.co/datasets/$HF_REPO into the kb volume (~8 GB, first time only)…"
   hf download "$HF_REPO" --repo-type dataset --local-dir "$KB"
   rm -f "$KB/.kb_prepared.json"          # fresh files carry the placeholder again

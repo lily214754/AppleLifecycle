@@ -1,0 +1,18 @@
+{
+ "qid": "e124",
+ "question": "What is the difference between providing another apple tree and providing an effective pollinizer?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the difference between providing another apple tree and providing an effective pollinizer?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

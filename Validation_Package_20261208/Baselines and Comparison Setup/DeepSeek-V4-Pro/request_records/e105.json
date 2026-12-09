@@ -1,0 +1,18 @@
+{
+ "qid": "e105",
+ "question": "What orchard factors should be matched when choosing an apple rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What orchard factors should be matched when choosing an apple rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

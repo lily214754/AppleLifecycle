@@ -1,0 +1,18 @@
+{
+ "qid": "e068",
+ "question": "How does blue mold enter stored apples, and what storage practices reduce its development?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does blue mold enter stored apples, and what storage practices reduce its development?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

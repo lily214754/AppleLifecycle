@@ -1,0 +1,18 @@
+{
+ "qid": "e118",
+ "question": "What helps distinguish Nectria twig blight from fire blight?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What helps distinguish Nectria twig blight from fire blight?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

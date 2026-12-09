@@ -1,0 +1,18 @@
+{
+ "qid": "e116",
+ "question": "Why are interstem apple nursery trees usually more expensive to produce?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why are interstem apple nursery trees usually more expensive to produce?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

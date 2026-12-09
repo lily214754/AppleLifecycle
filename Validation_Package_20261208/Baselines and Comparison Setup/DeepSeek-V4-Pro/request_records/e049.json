@@ -1,0 +1,18 @@
+{
+ "qid": "e049",
+ "question": "What general traits are reported for V.1 compared with M.26?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What general traits are reported for V.1 compared with M.26?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

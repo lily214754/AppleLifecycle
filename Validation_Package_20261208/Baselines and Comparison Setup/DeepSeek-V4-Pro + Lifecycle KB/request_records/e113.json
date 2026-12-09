@@ -1,0 +1,13 @@
+{
+ "qid": "e113",
+ "arm": "ds_kb",
+ "turn": "initial",
+ "body_without_prompt": {
+  "model": "deepseek-v4-pro",
+  "max_tokens": 32000,
+  "stream": false
+ },
+ "prompt_file": "analysis/eapple_prior_lane_20261028/calls/e113/v3p2/initial/writer_prompt.txt",
+ "prompt_variant": "lean_evidence",
+ "prompt_chars": 55774
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e114",
+ "question": "Why are latent apple viruses relevant even when a tree has no obvious virus symptoms?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why are latent apple viruses relevant even when a tree has no obvious virus symptoms?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

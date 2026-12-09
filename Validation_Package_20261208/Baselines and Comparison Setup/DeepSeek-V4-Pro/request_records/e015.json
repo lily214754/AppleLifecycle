@@ -1,0 +1,18 @@
+{
+ "qid": "e015",
+ "question": "How does rootstock influence the age at which an apple tree first flowers?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does rootstock influence the age at which an apple tree first flowers?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

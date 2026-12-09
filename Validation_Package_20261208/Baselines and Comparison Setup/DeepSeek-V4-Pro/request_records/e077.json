@@ -1,0 +1,18 @@
+{
+ "qid": "e077",
+ "question": "What broad options are used to limit deer damage in apple orchards?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What broad options are used to limit deer damage in apple orchards?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

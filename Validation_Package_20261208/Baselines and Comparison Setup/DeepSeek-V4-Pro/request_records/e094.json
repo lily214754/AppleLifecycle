@@ -1,0 +1,18 @@
+{
+ "qid": "e094",
+ "question": "Why can a small apple tree still contribute to high orchard productivity per acre?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why can a small apple tree still contribute to high orchard productivity per acre?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

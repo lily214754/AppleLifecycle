@@ -1,0 +1,18 @@
+{
+ "qid": "e129",
+ "question": "What site and soil properties should be assessed before establishing an apple orchard?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What site and soil properties should be assessed before establishing an apple orchard?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e010",
+ "question": "Which factors besides cultivar can alter apple fruit shape?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which factors besides cultivar can alter apple fruit shape?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

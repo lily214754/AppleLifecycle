@@ -1,0 +1,18 @@
+{
+ "qid": "e220",
+ "question": "How big do apple trees on semi-dwarf rootstocks typically grow, and which rootstocks are grouped in the semi-dwarf class?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How big do apple trees on semi-dwarf rootstocks typically grow, and which rootstocks are grouped in the semi-dwarf class?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

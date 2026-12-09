@@ -1,0 +1,18 @@
+{
+ "qid": "e026",
+ "question": "What size and support requirements are described for G.214?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What size and support requirements are described for G.214?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

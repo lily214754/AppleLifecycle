@@ -1,0 +1,16 @@
+{
+ "qid": "e121",
+ "question": "Why are wet, poorly drained orchard areas vulnerable to Phytophthora root, crown and collar rot?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why are wet, poorly drained orchard areas vulnerable to Phytophthora root, crown and collar rot?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e060",
+ "question": "How is yield efficiency used to compare apple trees of different sizes?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How is yield efficiency used to compare apple trees of different sizes?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e101",
+ "question": "How are clonal apple rootstocks propagated in a stool bed?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How are clonal apple rootstocks propagated in a stool bed?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

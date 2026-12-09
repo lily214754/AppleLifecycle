@@ -1,0 +1,18 @@
+{
+ "qid": "e139",
+ "question": "What benefits and limitation does tissue culture offer for apple rootstock propagation?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What benefits and limitation does tissue culture offer for apple rootstock propagation?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

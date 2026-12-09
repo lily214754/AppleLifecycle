@@ -1,0 +1,18 @@
+{
+ "qid": "e146",
+ "question": "What distinguishes the internal browning disorder described in the source from other internal apple disorders?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What distinguishes the internal browning disorder described in the source from other internal apple disorders?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

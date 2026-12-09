@@ -1,0 +1,16 @@
+{
+ "qid": "e214",
+ "question": "What should a grower expect in tree size, bearing age, winter hardiness, suckering and support needs from apple trees on an M.27 or M.9 interstem grafted onto MM.106 rootstock?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What should a grower expect in tree size, bearing age, winter hardiness, suckering and support needs from apple trees on an M.27 or M.9 interstem grafted onto MM.106 rootstock?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

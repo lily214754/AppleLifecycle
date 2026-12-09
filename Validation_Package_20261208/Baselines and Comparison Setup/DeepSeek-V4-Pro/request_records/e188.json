@@ -1,0 +1,18 @@
+{
+ "qid": "e188",
+ "question": "What root and canopy symptoms help identify white root rot of apple?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What root and canopy symptoms help identify white root rot of apple?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

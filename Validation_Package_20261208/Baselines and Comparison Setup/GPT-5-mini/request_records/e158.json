@@ -1,0 +1,16 @@
+{
+ "qid": "e158",
+ "question": "What does the name X-spot describe on apple fruit?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What does the name X-spot describe on apple fruit?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

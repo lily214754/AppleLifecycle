@@ -1,0 +1,18 @@
+{
+ "qid": "e237",
+ "question": "What do apple rootstock leaves look like?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What do apple rootstock leaves look like?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

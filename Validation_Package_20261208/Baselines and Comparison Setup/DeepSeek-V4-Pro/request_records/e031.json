@@ -1,0 +1,18 @@
+{
+ "qid": "e031",
+ "question": "What general resistance and growth traits are described for G.935?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What general resistance and growth traits are described for G.935?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

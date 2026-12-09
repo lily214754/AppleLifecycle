@@ -1,0 +1,18 @@
+{
+ "qid": "e185",
+ "question": "What physiological conditions determine suitable apple budding time?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What physiological conditions determine suitable apple budding time?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

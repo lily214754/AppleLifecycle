@@ -1,0 +1,18 @@
+{
+ "qid": "e005",
+ "question": "What is bitter pit in apples, and how can orchard management reduce its risk?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is bitter pit in apples, and how can orchard management reduce its risk?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

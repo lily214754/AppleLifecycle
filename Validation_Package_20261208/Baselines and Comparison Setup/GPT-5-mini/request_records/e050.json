@@ -1,0 +1,16 @@
+{
+ "qid": "e050",
+ "question": "What general traits are reported for V.3 compared with M.9 EMLA?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What general traits are reported for V.3 compared with M.9 EMLA?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

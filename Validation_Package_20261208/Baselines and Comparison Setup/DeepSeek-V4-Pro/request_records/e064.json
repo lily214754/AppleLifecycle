@@ -1,0 +1,18 @@
+{
+ "qid": "e064",
+ "question": "What parts of an apple tree can show black pox symptoms?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What parts of an apple tree can show black pox symptoms?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

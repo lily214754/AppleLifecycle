@@ -1,0 +1,18 @@
+{
+ "qid": "e061",
+ "question": "Which signs around roots and crowns support a diagnosis of Armillaria root rot?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which signs around roots and crowns support a diagnosis of Armillaria root rot?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

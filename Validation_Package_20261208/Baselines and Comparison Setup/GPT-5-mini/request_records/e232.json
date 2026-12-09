@@ -1,0 +1,16 @@
+{
+ "qid": "e232",
+ "question": "Which parts of apple trees and of hawthorn does quince rust infect?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Which parts of apple trees and of hawthorn does quince rust infect?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

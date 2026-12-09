@@ -1,0 +1,18 @@
+{
+ "qid": "e100",
+ "question": "How should a grower assess an unfamiliar strain of an apple cultivar before planting it widely?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How should a grower assess an unfamiliar strain of an apple cultivar before planting it widely?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

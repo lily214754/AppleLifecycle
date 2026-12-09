@@ -1,0 +1,18 @@
+{
+ "qid": "e007",
+ "question": "What are the main features of a tall-spindle apple planting for a home orchard?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are the main features of a tall-spindle apple planting for a home orchard?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

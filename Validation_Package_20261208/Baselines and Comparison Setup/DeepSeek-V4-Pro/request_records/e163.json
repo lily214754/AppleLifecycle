@@ -1,0 +1,18 @@
+{
+ "qid": "e163",
+ "question": "Can established apple trees with union necrosis and decline be cured of the virus, and how can introduction be prevented?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can established apple trees with union necrosis and decline be cured of the virus, and how can introduction be prevented?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

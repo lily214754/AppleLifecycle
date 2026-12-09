@@ -1,0 +1,18 @@
+{
+ "qid": "e039",
+ "question": "What soil-related disease limitation is important when selecting MM.106?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What soil-related disease limitation is important when selecting MM.106?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

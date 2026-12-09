@@ -1,0 +1,18 @@
+{
+ "qid": "e234",
+ "question": "What apple rootstocks are commercially available?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What apple rootstocks are commercially available?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

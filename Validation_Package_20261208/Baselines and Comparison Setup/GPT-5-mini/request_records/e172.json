@@ -1,0 +1,16 @@
+{
+ "qid": "e172",
+ "question": "Do flyspeck and sooty blotch rot apple flesh, and why can they still reduce storage or market quality?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Do flyspeck and sooty blotch rot apple flesh, and why can they still reduce storage or market quality?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e036",
+ "question": "What size and anchorage traits are described for M.4 rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What size and anchorage traits are described for M.4 rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "qid": "e006",
+ "question": "How can necrotic leaf blotch on Golden Delicious be recognised from its leaf symptoms?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How can necrotic leaf blotch on Golden Delicious be recognised from its leaf symptoms?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e066",
+ "question": "How does frogeye leaf spot associated with apple black rot develop?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does frogeye leaf spot associated with apple black rot develop?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e198",
+ "question": "What visible signs can reveal wood rot before or after an apple limb breaks?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What visible signs can reveal wood rot before or after an apple limb breaks?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

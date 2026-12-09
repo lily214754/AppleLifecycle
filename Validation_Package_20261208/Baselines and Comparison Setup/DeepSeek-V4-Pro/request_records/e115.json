@@ -1,0 +1,18 @@
+{
+ "qid": "e115",
+ "question": "How does interstem length influence dwarfing in an apple tree?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does interstem length influence dwarfing in an apple tree?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

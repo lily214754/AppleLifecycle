@@ -1,0 +1,16 @@
+{
+ "qid": "e009",
+ "question": "Why may apple fruit crack after rain following a dry period?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why may apple fruit crack after rain following a dry period?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

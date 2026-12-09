@@ -1,0 +1,18 @@
+{
+ "qid": "e145",
+ "question": "Why can wood-rotting fungi cause branches or trunks of an apple tree to break?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why can wood-rotting fungi cause branches or trunks of an apple tree to break?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

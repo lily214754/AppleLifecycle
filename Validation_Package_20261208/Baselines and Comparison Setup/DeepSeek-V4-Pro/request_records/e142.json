@@ -1,0 +1,18 @@
+{
+ "qid": "e142",
+ "question": "What is a strain of an apple cultivar?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is a strain of an apple cultivar?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

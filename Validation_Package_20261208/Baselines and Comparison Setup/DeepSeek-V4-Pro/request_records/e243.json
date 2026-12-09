@@ -1,0 +1,18 @@
+{
+ "qid": "e243",
+ "question": "What is the best dwarfing apple rootstock for my area?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is the best dwarfing apple rootstock for my area?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

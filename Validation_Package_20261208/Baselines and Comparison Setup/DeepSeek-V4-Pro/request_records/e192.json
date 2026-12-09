@@ -1,0 +1,18 @@
+{
+ "qid": "e192",
+ "question": "What can explain heavy apple bloom followed by poor fruit set?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What can explain heavy apple bloom followed by poor fruit set?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

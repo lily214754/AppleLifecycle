@@ -1,0 +1,16 @@
+{
+ "qid": "e143",
+ "question": "What is an apple fruiting spur, and why does spur density vary?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What is an apple fruiting spur, and why does spur density vary?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

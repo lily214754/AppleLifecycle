@@ -1,0 +1,16 @@
+{
+ "qid": "e115",
+ "question": "How does interstem length influence dwarfing in an apple tree?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How does interstem length influence dwarfing in an apple tree?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e153",
+ "question": "Is Golden Delicious necrotic leaf blotch an infectious disease with a known cause?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Is Golden Delicious necrotic leaf blotch an infectious disease with a known cause?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

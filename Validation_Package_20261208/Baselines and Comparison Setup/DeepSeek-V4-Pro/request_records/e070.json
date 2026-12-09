@@ -1,0 +1,18 @@
+{
+ "qid": "e070",
+ "question": "What conditions favour burr-knot formation on exposed apple rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What conditions favour burr-knot formation on exposed apple rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

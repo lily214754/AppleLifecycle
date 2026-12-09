@@ -1,0 +1,18 @@
+{
+ "qid": "e065",
+ "question": "Which age group is especially affected by lethal black root rot, and what decline follows?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which age group is especially affected by lethal black root rot, and what decline follows?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

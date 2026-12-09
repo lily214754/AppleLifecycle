@@ -1,0 +1,16 @@
+{
+ "qid": "e142",
+ "question": "What is a strain of an apple cultivar?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What is a strain of an apple cultivar?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

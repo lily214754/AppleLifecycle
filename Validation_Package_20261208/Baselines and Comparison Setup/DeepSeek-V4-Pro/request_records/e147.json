@@ -1,0 +1,18 @@
+{
+ "qid": "e147",
+ "question": "How can uneven seed development produce a misshapen apple?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can uneven seed development produce a misshapen apple?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e008",
+ "question": "What physiological changes contribute to apple flavour development during ripening?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What physiological changes contribute to apple flavour development during ripening?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

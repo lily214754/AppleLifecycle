@@ -1,0 +1,16 @@
+{
+ "qid": "e223",
+ "question": "When is control needed for bitter rot on apple cultivars of different susceptibility, and how are some common cultivars rated?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "When is control needed for bitter rot on apple cultivars of different susceptibility, and how are some common cultivars rated?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

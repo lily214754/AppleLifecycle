@@ -1,0 +1,16 @@
+{
+ "qid": "e092",
+ "question": "Why is disease monitoring important immediately after a hailstorm in an apple orchard?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why is disease monitoring important immediately after a hailstorm in an apple orchard?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

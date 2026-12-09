@@ -1,0 +1,18 @@
+{
+ "qid": "e174",
+ "question": "How can canopy management help reduce sooty blotch and flyspeck?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can canopy management help reduce sooty blotch and flyspeck?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

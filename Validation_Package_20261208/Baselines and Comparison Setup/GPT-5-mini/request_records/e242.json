@@ -1,0 +1,16 @@
+{
+ "qid": "e242",
+ "question": "What is sunburn damage on apple fruit, and what general kinds of measures prevent it?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What is sunburn damage on apple fruit, and what general kinds of measures prevent it?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

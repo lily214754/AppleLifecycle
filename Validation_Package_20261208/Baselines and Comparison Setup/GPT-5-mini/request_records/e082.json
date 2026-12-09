@@ -1,0 +1,16 @@
+{
+ "qid": "e082",
+ "question": "Do scab-resistant apple cultivars always eliminate the need for scab management?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Do scab-resistant apple cultivars always eliminate the need for scab management?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e040",
+ "question": "What size and resistance characteristics are described for MM.111?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What size and resistance characteristics are described for MM.111?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

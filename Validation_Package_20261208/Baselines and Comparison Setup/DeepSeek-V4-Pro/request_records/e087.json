@@ -1,0 +1,18 @@
+{
+ "qid": "e087",
+ "question": "What general tree sizes are associated with dwarfing apple rootstocks?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What general tree sizes are associated with dwarfing apple rootstocks?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

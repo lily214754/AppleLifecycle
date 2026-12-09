@@ -1,0 +1,18 @@
+{
+ "qid": "e035",
+ "question": "What support and cropping characteristics should be expected from M.27?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What support and cropping characteristics should be expected from M.27?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

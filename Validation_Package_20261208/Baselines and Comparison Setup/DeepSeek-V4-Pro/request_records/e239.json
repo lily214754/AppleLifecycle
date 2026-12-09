@@ -1,0 +1,18 @@
+{
+ "qid": "e239",
+ "question": "How does a new strain of an apple cultivar arise, and how is it confirmed and propagated so the new trait is kept?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does a new strain of an apple cultivar arise, and how is it confirmed and propagated so the new trait is kept?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

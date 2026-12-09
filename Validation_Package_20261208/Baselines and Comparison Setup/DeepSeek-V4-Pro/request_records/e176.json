@@ -1,0 +1,18 @@
+{
+ "qid": "e176",
+ "question": "Can established apple sunburn be reversed, and what preventive methods are described?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can established apple sunburn be reversed, and what preventive methods are described?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

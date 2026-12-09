@@ -1,0 +1,16 @@
+{
+ "qid": "e209",
+ "question": "When and how should I order apple nursery trees, and what tree type, size and nursery production method should I specify?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "When and how should I order apple nursery trees, and what tree type, size and nursery production method should I specify?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

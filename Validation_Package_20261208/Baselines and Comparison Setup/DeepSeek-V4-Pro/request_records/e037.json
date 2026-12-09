@@ -1,0 +1,18 @@
+{
+ "qid": "e037",
+ "question": "What size, suckering and support traits are described for M.7 rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What size, suckering and support traits are described for M.7 rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

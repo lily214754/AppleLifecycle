@@ -1,0 +1,18 @@
+{
+ "qid": "e072",
+ "question": "How does a kaolin particle film deter orchard insects?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does a kaolin particle film deter orchard insects?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

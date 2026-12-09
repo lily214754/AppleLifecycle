@@ -1,0 +1,16 @@
+{
+ "qid": "e238",
+ "question": "What experimental rootstocks for apples are being looked at in the U.S.?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What experimental rootstocks for apples are being looked at in the U.S.?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

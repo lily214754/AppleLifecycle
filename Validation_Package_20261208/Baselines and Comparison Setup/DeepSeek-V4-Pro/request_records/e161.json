@@ -1,0 +1,18 @@
+{
+ "qid": "e161",
+ "question": "How can apple mosaic virus affect production, and does severity differ by cultivar?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can apple mosaic virus affect production, and does severity differ by cultivar?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

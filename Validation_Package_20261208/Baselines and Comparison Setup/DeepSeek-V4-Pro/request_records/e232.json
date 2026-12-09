@@ -1,0 +1,18 @@
+{
+ "qid": "e232",
+ "question": "Which parts of apple trees and of hawthorn does quince rust infect?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which parts of apple trees and of hawthorn does quince rust infect?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

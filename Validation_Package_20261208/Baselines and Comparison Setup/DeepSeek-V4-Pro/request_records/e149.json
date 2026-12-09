@@ -1,0 +1,18 @@
+{
+ "qid": "e149",
+ "question": "What management role does cultivar resistance play in cedar-apple rust?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What management role does cultivar resistance play in cedar-apple rust?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

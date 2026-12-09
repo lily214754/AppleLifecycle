@@ -1,0 +1,16 @@
+{
+ "qid": "e063",
+ "question": "What fruit symptoms are characteristic of bitter rot of apple?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What fruit symptoms are characteristic of bitter rot of apple?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

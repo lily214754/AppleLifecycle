@@ -1,0 +1,16 @@
+{
+ "qid": "e031",
+ "question": "What general resistance and growth traits are described for G.935?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What general resistance and growth traits are described for G.935?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

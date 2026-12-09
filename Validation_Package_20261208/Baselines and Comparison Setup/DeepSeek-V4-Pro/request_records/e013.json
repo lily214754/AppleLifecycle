@@ -1,0 +1,18 @@
+{
+ "qid": "e013",
+ "question": "What spring leaf symptoms suggest apple mosaic virus?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What spring leaf symptoms suggest apple mosaic virus?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

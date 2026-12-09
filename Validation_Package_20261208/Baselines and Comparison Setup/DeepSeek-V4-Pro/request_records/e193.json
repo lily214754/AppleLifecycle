@@ -1,0 +1,18 @@
+{
+ "qid": "e193",
+ "question": "Why might an apple tree produce few blossoms in spring?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why might an apple tree produce few blossoms in spring?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

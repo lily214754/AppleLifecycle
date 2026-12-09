@@ -1,0 +1,18 @@
+{
+ "qid": "e144",
+ "question": "Which main apple traits affect consumer preference?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which main apple traits affect consumer preference?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "qid": "e113",
+ "question": "Can an apple cultivar labelled scab resistant later become susceptible?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Can an apple cultivar labelled scab resistant later become susceptible?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

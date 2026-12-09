@@ -1,0 +1,16 @@
+{
+ "qid": "e044",
+ "question": "What tree-size and resistance traits are described for P.2?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What tree-size and resistance traits are described for P.2?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

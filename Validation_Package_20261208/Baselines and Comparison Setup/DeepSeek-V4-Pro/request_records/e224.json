@@ -1,0 +1,18 @@
+{
+ "qid": "e224",
+ "question": "How do cedar-apple rust susceptibility ratings for apple cultivars translate into control needs, and how are some widely grown cultivars rated?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How do cedar-apple rust susceptibility ratings for apple cultivars translate into control needs, and how are some widely grown cultivars rated?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

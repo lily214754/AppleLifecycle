@@ -1,0 +1,18 @@
+{
+ "qid": "e058",
+ "question": "What practices help prevent virus problems in apple planting material?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What practices help prevent virus problems in apple planting material?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

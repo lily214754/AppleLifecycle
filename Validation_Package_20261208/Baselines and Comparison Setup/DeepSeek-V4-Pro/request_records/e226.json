@@ -1,0 +1,18 @@
+{
+ "qid": "e226",
+ "question": "Which apple cultivars are highly susceptible or resistant to quince rust, and which tissues does the disease infect?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which apple cultivars are highly susceptible or resistant to quince rust, and which tissues does the disease infect?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

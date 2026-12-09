@@ -1,0 +1,20 @@
+{
+ "qid": "e048",
+ "question": "How do European descriptions characterise Supporter 4 for vigour and fire blight?",
+ "arm": "claude_cb",
+ "turn": "initial",
+ "command": [
+  "claude",
+  "-p",
+  "--tools",
+  "",
+  "--strict-mcp-config",
+  "--setting-sources",
+  "",
+  "--no-session-persistence",
+  "--output-format",
+  "json"
+ ],
+ "cwd": "/private/tmp/claude-501/-Users-choya-Thesis-application-Make-source-complete/b73b5085-8457-46d2-b738-aee4217d7d74/scratchpad/closedbook_cwd",
+ "model": "claude-opus-5-5"
+}

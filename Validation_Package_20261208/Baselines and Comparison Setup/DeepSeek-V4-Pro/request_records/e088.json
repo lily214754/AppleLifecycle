@@ -1,0 +1,18 @@
+{
+ "qid": "e088",
+ "question": "Why do young apple rootstocks need protection from drying and temperature injury?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why do young apple rootstocks need protection from drying and temperature injury?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

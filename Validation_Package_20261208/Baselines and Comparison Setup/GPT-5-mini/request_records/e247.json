@@ -1,0 +1,16 @@
+{
+ "qid": "e247",
+ "question": "Where do I purchase stakes for apple trees?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Where do I purchase stakes for apple trees?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

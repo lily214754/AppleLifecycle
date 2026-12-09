@@ -1,0 +1,18 @@
+{
+ "qid": "e011",
+ "question": "How should sound apples be selected and stored at home to retain quality?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How should sound apples be selected and stored at home to retain quality?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

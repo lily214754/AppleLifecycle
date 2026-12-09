@@ -1,0 +1,18 @@
+{
+ "qid": "e083",
+ "question": "How can small and large apples of the same cultivar differ in eating quality and storage risk?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can small and large apples of the same cultivar differ in eating quality and storage risk?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

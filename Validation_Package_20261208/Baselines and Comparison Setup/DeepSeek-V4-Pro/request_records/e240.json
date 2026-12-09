@@ -1,0 +1,18 @@
+{
+ "qid": "e240",
+ "question": "What causes sooty blotch on apples, when does it appear, and how serious are the losses it causes?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What causes sooty blotch on apples, when does it appear, and how serious are the losses it causes?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

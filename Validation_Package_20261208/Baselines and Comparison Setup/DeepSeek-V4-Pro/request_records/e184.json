@@ -1,0 +1,18 @@
+{
+ "qid": "e184",
+ "question": "Why should a grower not rely on natural fruit drop alone to thin a heavy apple set?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why should a grower not rely on natural fruit drop alone to thin a heavy apple set?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

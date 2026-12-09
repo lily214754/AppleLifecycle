@@ -1,0 +1,16 @@
+{
+ "qid": "e220",
+ "question": "How big do apple trees on semi-dwarf rootstocks typically grow, and which rootstocks are grouped in the semi-dwarf class?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How big do apple trees on semi-dwarf rootstocks typically grow, and which rootstocks are grouped in the semi-dwarf class?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

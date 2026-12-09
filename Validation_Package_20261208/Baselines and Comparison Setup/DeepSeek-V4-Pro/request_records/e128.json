@@ -1,0 +1,18 @@
+{
+ "qid": "e128",
+ "question": "What determines development of red colour in apple skin?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What determines development of red colour in apple skin?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

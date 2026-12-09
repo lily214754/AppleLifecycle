@@ -1,0 +1,18 @@
+{
+ "qid": "e106",
+ "question": "Can healthy apple rootstocks be reused after spring grafts fail?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Can healthy apple rootstocks be reused after spring grafts fail?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

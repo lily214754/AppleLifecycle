@@ -1,0 +1,18 @@
+{
+ "qid": "e121",
+ "question": "Why are wet, poorly drained orchard areas vulnerable to Phytophthora root, crown and collar rot?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why are wet, poorly drained orchard areas vulnerable to Phytophthora root, crown and collar rot?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

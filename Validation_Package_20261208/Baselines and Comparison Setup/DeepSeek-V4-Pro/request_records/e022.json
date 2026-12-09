@@ -1,0 +1,18 @@
+{
+ "qid": "e022",
+ "question": "What are the general growth, support and pest-resistance traits of G.11?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are the general growth, support and pest-resistance traits of G.11?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

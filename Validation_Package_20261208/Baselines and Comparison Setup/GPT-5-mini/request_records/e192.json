@@ -1,0 +1,16 @@
+{
+ "qid": "e192",
+ "question": "What can explain heavy apple bloom followed by poor fruit set?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What can explain heavy apple bloom followed by poor fruit set?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

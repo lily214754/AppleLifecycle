@@ -1,0 +1,18 @@
+{
+ "qid": "e111",
+ "question": "What are the three components of an interstem apple tree?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are the three components of an interstem apple tree?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

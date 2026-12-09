@@ -1,0 +1,18 @@
+{
+ "qid": "e169",
+ "question": "Why is blue mold a concern for apples destined for processing as well as for fresh storage?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why is blue mold a concern for apples destined for processing as well as for fresh storage?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

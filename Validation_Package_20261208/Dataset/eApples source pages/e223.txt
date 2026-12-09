@@ -1,0 +1,48 @@
+Table of Apple Cultivar Susceptibility to
+Bitter Rot
+Bitter rot is a fungus disease that causes fruit rot during the summer
+and the preharvest period. The bitter rot fungi are almost worldwide in
+distribution and cause an especially economically important disease in
+the southern United States. Outbreaks can occur rapidly, and losses
+can be severe, especially under prolonged warm, wet weather. This
+table lists the bitter rot susceptibility rating of many popular apple
+cultivars.
+Bitter rot
+Apple cultivar Bitter rot susceptibility
+Apple
+z z
+susceptibility rating rating
+cultivar
+Arkansas Black HS Maiden Blush MR
+Braeburn S Nittany HS
+Delicious MR Northern Spy S
+NW
+Fuji HS HS
+Greening
+Gala S RI Greening HS
+Golden Delicious HS Rome Beauty MR
+Granny Smith HS Smokehouse HS
+Grimes Golden S Stayman S
+Ginger Gold S Winesap MR
+Yellow
+Idared HS HS
+Newton
+Yellow
+Jerseymac MR MR
+Transparent
+Jonagold S York Imperial MR
+Jonathan S
+z
+MR = moderately resistant. SpeciNc control needed under high
+disease pressure.
+S = susceptible. Control usually needed where disease is prevalent.
+HS = highly susceptible. Control always needed where disease is
+prevalent. These cultivars should receive Nrst priority when control is
+required.
+See Bitter Rot of Apple for more information.
+Data compiled by K. S. Yoder and A. R. Biggs from personal
+observations and the following resource:
+A Grower’s Guide to Apple Insects and Diseases in the Southeast.
+1993. Alabama Cooperative Extension Service, Auburn University,
+Circular ANR-838. Ed. J. R. McVay, J. F. Walgenbach, E. J. Sikora, and T.
+B. Sutton.

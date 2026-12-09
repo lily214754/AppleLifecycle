@@ -1,0 +1,18 @@
+{
+ "qid": "e012",
+ "question": "What features help identify an adult apple maggot fly?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What features help identify an adult apple maggot fly?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

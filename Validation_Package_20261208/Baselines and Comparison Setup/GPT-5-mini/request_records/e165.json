@@ -1,0 +1,16 @@
+{
+ "qid": "e165",
+ "question": "What causes black pox in apple, and which tree organs can it affect?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What causes black pox in apple, and which tree organs can it affect?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

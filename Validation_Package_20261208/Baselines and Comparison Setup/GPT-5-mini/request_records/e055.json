@@ -1,0 +1,16 @@
+{
+ "qid": "e055",
+ "question": "Why must tree size be considered when comparing apple productivity on different rootstocks?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why must tree size be considered when comparing apple productivity on different rootstocks?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

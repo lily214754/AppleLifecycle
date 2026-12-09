@@ -1,0 +1,18 @@
+{
+ "qid": "e123",
+ "question": "What makes a crescent-shaped scar on young apple fruit, and how can fallen fruit affect this pest?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What makes a crescent-shaped scar on young apple fruit, and how can fallen fruit affect this pest?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

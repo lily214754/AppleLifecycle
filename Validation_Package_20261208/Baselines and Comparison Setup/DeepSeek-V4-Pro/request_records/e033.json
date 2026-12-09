@@ -1,0 +1,18 @@
+{
+ "qid": "e033",
+ "question": "Which familiar rootstock is used as the general vigour comparison for J-TE-H?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which familiar rootstock is used as the general vigour comparison for J-TE-H?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

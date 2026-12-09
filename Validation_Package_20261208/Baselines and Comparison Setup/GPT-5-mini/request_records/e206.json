@@ -1,0 +1,16 @@
+{
+ "qid": "e206",
+ "question": "Are there restrictions to grafting my own apple trees?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Are there restrictions to grafting my own apple trees?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

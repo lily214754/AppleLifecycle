@@ -1,0 +1,16 @@
+{
+ "qid": "e139",
+ "question": "What benefits and limitation does tissue culture offer for apple rootstock propagation?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What benefits and limitation does tissue culture offer for apple rootstock propagation?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

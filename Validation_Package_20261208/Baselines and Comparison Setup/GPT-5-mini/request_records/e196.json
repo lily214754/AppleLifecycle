@@ -1,0 +1,16 @@
+{
+ "qid": "e196",
+ "question": "What are the trade-offs of planting an apple graft union too low or too high?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What are the trade-offs of planting an apple graft union too low or too high?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

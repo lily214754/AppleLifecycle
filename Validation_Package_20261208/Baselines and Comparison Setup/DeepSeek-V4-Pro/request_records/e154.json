@@ -1,0 +1,18 @@
+{
+ "qid": "e154",
+ "question": "Which pathogen and cultivar susceptibility are reported for Brooks spot?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which pathogen and cultivar susceptibility are reported for Brooks spot?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

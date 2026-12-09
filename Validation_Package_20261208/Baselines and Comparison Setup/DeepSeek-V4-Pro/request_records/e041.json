@@ -1,0 +1,18 @@
+{
+ "qid": "e041",
+ "question": "What growth and management limitations are described for Mark rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What growth and management limitations are described for Mark rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e002",
+ "question": "How should I decide when to pick an apple cultivar?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How should I decide when to pick an apple cultivar?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

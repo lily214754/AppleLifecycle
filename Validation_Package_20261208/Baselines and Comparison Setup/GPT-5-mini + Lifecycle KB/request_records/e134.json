@@ -1,0 +1,14 @@
+{
+ "qid": "e134",
+ "arm": "gpt_kb",
+ "turn": "initial",
+ "body_without_prompt": {
+  "model": "gpt-5-mini",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ },
+ "prompt_file": "analysis/eapple_prior_lane_20261028/calls/e134/v3p2/initial/writer_prompt.txt",
+ "prompt_chars": 88784
+}

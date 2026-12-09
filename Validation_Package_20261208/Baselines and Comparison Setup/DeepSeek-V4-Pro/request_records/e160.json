@@ -1,0 +1,18 @@
+{
+ "qid": "e160",
+ "question": "What measures can reduce apple cork spot, and what precautions apply to calcium sprays?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What measures can reduce apple cork spot, and what precautions apply to calcium sprays?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e177",
+ "question": "How can days after full bloom and colour changes help assess apple harvest maturity?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can days after full bloom and colour changes help assess apple harvest maturity?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

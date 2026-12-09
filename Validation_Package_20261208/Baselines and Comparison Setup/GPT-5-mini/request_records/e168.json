@@ -1,0 +1,16 @@
+{
+ "qid": "e168",
+ "question": "Why can blister spot cause economic loss without reducing apple yield?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why can blister spot cause economic loss without reducing apple yield?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

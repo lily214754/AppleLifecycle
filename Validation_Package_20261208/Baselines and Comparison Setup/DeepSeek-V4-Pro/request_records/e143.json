@@ -1,0 +1,18 @@
+{
+ "qid": "e143",
+ "question": "What is an apple fruiting spur, and why does spur density vary?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is an apple fruiting spur, and why does spur density vary?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

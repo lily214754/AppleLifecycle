@@ -1,0 +1,18 @@
+{
+ "qid": "e119",
+ "question": "What planting-material quality considerations matter when establishing an apple nursery row?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What planting-material quality considerations matter when establishing an apple nursery row?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

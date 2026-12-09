@@ -1,0 +1,18 @@
+{
+ "qid": "e024",
+ "question": "How is G.202 characterised for tree size and disease or pest resistance?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How is G.202 characterised for tree size and disease or pest resistance?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e030",
+ "question": "How is G.890 described relative to M.7 and for disease resistance?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How is G.890 described relative to M.7 and for disease resistance?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

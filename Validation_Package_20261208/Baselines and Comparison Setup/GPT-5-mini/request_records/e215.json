@@ -1,0 +1,16 @@
+{
+ "qid": "e215",
+ "question": "What are the tree size, precocity, winter hardiness, suckering and support characteristics of apple trees on an M.27 or M.9 interstem over MM.111 rootstock?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What are the tree size, precocity, winter hardiness, suckering and support characteristics of apple trees on an M.27 or M.9 interstem over MM.111 rootstock?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

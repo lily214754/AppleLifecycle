@@ -1,0 +1,18 @@
+{
+ "qid": "e186",
+ "question": "Why should fire-blight risk be assessed for the scion–rootstock combination rather than either component alone?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why should fire-blight risk be assessed for the scion–rootstock combination rather than either component alone?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

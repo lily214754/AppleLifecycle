@@ -1,0 +1,18 @@
+{
+ "qid": "e228",
+ "question": "Which junipers, hawthorns and crab apples are resistant to cedar rust diseases and could be chosen for plantings near apples?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which junipers, hawthorns and crab apples are resistant to cedar rust diseases and could be chosen for plantings near apples?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

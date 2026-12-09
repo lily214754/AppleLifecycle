@@ -1,0 +1,18 @@
+{
+ "qid": "e091",
+ "question": "Why should the graft union of a dwarf apple tree remain above the soil?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why should the graft union of a dwarf apple tree remain above the soil?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

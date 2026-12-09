@@ -1,0 +1,16 @@
+{
+ "qid": "e218",
+ "question": "What does precocity mean for an apple orchard, and how do apple varieties differ in it?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What does precocity mean for an apple orchard, and how do apple varieties differ in it?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

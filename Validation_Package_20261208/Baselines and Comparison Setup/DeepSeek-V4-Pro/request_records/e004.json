@@ -1,0 +1,18 @@
+{
+ "qid": "e004",
+ "question": "Why should apple fruit be thinned, and what should a grower consider when choosing the timing of thinning?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why should apple fruit be thinned, and what should a grower consider when choosing the timing of thinning?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

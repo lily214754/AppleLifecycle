@@ -1,0 +1,18 @@
+{
+ "qid": "e048",
+ "question": "How do European descriptions characterise Supporter 4 for vigour and fire blight?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How do European descriptions characterise Supporter 4 for vigour and fire blight?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

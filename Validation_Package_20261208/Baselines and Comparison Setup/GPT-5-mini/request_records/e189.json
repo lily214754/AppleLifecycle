@@ -1,0 +1,16 @@
+{
+ "qid": "e189",
+ "question": "How can white rot affect the appearance and texture of apple fruit?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How can white rot affect the appearance and texture of apple fruit?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

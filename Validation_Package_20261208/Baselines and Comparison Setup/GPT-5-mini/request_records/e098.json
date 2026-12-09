@@ -1,0 +1,16 @@
+{
+ "qid": "e098",
+ "question": "How should a grower choose an apple pollinizer cultivar?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How should a grower choose an apple pollinizer cultivar?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

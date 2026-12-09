@@ -1,0 +1,16 @@
+{
+ "qid": "e117",
+ "question": "How should nursery apple trees showing Nectria cankers be handled before planting?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How should nursery apple trees showing Nectria cankers be handled before planting?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

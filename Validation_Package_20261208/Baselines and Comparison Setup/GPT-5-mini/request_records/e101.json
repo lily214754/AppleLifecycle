@@ -1,0 +1,16 @@
+{
+ "qid": "e101",
+ "question": "How are clonal apple rootstocks propagated in a stool bed?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How are clonal apple rootstocks propagated in a stool bed?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "qid": "e085",
+ "question": "Why can the same apple cultivar reach harvest maturity at different dates in different years?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why can the same apple cultivar reach harvest maturity at different dates in different years?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

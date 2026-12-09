@@ -1,0 +1,18 @@
+{
+ "qid": "e090",
+ "question": "Does high fire-blight resistance in Delicious remove the risk after physical injury?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Does high fire-blight resistance in Delicious remove the risk after physical injury?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

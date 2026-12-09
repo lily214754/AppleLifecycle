@@ -1,0 +1,16 @@
+{
+ "qid": "e150",
+ "question": "Why can heavy orchard soils increase both Phytophthora and fire-blight risk through different mechanisms?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why can heavy orchard soils increase both Phytophthora and fire-blight risk through different mechanisms?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

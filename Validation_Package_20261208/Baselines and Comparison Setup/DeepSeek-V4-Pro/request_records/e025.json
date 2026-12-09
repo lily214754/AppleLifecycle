@@ -1,0 +1,18 @@
+{
+ "qid": "e025",
+ "question": "How does G.210 compare with M.7, and which disease resistances are reported?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does G.210 compare with M.7, and which disease resistances are reported?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

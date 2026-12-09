@@ -1,0 +1,18 @@
+{
+ "qid": "e117",
+ "question": "How should nursery apple trees showing Nectria cankers be handled before planting?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How should nursery apple trees showing Nectria cankers be handled before planting?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e191",
+ "question": "Why can two seedlings grown from the same apple differ from each other and from the parent tree?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why can two seedlings grown from the same apple differ from each other and from the parent tree?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

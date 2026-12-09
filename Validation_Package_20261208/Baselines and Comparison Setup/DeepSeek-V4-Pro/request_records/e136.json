@@ -1,0 +1,18 @@
+{
+ "qid": "e136",
+ "question": "How does the stage of tarnished plant bug feeding affect apple injury?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does the stage of tarnished plant bug feeding affect apple injury?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

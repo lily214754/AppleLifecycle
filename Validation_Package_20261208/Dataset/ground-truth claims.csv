@@ -1,0 +1,1358 @@
+qid,claim_id,role,claim
+e001,e001.v2.g001,core,Apple trees need their winter chilling requirement met before spring growth.
+e001,e001.v2.g002,core,"After chilling, warmth supplies the heat requirement for spring growth and subsequent bloom."
+e001,e001.v2.g003,core,Year-to-year winter and spring temperature variation changes when chilling and heating requirements are met and therefore bloom timing.
+e001,e001.v2.g004,detail,The source gives a general chilling requirement of 800–1200 hours.
+e001,e001.v2.g005,detail,The source identifies 40–45°F as the optimal chilling temperature.
+e001,e001.v2.g006,detail,Winter chilling permits trees to overcome dormancy.
+e001,e001.v2.g007,detail,The source describes the post-chilling growing-degree-hour requirement using temperatures above 40°F.
+e001,e001.v2.g008,detail,"Leaves emerge before bloom, which follows approximately 3–4 weeks later."
+e001,e001.v2.g009,detail,Bloom at a single location can vary by two or more weeks between years.
+e001,e001.v2.g010,detail,"In the source's Northern Hemisphere comparison, warmer climates with shorter, milder winters generally bloom earlier."
+e001,e001.v2.g011,detail,The source's general regional example is mid-April bloom in western North Carolina versus mid-May in Minnesota; these months are not a Victorian calendar.
+e002,e002.v2.g001,core,Harvest timing depends on intended use: fruit for immediate consumption may stay on the tree longer than fruit intended for cold storage.
+e002,e002.v2.g002,core,Cultivar harvest dates must be interpreted for the location and climate.
+e002,e002.v2.g003,core,Background peel colour is an indicator for deciding harvest maturity.
+e002,e002.v2.g004,core,Flesh firmness is an indicator for deciding harvest maturity.
+e002,e002.v2.g005,core,Starch content is an indicator for deciding harvest maturity.
+e002,e002.v2.g006,detail,Fruit can generally be harvested over a couple of weeks.
+e002,e002.v2.g007,detail,Naturally dropped fruit is usually overripe.
+e002,e002.v2.g008,detail,"For some cultivars, background peel colour changes from greenish to yellow as fruit ripens."
+e002,e002.v2.g009,detail,Flesh may change from greenish to yellow or white as apples mature.
+e002,e002.v2.g010,detail,Apple flesh often softens as fruit matures.
+e002,e002.v2.g011,detail,"Starch is converted to sugar during maturation, reducing starchy flavour."
+e002,e002.v2.g012,detail,Fruit ready for immediate consumption lacks a starchy flavour.
+e002,e002.v2.g013,detail,The source says sun-exposed apples ripen more quickly than shaded fruit inside the canopy.
+e002,e002.v2.g014,detail,"For long-term controlled-atmosphere storage, pressure testers measure flesh firmness to assess harvest timing."
+e002,e002.v2.g015,detail,"For long-term controlled-atmosphere storage, refractometers measure percent Brix as a sugar-content indicator."
+e002,e002.v2.g016,detail,A starch–iodine test helps determine optimal harvest timing for long-term controlled-atmosphere storage.
+e003,e003.v2.g001,core,Drought stress occurs when the apple tree's water demand exceeds supply.
+e003,e003.v2.g002,core,Drought stress can cause wilting.
+e003,e003.v2.g003,core,Waterlogging excludes soil oxygen and can severely injure apple roots.
+e003,e003.v2.g004,core,"Established, deep-rooted trees on standard or semi-dwarf rootstocks tolerate short droughts better than shallow-rooted young trees or trees on dwarf rootstocks."
+e003,e003.v2.g005,core,Rootstocks differ in resistance to excess-water problems; their waterlogging response is not uniformly the same.
+e003,e003.v2.g006,detail,Water-demand/supply imbalance is a common cause of tree decline or death.
+e003,e003.v2.g007,detail,Drought can cause leaf yellowing.
+e003,e003.v2.g008,detail,Drought can cause early leaf fall.
+e003,e003.v2.g009,detail,Drought can cause premature fruit ripening.
+e003,e003.v2.g010,detail,Drought can cause fruit drop.
+e003,e003.v2.g011,detail,Combined drought and heat stress can cause leaf scorch.
+e003,e003.v2.g012,detail,Scorched leaf edges dry out.
+e003,e003.v2.g013,detail,Scorched leaves turn brown.
+e003,e003.v2.g014,detail,M.26 is an example of a rootstock whose established trees tolerate short droughts.
+e003,e003.v2.g015,detail,MM.111 is an example of a rootstock whose established trees tolerate short droughts.
+e003,e003.v2.g016,detail,M.27 is a shallow-rooted dwarf example sensitive to drought stress.
+e003,e003.v2.g017,detail,M.9 is a shallow-rooted dwarf example sensitive to drought stress.
+e003,e003.v2.g018,detail,Dwarf stocks bear more fruit per unit leaf area than standard or semi-dwarf stocks.
+e003,e003.v2.g019,detail,Relatively heavy fruit loading increases transpirational water loss under drought stress.
+e003,e003.v2.g020,detail,Waterlogged roots stop growing.
+e003,e003.v2.g021,detail,Waterlogging impairs mineral absorption.
+e003,e003.v2.g022,detail,Waterlogging causes leaf yellowing.
+e003,e003.v2.g023,detail,Leaves on waterlogged trees remain small.
+e003,e003.v2.g024,detail,Prolonged waterlogging can lead to root death.
+e003,e003.v2.g025,detail,"Waterlogging-associated yellowing generally starts low and inside the crown, then moves outward."
+e003,e003.v2.g026,detail,Waterlogging can cause premature fruit ripening.
+e003,e003.v2.g027,detail,Waterlogging can reduce fruit quality.
+e003,e003.v2.g028,detail,Wet-soil root systems become more susceptible to pathogenic infection.
+e003,e003.v2.g029,detail,Poorly drained apple sites are prone to Phytophthora root and crown rot.
+e003,e003.v2.g030,detail,Phytophthora-infected trees in poorly drained areas may decline over one or more years.
+e003,e003.v2.g031,detail,M.9 is relatively resistant to both flooding stress and Phytophthora root/crown rot.
+e003,e003.v2.g032,detail,M.7 is moderately susceptible to flooding/Phytophthora problems in the source's comparison.
+e003,e003.v2.g033,detail,MM.111 is moderately susceptible to flooding/Phytophthora problems in the source's comparison.
+e003,e003.v2.g034,detail,MM.106 is susceptible to these excess-water problems.
+e003,e003.v2.g035,detail,MM.104 is highly susceptible to these excess-water problems.
+e004,e004.v2.g001,core,Thinning reduces the current-season number of fruit per tree.
+e004,e004.v2.g002,core,Thinning increases the size of the remaining fruit.
+e004,e004.v2.g003,core,Thinning supports return bloom in the following season.
+e004,e004.v2.g004,core,Crop-load management must balance fruit size and return bloom against excessive yield reduction.
+e004,e004.v2.g005,core,"Chemical thinning timing depends on the chemical and fruit developmental stage, from bloom into early fruit development."
+e004,e004.v2.g006,core,Weather affects chemical thinning response and must be considered when choosing timing.
+e004,e004.v2.g007,core,Tree sensitivity and crop status affect thinning response and must be considered when choosing timing.
+e004,e004.v2.g008,detail,Thinning can increase next-season yield.
+e004,e004.v2.g009,detail,Thinning is an important determinant of annual orchard profitability.
+e004,e004.v2.g010,detail,Inadequate thinning leaves too many fruit.
+e004,e004.v2.g011,detail,Inadequate thinning results in small fruit.
+e004,e004.v2.g012,detail,Inadequate thinning reduces fruit quality.
+e004,e004.v2.g013,detail,Inadequate thinning reduces orchard profitability.
+e004,e004.v2.g014,detail,Inadequate thinning can reduce or eliminate flower-bud initiation for the next crop.
+e004,e004.v2.g015,detail,Overthinning can produce excessively large fruit.
+e004,e004.v2.g016,detail,Overthinning can reduce flesh firmness.
+e004,e004.v2.g017,detail,Overthinning can reduce fruit colour.
+e004,e004.v2.g018,detail,Overthinning can reduce postharvest life.
+e004,e004.v2.g019,detail,Crop load can be reduced by hand or chemical thinning.
+e004,e004.v2.g020,detail,Chemical thinning is typically preferred in the source's orchard context.
+e004,e004.v2.g021,detail,Hand thinning is costly.
+e004,e004.v2.g022,detail,Labour availability limits hand thinning.
+e004,e004.v2.g023,detail,"Hand thinning commonly occurs six to eight weeks after bloom, by which time a fruit-size penalty has already occurred."
+e004,e004.v2.g024,detail,Bloom level affects tree sensitivity to thinning.
+e004,e004.v2.g025,detail,Fruit number at application affects tree sensitivity to thinning.
+e004,e004.v2.g026,detail,Leaf area affects tree sensitivity to thinning.
+e004,e004.v2.g027,detail,Previous-season carbohydrate reserves affect thinning sensitivity.
+e004,e004.v2.g028,detail,Tree vigour affects thinning sensitivity.
+e004,e004.v2.g029,detail,Thinner concentration affects spray uptake.
+e004,e004.v2.g030,detail,Temperature and humidity at application affect spray uptake.
+e004,e004.v2.g031,detail,Application method and spray coverage affect uptake.
+e004,e004.v2.g032,detail,Drying conditions affect uptake.
+e004,e004.v2.g033,detail,Leaf epicuticular wax affects thinner uptake.
+e004,e004.v2.g034,detail,Temperature and humidity can compensate for one another in their effects on drying time and uptake.
+e004,e004.v2.g035,detail,Thinning response is related to the balance between photosynthetic carbohydrate supply and demand from competing tree organs.
+e004,e004.v2.g036,detail,"Fruit, shoots, roots and woody structure compete for carbohydrate supply."
+e004,e004.v2.g037,detail,Young fruit require currently produced carbohydrates for continued development after fertilization.
+e004,e004.v2.g038,detail,Young-fruit carbohydrate demand is associated with developmental stage and light level.
+e004,e004.v2.g039,detail,"After petal fall, growing fruit and shoots can raise carbohydrate demand faster than photosynthesis supplies it."
+e004,e004.v2.g040,detail,Cloudy weather or excessive heat can cause carbohydrate deficits after bloom.
+e004,e004.v2.g041,detail,Chemical thinners are thought to impose transient stress when fruit are sensitive to carbohydrate deficit.
+e004,e004.v2.g042,detail,Chemical thinners may create carbohydrate stress by reducing photosynthesis.
+e004,e004.v2.g043,detail,Chemical thinners may create carbohydrate stress by increasing respiration.
+e004,e004.v2.g044,detail,Chemical thinners may create carbohydrate stress by impeding carbohydrate transport to fruit.
+e004,e004.v2.g045,detail,Strong thinner-induced abscission is associated with three to five days of reduced carbohydrate availability immediately after application.
+e004,e004.v2.g046,detail,Warm temperatures combined with low light are associated with that post-application carbohydrate shortage.
+e004,e004.v2.g047,detail,"Depending on chemical, thinning can range from full bloom until fruit reach 20 mm diameter."
+e004,e004.v2.g048,detail,"Common chemical-thinning timings are full bloom, petal fall and 10–12 mm fruit diameter."
+e004,e004.v2.g049,detail,Bloom thinning can use caustic chemicals that damage flower pistils.
+e004,e004.v2.g050,detail,NAA is a source-stated hormone-type bloom thinner.
+e004,e004.v2.g051,detail,The source describes postbloom NAA (auxin-type) or BA (cytokinin-type) use at petal fall or 10–12 mm fruit diameter.
+e004,e004.v2.g052,detail,Hard-to-thin cultivars commonly receive two or three applications in the source's described practice.
+e004,e004.v2.g053,detail,"Empire, Gala, Jonamac, Macoun, Spur Delicious, Golden Delicious and Romes are source-listed hard-to-thin examples."
+e004,e004.v2.g054,detail,Easy-to-thin cultivars commonly receive one application at 10–12 mm in the source's described practice.
+e005,e005.v2.g001,core,Bitter pit is a physiological disorder of apple fruit.
+e005,e005.v2.g002,core,Calcium deficiency contributes to bitter pit.
+e005,e005.v2.g003,core,"Bitter pit produces small, brown, dried pits on the fruit surface."
+e005,e005.v2.g004,core,Foliar calcium application can reduce bitter-pit incidence.
+e005,e005.v2.g005,core,Crop-load management that promotes regular annual bearing helps reduce bitter-pit risk.
+e005,e005.v2.g006,detail,Early bitter-pit signs may be slight skin depressions without colour change.
+e005,e005.v2.g007,detail,Skin above the depressions can become darker green before brown pits appear.
+e005,e005.v2.g008,detail,Bitter-pit lesions can vary from few to numerous.
+e005,e005.v2.g009,detail,"Pits are more prevalent near the calyx end, although they may occur over much of the fruit surface."
+e005,e005.v2.g010,detail,"Sectioning a lesion reveals brown, dry, spongy tissue immediately beneath the skin."
+e005,e005.v2.g011,detail,Affected tissue is much softer than unaffected tissue.
+e005,e005.v2.g012,detail,Bitter pit may be absent visibly at harvest and develop during storage.
+e005,e005.v2.g013,detail,Bitter pit can cause substantial fruit losses.
+e005,e005.v2.g014,detail,Honeycrisp is a susceptible cultivar example.
+e005,e005.v2.g015,detail,Cortland is a susceptible cultivar example.
+e005,e005.v2.g016,detail,Northern Spy is a susceptible cultivar example.
+e005,e005.v2.g017,detail,Granny Smith is a susceptible cultivar example.
+e005,e005.v2.g018,detail,"Young trees with few, large fruit are especially prone to bitter pit."
+e005,e005.v2.g019,core,Excess nitrogen increases bitter-pit likelihood.
+e005,e005.v2.g020,core,Excess potassium increases bitter-pit likelihood.
+e005,e005.v2.g021,core,Fluctuating soil moisture increases bitter-pit likelihood.
+e005,e005.v2.g022,detail,Plan control options before planting susceptible cultivars.
+e005,e005.v2.g023,detail,Calcium nitrate is a source-stated foliar calcium example.
+e005,e005.v2.g024,detail,Regular crop loading can reduce fruit size and thereby reduce bitter pit.
+e006,e006.v2.g001,core,Necrotic leaf blotch produces irregular patches of dead tissue on mature leaves.
+e006,e006.v2.g002,core,Leaves in the middle of the shoot are most often affected.
+e006,e006.v2.g003,core,Necrotic blotches are bounded by leaf veins.
+e006,e006.v2.g004,core,Affected leaves subsequently yellow and fall.
+e006,e006.v2.g005,core,"Symptoms appear suddenly, almost overnight, in successive waves."
+e006,e006.v2.g006,detail,Blotch size varies greatly.
+e006,e006.v2.g007,detail,Yellowing begins about four days after blotches appear.
+e006,e006.v2.g008,detail,Affected leaves fall a few days after yellowing begins.
+e006,e006.v2.g009,detail,Some affected leaves fall while still green.
+e006,e006.v2.g010,detail,"In the source's Northern Hemisphere setting, symptom waves generally occur from June to August."
+e006,e006.v2.g011,detail,The disorder tends to become more common and severe later in summer.
+e006,e006.v2.g012,detail,Symptoms commonly appear after cool rainy weather is followed by hot summer weather.
+e006,e006.v2.g013,detail,"Defoliation varies between orchards and trees, from little or none to 50% or more."
+e007,e007.v2.g001,core,The tall-spindle system uses fully dwarfing rootstocks.
+e007,e007.v2.g002,core,Minimal pruning at planting is a key feature.
+e007,e007.v2.g003,core,Trees require a support system because dwarf-rooted trees cannot stand unsupported.
+e007,e007.v2.g004,core,Side branches are bent and secured horizontally to restrain vigour and increase productivity.
+e007,e007.v2.g005,core,"The system uses close planting, with home-garden spacing as close as four to five feet between trees."
+e007,e007.v2.g006,core,"When the top first reaches the support height, do not head it; allow it to flower, fruit and bend, cutting only after shoots become horizontal or lower."
+e007,e007.v2.g007,core,Oversized limbs must be removed to maintain small productive branches.
+e007,e007.v2.g008,detail,Nearly full production can be achieved within four years.
+e007,e007.v2.g009,detail,The system requires less space and permits planting a larger variety of fruit.
+e007,e007.v2.g010,detail,Training and pruning are relatively simple.
+e007,e007.v2.g011,detail,M.9 and B.9 are the source's fully dwarfing rootstock examples.
+e007,e007.v2.g012,detail,One support option is a ten-foot post for each tree.
+e007,e007.v2.g013,detail,Another support option is an individual smaller post supported by a one-wire trellis.
+e007,e007.v2.g014,detail,A four-wire trellis at least eight feet high is another option.
+e007,e007.v2.g015,detail,The described one-wire trellis uses posts at least four to five inches in diameter and ten feet long.
+e007,e007.v2.g016,detail,The described one-wire trellis posts are spaced about thirty feet apart.
+e007,e007.v2.g017,detail,The one-wire trellis uses number 9 or 10 wire at six to seven feet height.
+e007,e007.v2.g018,detail,A metal conduit post beside each tree is securely attached to the trellis wire.
+e007,e007.v2.g019,detail,Commercial tall-spindle plantings frequently use three feet between trees.
+e007,e007.v2.g020,detail,Plant with at least four to six inches of the upper rootstock above ground.
+e007,e007.v2.g021,detail,"The scion often joins the rootstock at an angle about twelve inches from the tree bottom, helping identify the rootstock."
+e007,e007.v2.g022,detail,Tie the tree to its support and secure new growth as it develops.
+e007,e007.v2.g023,detail,"At planting, remove a side branch only if it exceeds half the trunk diameter."
+e007,e007.v2.g024,detail,The source describes one or two high-nitrogen liquid fertiliser applications starting about three weeks after planting.
+e007,e007.v2.g025,detail,Maintain a continuous adequate moisture supply throughout the growing season.
+e007,e007.v2.g026,detail,A soaker hose along the tree bases is a simple watering option.
+e007,e007.v2.g027,detail,"Tape, rubber bands or weights can hold limbs horizontal."
+e007,e007.v2.g028,detail,"From the second year, remove limbs at least half the trunk diameter."
+e007,e007.v2.g029,detail,"Use an early horizontal bevel cut, with no bark on the top and some on the bottom, allowing weaker replacement shoots to emerge below."
+e007,e007.v2.g030,detail,"In year two, repeatedly pinch upper-half shoots when they are three to six inches long; the source's Northern Hemisphere timing is generally early June."
+e007,e007.v2.g031,detail,Trees can bear a few fruit in the second year.
+e007,e007.v2.g032,detail,"In year two, thin to one fruit per cluster spaced eight to ten inches apart."
+e007,e007.v2.g033,detail,Fruit production helps restrict growth and keep trees within their allotted space.
+e007,e007.v2.g034,detail,Continue normal fertilisation and pest control.
+e007,e007.v2.g035,detail,"In year three and later, remove large branches, generally exceeding three-quarters of an inch, using the bevel cut."
+e007,e007.v2.g036,detail,"In year three and later, pinch shoots at three to four inches and bend vigorous upright branches."
+e007,e007.v2.g037,detail,"In year three and later, thin fruit to a spacing no closer than six to eight inches."
+e007,e007.v2.g038,detail,Prematurely pruning the top stimulates vigorous unproductive growth and disrupts the fruit/vegetative balance.
+e007,e007.v2.g039,detail,Older horizontal branches that become unproductive can be removed or cut to a horizontal lateral.
+e007,e007.v2.g040,detail,Removing large limbs with the described bevel cut does not stimulate tree growth.
+e008,e008.v2.g001,core,Apples are climacteric: respiration rises sharply at the onset of ripening.
+e008,e008.v2.g002,core,Increased biosynthesis of flavour volatiles contributes to flavour development during ripening.
+e008,e008.v2.g003,core,"Organic acids break down during ripening, making fruit less acidic."
+e008,e008.v2.g004,core,"Starch converts to sugar during ripening, making fruit sweeter."
+e008,e008.v2.g005,core,The sugar-to-acid ratio increases during ripening and is a major determinant of perceived flavour.
+e008,e008.v2.g006,detail,"Fruit softens during ripening, changing its sensory texture."
+e008,e008.v2.g007,detail,Individual volatile compounds do not all change alike: some increase greatly during ripening and others do not.
+e008,e008.v2.g008,detail,A high sugar-to-acid ratio is associated with a sweet apple.
+e008,e008.v2.g009,detail,A low sugar-to-acid ratio is associated with a tart apple.
+e008,e008.v2.g010,detail,Sweetness or tartness cannot be inferred from absolute sugar or acid content alone; their balance matters.
+e009,e009.v2.g001,core,Rain water is absorbed through the fruit skin.
+e009,e009.v2.g002,core,Root water uptake also contributes to the water entering the fruit.
+e009,e009.v2.g003,core,This water uptake causes rapid enlargement of fruit cells.
+e009,e009.v2.g004,core,Pressure from enlarged cells strains and cracks the fruit skin.
+e009,e009.v2.g005,core,Cracking can be especially severe when heavy rain follows drought.
+e009,e009.v2.g006,detail,Some cultivars tend to crack in the second half of the growing season.
+e009,e009.v2.g007,detail,Cracking may be confined to the stem end or appear elsewhere on the fruit surface.
+e009,e009.v2.g008,detail,Cracking is most frequent during humid periods after rain.
+e009,e009.v2.g009,detail,Fruit on the canopy periphery is more likely to crack.
+e009,e009.v2.g010,detail,Fruit with high sugar concentrations is more likely to crack.
+e009,e009.v2.g011,detail,Russeted fruit is more likely to crack.
+e009,e009.v2.g012,detail,Gala appears to show differential cell expansion at maturity.
+e009,e009.v2.g013,detail,"Stayman, Fuji and Gala are source-listed cultivars especially prone to cracking."
+e010,e010.v2.g001,core,Growing-location environmental conditions can alter apple fruit shape.
+e010,e010.v2.g002,core,Evening temperatures during ripening can alter fruit shape.
+e010,e010.v2.g003,core,Spring frosts can alter fruit shape.
+e010,e010.v2.g004,core,Pests can alter fruit shape.
+e010,e010.v2.g005,detail,Red Delicious ripened with cool evenings is more elongated than in climates where evening temperatures remain above 80 degrees Fahrenheit.
+e011,e011.g01,core,"Store sound, uninjured fruit under cold, humid conditions."
+e011,e011.g02,core,Cultivar and harvest maturity influence storage life.
+e011,e011.g03,detail,The source recommends about 32°F and 95% relative humidity.
+e011,e011.g04,detail,Apples can freeze around 28–30°F.
+e011,e011.g05,detail,Smaller fruit generally store better than larger fruit.
+e011,e011.g06,core,"For home storage, keeping apples in plastic bags in the refrigerator crisper is usually recommended; the bags need not be ventilated unless too much humidity builds up."
+e011,e011.g07,detail,"Other fruit or vegetables emitting ethylene in the same container reduce apple storability, so apples are ideally stored by themselves or in a ventilated unit."
+e011,e011.m01,detail,Store apples in clean containers free of dirt and rotten fruit or other debris.
+e011,e011.m02,detail,"Under regular refrigerated storage at 32°F and 95% RH, storage of 30 to 90 days is achievable depending on variety before significant quality loss."
+e012,e012.g01,core,The adult fly is black with white stripes across the body.
+e012,e012.g02,core,The wings are clear with four black bands shaped somewhat like the letter F.
+e012,e012.g03,detail,The white stripes number four on the female and three on the male.
+e012,e012.g04,detail,A light patch is visible on the back.
+e012,e012.g05,detail,Adult body length is about 5 mm.
+e012,e012.m01,detail,The female's abdomen is more sharply pointed and curved than the male's.
+e012,e012.m02,detail,The adult has a wingspan of about ½ inch (13 mm).
+e013,e013.g01,core,Expanding spring leaves develop pale to bright cream-coloured spots.
+e013,e013.g02,core,These spots can become necrotic after summer heat and sun.
+e013,e013.g03,detail,Symptom severity differs among cultivars.
+e013,e013.m01,detail,"'Golden Delicious' and 'Jonathan' are severely affected, whereas 'Winesap' and 'McIntosh' are only mildly affected."
+e014,e014.g01,core,Root suckers arise from the roots or rootstock.
+e014,e014.g02,core,"Water sprouts originate from aboveground parts of the tree, which distinguishes them from root suckers."
+e014,e014.g03,detail,Root suckers compete with the main tree for water and nutrients.
+e014,e014.g04,detail,Root suckers are a prime feeding site for woolly apple aphids and a potential entry point for fire blight.
+e014,e014.m01,detail,Root suckers grow around the base of the tree.
+e015,e015.g01,core,Dwarfing rootstocks generally induce earlier flowering than vigorous rootstocks.
+e015,e015.g02,core,"Precocity is a rootstock's ability to induce fruitfulness, measured as the time from planting to when the cultivar produces flowers."
+e015,e015.g03,detail,Earlier cessation of shoot growth and allocation of assimilates to flower formation are proposed explanations rather than a fully resolved mechanism.
+e015,e015.m01,detail,A cultivar on a dwarfing rootstock may flower 5 or more years earlier than the same cultivar on a more vigorous rootstock.
+e016,e016.g01,core,Alnarp 2 produces trees about 85–90% of seedling size.
+e016,e016.g02,core,It is generally freestanding.
+e016,e016.g03,core,It is cold hardy.
+e016,e016.g04,core,"It is susceptible to fire blight, woolly apple aphid and collar rot."
+e016,e016.m01,detail,Alnarp 2 produces a semi-vigorous tree.
+e016,e016.m02,detail,A report from Canada indicates Alnarp 2 is sensitive to magnesium deficiency.
+e017,e017.g01,core,Antonovka 313 produces approximately standard-sized trees.
+e017,e017.g02,core,It is slow to begin bearing.
+e017,e017.g03,core,It is moderately cold hardy and may be susceptible to late-winter cold.
+e017,e017.g04,detail,Production is described as moderate.
+e017,e017.m01,detail,"Antonovka 313 produces a free-standing tree, although trees may lean slightly in some situations."
+e017,e017.m02,detail,Antonovka 313 is adapted to a wide range of soil conditions.
+e017,e017.m03,detail,Trees may produce some root suckers but few burrknots.
+e018,e018.g01,core,B.118 produces trees about 85% of seedling size.
+e018,e018.g02,core,It is cold hardy.
+e018,e018.g03,core,B.118 can be grown without support.
+e018,e018.g04,detail,It is more precocious than seedling rootstock.
+e018,e018.m01,core,B.118 is a semi-dwarfing rootstock.
+e018,e018.m02,detail,B.118 is moderately resistant to fire blight and crown rot.
+e019,e019.g02,core,B.490 roots easily from hardwood cuttings or in the stoolbed.
+e019,e019.g03,core,It is moderately resistant to collar rot.
+e019,e019.g05,core,B.490 is moderately resistant to fire blight.
+e020,e020.g01,core,B.491 is a very dwarfing rootstock with brittle wood and requires tree support.
+e020,e020.g02,core,B.491 is very susceptible to fire blight.
+e020,e020.g03,core,B.491 is very susceptible to Phytophthora.
+e020,e020.m01,core,B.491 is too dwarfing for most commercial situations.
+e021,e021.g01,core,"In general, B.9 is slightly more dwarfing than M.9."
+e021,e021.g02,core,B.9 has slightly higher yield efficiency than M.9.
+e021,e021.g03,core,It is cold hardy.
+e021,e021.m01,detail,B.9 produces a tree 35-40% of standard size.
+e022,e022.g01,core,G.11 is one of the more vigorous dwarfing rootstocks and produces a tree similar in size to M.26.
+e022,e022.g02,core,It is precocious.
+e022,e022.g03,core,"Trees need support, especially early in their life."
+e022,e022.g04,core,It has moderate fire blight resistance.
+e022,e022.g05,detail,It produces few burr knots and suckers.
+e022,e022.g06,core,It is moderately susceptible to woolly apple aphid and crown and root rot.
+e023,e023.g01,core,G.16 requires full tree support.
+e023,e023.g02,core,"G.16 is hypersensitive to at least one latent virus, so only virus-free budwood should be used."
+e023,e023.g03,core,It is susceptible to woolly apple aphid.
+e024,e024.g01,core,G.202 is slightly larger than M.26.
+e024,e024.g02,core,It is resistant to fire blight.
+e024,e024.g03,core,G.202 is resistant to phytophthora.
+e024,e024.g04,core,G.202 has good resistance to woolly apple aphid.
+e024,e024.m01,core,G.202 is a semi-dwarfing rootstock.
+e024,e024.m02,detail,Trees on G.202 are 30-40% of standard size.
+e025,e025.g01,core,G.210 is similar in size to M.7.
+e025,e025.g02,core,It is more productive and precocious than M.7.
+e025,e025.g03,core,It is resistant to fire blight and crown rot.
+e025,e025.m01,detail,G.210 is a semidwarfing rootstock.
+e026,e026.g01,core,G.214 produces trees about 30–35% of seedling size.
+e026,e026.g02,core,Trees require support.
+e026,e026.m01,detail,G.214 has vigour similar to M.9 Nic.29 and M.26.
+e027,e027.g01,core,"G.30 has brittle wood, and when brittle scions are budded or grafted onto it, trees may break at the union."
+e027,e027.g02,core,Trees on G.30 should be supported better than for most other rootstocks to prevent breakage.
+e027,e027.g03,detail,Tying branches to two or more wires has helped prevent tree breakage.
+e028,e028.g01,core,"G.41 is a full dwarf, similar in size to M.9 NAKBT337."
+e028,e028.g02,core,G.41 is highly resistant to fire blight.
+e028,e028.g03,core,G.41 is highly resistant to phytophthora.
+e028,e028.m01,detail,In initial tests G.41 appears to be tolerant of replant disease.
+e028,e028.m02,detail,Trees on G.41 are 50-55% of standard size.
+e029,e029.g01,core,G.65 is difficult to propagate by stooling.
+e029,e029.g02,core,It is susceptible to tomato ringspot virus.
+e029,e029.g03,core,It is susceptible to stem-grooving virus.
+e029,e029.g04,detail,Its dwarfing effect is closer to M.27 than M.9.
+e029,e029.g05,detail,The source does not recommend it for commercial planting.
+e029,e029.m01,detail,Errors in tissue-culture buildup of G.65 have hindered its U.S. distribution (limited commercial availability).
+e030,e030.g01,core,G.890 tree size is approximately the same as M.7.
+e030,e030.g02,core,It is more precocious and productive than M.7.
+e030,e030.g03,core,"It is resistant to fire blight, crown rot and woolly apple aphid."
+e030,e030.m01,detail,G.890 is a semidwarfing rootstock.
+e031,e031.g01,core,G.935 is slightly larger than M.26.
+e031,e031.g02,core,It is resistant to fire blight and crown rot.
+e031,e031.g03,core,It is not resistant to woolly apple aphid.
+e031,e031.g04,detail,It has yield efficiency similar to M.9.
+e031,e031.g05,detail,G.935 seems to induce wider-angled branching in the scion.
+e032,e032.g01,core,G.969 is a semi-dwarf rootstock in the M.7 to MM.106 vigour range.
+e032,e032.g02,core,It produces few burr knots and suckers.
+e032,e032.g03,core,"It is resistant to fire blight, crown rot and woolly apple aphid."
+e032,e032.m01,detail,G.969 is suggested for trial by growers desiring a freestanding tree (no tree support needed).
+e033,e033.g01,core,Early descriptions by Czech researchers compared J-TE-H tree size with M.26 EMLA.
+e034,e034.g01,core,M.26 is traditionally considered a dwarf rootstock but is one of the more vigorous dwarfing rootstocks.
+e034,e034.g02,core,M.26 is precocious and very productive.
+e034,e034.g03,core,It is susceptible to fire blight and crown rot.
+e035,e035.g01,core,M.27 is very dwarfing.
+e035,e035.g02,core,It needs permanent support.
+e035,e035.g03,core,Trees on M.27 are very precocious and productive.
+e035,e035.g04,detail,"M.27 is probably too dwarfing for most commercial situations except vigorous cultivars on vigorous sites, but might be considered for home gardens where a small tree is desirable."
+e036,e036.g01,core,M.4 produces trees about 75–80% of standard size.
+e036,e036.g02,core,Trees on M.4 tend to lean and may require trunk support.
+e036,e036.m01,core,M.4 is a slightly dwarfing rootstock.
+e037,e037.g01,core,"M.7 is semi-dwarfing, about 60–70% of seedling size."
+e037,e037.g02,core,It produces many root suckers.
+e037,e037.g03,core,Trees on M.7 may lean with some cultivars and may require trunk support.
+e037,e037.g04,detail,"Trees with cultivars such as Gala, Stayman and Granny Smith tend to lean excessively and require support."
+e038,e038.g01,core,"M.9 has poor anchorage due to brittle roots and a high fruit:wood ratio, and requires full tree support."
+e038,e038.g02,core,M.9 is very susceptible to fire blight.
+e038,e038.g03,core,M.9 is very susceptible to woolly apple aphid.
+e038,e038.g04,detail,It is very precocious and yield efficient.
+e038,e038.g05,detail,It is fairly resistant to crown and root rot.
+e038,e038.g06,detail,M.9 produces moderate amounts of root suckers and many burr knots.
+e039,e039.g01,core,MM.106 is highly susceptible to crown and root rot.
+e039,e039.g02,core,Poorly drained or wet planting conditions are unsuitable for this rootstock.
+e040,e040.g01,core,"MM.111 is one of the more vigorous semi-dwarf rootstocks, producing a tree about 85–100% the size of seedling."
+e040,e040.g03,core,It is resistant to woolly apple aphid.
+e040,e040.g05,detail,MM.111 is fairly winter hardy.
+e040,e040.m01,core,MM.111 is quite tolerant to fire blight and to crown and root rots.
+e041,e041.g01,core,"Mark is a cold-hardy, very precocious dwarf rootstock requiring support."
+e041,e041.g02,core,"On Mark, tree vigour may decline earlier than desired when young trees are allowed to carry heavy crops before reaching the desired tree size."
+e041,e041.g03,core,It is susceptible to fire blight.
+e041,e041.g04,core,"Root mass proliferation (RMP), a tumorous swelling at or below the ground line common in older trees on Mark, often results in highly variable performance and lack of uniformity."
+e041,e041.g05,core,"Mark is particularly drought sensitive, and irrigation is recommended even where it is usually considered optional."
+e041,e041.g06,detail,It produces many burr knots but few suckers.
+e042,e042.g01,core,Ottawa 3 roots poorly in stool beds.
+e042,e042.g02,core,It is sensitive to stem-grooving virus.
+e042,e042.g05,core,Micropropagation can be used for propagation.
+e043,e043.g01,core,P.18 is a nondwarfing rootstock with vigour similar to seedling.
+e043,e043.g02,core,It is generally freestanding.
+e043,e043.g03,core,It is susceptible to woolly apple aphid.
+e043,e043.g04,detail,It produces few burr knots and suckers.
+e043,e043.m01,core,P.18 is moderately susceptible to fire blight.
+e044,e044.g01,core,P.2 is a dwarfing rootstock slightly more dwarfing than M.9 NAKBT-337.
+e044,e044.g02,core,It is cold hardy.
+e044,e044.g03,core,It is susceptible to fire blight and woolly apple aphid.
+e044,e044.g04,detail,It is fairly resistant to crown and root rot.
+e045,e045.g01,core,"P.22 is very dwarfing, similar to M.27."
+e045,e045.g02,core,It requires support.
+e045,e045.g03,core,It is very susceptible to woolly apple aphid.
+e045,e045.m01,core,P.22 is moderately susceptible to fire blight.
+e045,e045.m02,detail,P.22 is probably too dwarfing for most commercial situations but may suit home gardeners wanting very small trees (under 6 ft tall).
+e046,e046.g01,core,"Because seedling rootstocks are not clonal, more tree-to-tree variation is expected than with clonal rootstocks."
+e046,e046.g02,core,They produce large standard-sized trees.
+e046,e046.g03,core,Trees on seedling rootstocks are relatively nonprecocious.
+e046,e046.g04,detail,They are generally freestanding and cold hardy.
+e046,e046.g05,detail,They usually produce few burr knots and suckers.
+e046,e046.m01,detail,Trees on seedling rootstocks generally have good survival and do not have serious disease problems.
+e046,e046.m02,detail,Well-pruned mature trees on seedling are typically about 16–18 ft tall with a canopy diameter of about 13–16 ft.
+e047,e047.g01,core,Supporter 1 was derived from M.9 crossed with Malus baccata.
+e048,e048.g01,core,European descriptions place Supporter 4 in the M.26 vigour range.
+e048,e048.g02,core,It is susceptible to fire blight.
+e049,e049.g01,core,V.1 is in the M.26 tree-size class.
+e049,e049.g02,core,V.1 yield and yield efficiency are usually greater than M.26.
+e049,e049.g03,detail,It is cold hardy.
+e049,e049.g04,detail,Some fire blight resistance is reported.
+e050,e050.g01,core,V.3 is slightly smaller than M.9 EMLA.
+e050,e050.g02,core,Yield and yield efficiency are similar to M.9 EMLA.
+e050,e050.g03,detail,It is cold hardy.
+e050,e050.g04,detail,Some fire blight resistance is reported.
+e051,e051.g01,core,"Practices that increase the proportion of biomass going into fruit rather than wood or leaves tend to reduce tree size and vigour, and an adequate crop load does this."
+e051,e051.g02,core,Annual crops distributed through the tree and carried to maturity help limit vigour.
+e051,e051.m01,core,Maintaining an adequate crop load each year is the most cost-effective means of controlling tree size.
+e051,e051.m02,detail,A crop reduction (for example after stress) can lead to subsequent excessive growth.
+e052,e052.g01,core,"EMLA rootstocks are virus-free ('cleaned up') versions of the original Malling rootstocks, which contained some viruses, many of them latent."
+e052,e052.g02,core,Virus removal can increase vigour.
+e052,e052.g03,detail,Virus-free rootstocks are generally about 10% more vigorous than virus-infected material.
+e052,e052.m01,detail,"Because virus-free rootstocks are more vigorous, some growers prefer the less vigorous virus-infected versions, so some nurseries sell M.9 as well as M.9 EMLA."
+e053,e053.g01,core,"Young scab lesions on leaves are velvety brown to olive green with feathery, indistinct margins."
+e053,e053.g02,core,"Young leaves with sheet scab often shrivel and fall, and petiole infections cause premature leaf abscission."
+e053,e053.g03,detail,"Young leaves may become curled, dwarfed and distorted when infections are numerous."
+e053,e053.m01,detail,The first scab lesions often occur on the lower surfaces of leaves as they emerge in spring.
+e053,e053.m02,detail,"As an infected leaf ages, tissue adjacent to the lesion thickens and the leaf surface becomes deformed."
+e054,e054.g01,core,"Early in the season the cuticle does not expand adequately as internal fruit tissues grow, very small cracks develop in the skin, the cells under the cracks die and cork cells form."
+e054,e054.g02,core,It gives the skin a rough brown appearance.
+e054,e054.g03,detail,Skin russetting does not affect flavour or eating quality.
+e054,e054.g04,detail,Russetted fruit may shrivel in storage.
+e054,e054.g05,detail,Golden Delicious russetting has been associated with wet conditions during the first 60 days after bloom.
+e054,e054.m01,detail,Cultivars with thin cuticles are most likely to russet; Golden Delicious is very prone because it has an amorphous cuticle.
+e054,e054.m02,detail,"Copper fungicide sprays during the early season cause russetting, and certain pesticides can exacerbate it."
+e054,e054.m03,detail,"Frost during bloom can injure skin tissue without killing the flower or fruitlet, causing a ring of russet (frost ring)."
+e055,e055.g01,core,"Rootstock evaluations compare trees of different size, which makes how best to determine productivity a long-standing problem for pomologists."
+e056,e056.g01,core,The timing of T-budding depends on bud maturity and on the bark slipping (peeling) on the stock being budded.
+e056,e056.g02,core,"Chip budding can be used when the bark is not slipping, for example in early spring before growth begins or in early summer when growth ceases due to drought."
+e056,e056.g03,detail,Both attach a selected scion bud to a rootstock.
+e056,e056.m01,detail,In a normal season T-budding is possible from June to September (northern-hemisphere calendar).
+e057,e057.g01,core,The cambium of the scion must align with the cambium of the rootstock for a successful union.
+e057,e057.g02,core,Cambium is the thin growing layer between wood and bark.
+e057,e057.g03,detail,Cambium produces xylem inward and phloem outward.
+e057,e057.m01,detail,The cambium is the source of all growth in diameter of the woody stem.
+e058,e058.g01,core,"Use healthy, virus-free propagation material."
+e058,e058.g02,core,Virus testing of imported propagation materials has been the most important measure for preventing the introduction and spread of unwanted viruses.
+e058,e058.g03,core,Eradicate contaminated trees; removing infected plant parts and replacing dead trees limits virus spread.
+e058,e058.g04,detail,"Where tomato ringspot virus is endemic, minimise alternative weed hosts (deciduous weeds) and reduce nematode vector populations."
+e058,e058.m01,detail,"Apple virus diseases are mainly spread through vegetative propagation, which is why virus-free propagation material is the main control."
+e059,e059.g01,detail,The disease is associated with tomato ringspot virus.
+e059,e059.g02,core,The source describes a resistant scion grafted onto a virus-tolerant rootstock as the combination that develops the disease.
+e059,e059.g03,detail,"A tolerant rootstock harbours the virus without suffering from it, so it can carry the virus to a resistant scion."
+e059,e059.m01,core,"Symptom severity is influenced by the scion/rootstock combination: 'Delicious' on MM.106 produces extreme symptoms, whereas 'Golden Delicious', 'Empire' and 'York' seldom show symptoms even when the rootstock is infected."
+e059,e059.m02,detail,Avoid planting AUND-prone combinations such as 'Delicious'/MM.106.
+e060,e060.g01,core,Yield efficiency relates fruit yield to trunk cross-sectional area.
+e060,e060.g02,core,It permits comparisons that account for differences in tree size.
+e060,e060.g03,detail,The source measures trunk size about 12 inches above the graft union.
+e060,e060.g04,detail,Yield efficiency is not the same as yield per acre.
+e060,e060.m01,detail,Trunk size near the graft union is less affected by canopy pruning and is well correlated with the size of an unpruned canopy.
+e060,e060.m02,detail,"A potential pitfall is trees spaced closer than canopy dimensions suggest (e.g. super spindle and tall spindle), where validity of yield efficiency is uncertain."
+e061,e061.g01,core,White fanlike mycelial mats may occur under loosened crown bark.
+e061,e061.g02,core,Dark shoestring-like rhizomorphs under bark are diagnostic signs.
+e061,e061.g03,core,Infected root wood may look bleached and be spongy or stringy.
+e061,e061.g04,detail,"Honey-coloured mushrooms can occur at the base, but their production is erratic."
+e061,e061.m01,detail,"Diagnosis is made by removing soil from around the bases of declining trees or pulling trees out, and removing the outer bark of roots and crown."
+e062,e062.g01,core,Maintaining crop load can reduce vegetative vigour.
+e062,e062.g02,core,Training and pruning can influence tree size.
+e062,e062.g03,core,Withholding water or nutrients and competition with other plants can control tree size.
+e062,e062.g04,detail,"Cultivar choice, growth regulators and site conditions are additional approaches listed by the source."
+e062,e062.m01,detail,"Root pruning, girdling/ringing, twisting or cracking branches, root-restricting containers, and planting density and design are further listed methods."
+e062,e062.m02,core,Any practice increasing the harvest index (proportion of biomass going into fruit rather than wood or leaves) tends to reduce tree size and vigour.
+e063,e063.g01,core,Small brown lesions enlarge into sunken or saucer-shaped depressions.
+e063,e063.g02,core,Rot extends inward in a V-shaped pattern toward the core.
+e063,e063.g03,core,Under humid conditions salmon-pink spore masses can develop.
+e063,e063.g04,detail,Fruit may shrivel into mummies that remain on the tree.
+e063,e063.g05,detail,Symptoms may be delayed until fruit begins to mature despite earlier infection.
+e063,e063.m01,detail,"When lesions reach about 1 inch in diameter, fungal fruiting bodies appear near the lesion centre; spore masses are often in concentric circles."
+e063,e063.m02,detail,Under dry conditions the spore mass appears crystalline.
+e064,e064.g01,core,"Black pox can affect bark, foliage and fruit."
+e064,e064.g02,core,"Fruit lesions are small, black, circular and slightly sunken."
+e064,e064.m01,detail,"Twig infection first appears on current-season twigs as well-defined, conical, shiny black lesions; smooth-barked twigs remain susceptible for several years."
+e064,e064.m02,detail,Leaf lesions begin as red halos with light green centres and become tan to brown with purple borders; severe leaf infection may cause defoliation.
+e065,e065.g01,core,"Although trees of all ages can be infected, most trees that die are at least ten years old."
+e065,e065.g02,core,Root decay causes thinning foliage and progressive decline.
+e065,e065.g03,detail,Weakened trees may lean or break near the soil line.
+e066,e066.g01,core,Small purple leaf spots enlarge and develop tan to brown centres with purple margins.
+e066,e066.g02,core,"After a few weeks, secondary enlargement of the spots gives the lesions their characteristic frogeye appearance; as a lesion ages, concentric rings develop around the original infection point."
+e066,e066.g03,detail,Severe infection can cause defoliation.
+e066,e066.g04,detail,Repeated defoliation reduces tree vigour.
+e066,e066.m01,detail,"Leaf symptoms first occur in early spring as leaves unfold, on upper leaf surfaces, enlarging to lesions 1/8 to 1/4 inch in diameter."
+e066,e066.m02,detail,Small black pycnidia occasionally grow in the lesion centre.
+e067,e067.g01,core,Young Mutsu fruit are particularly susceptible during a roughly six-week period beginning about two weeks after petal fall.
+e067,e067.g02,core,"The bacterium overwinters in a high percentage of apple buds, in leaf scars, and in diseased fruit on the orchard floor."
+e067,e067.g03,core,It can persist as an epiphyte on orchard foliage and fruit.
+e068,e068.g01,core,Blue mold commonly enters through wounds.
+e068,e068.g02,core,Rapid cooling reduces its development.
+e068,e068.g03,core,Controlled-atmosphere storage can reduce development.
+e068,e068.g04,detail,"Stem punctures, bruises and scratches are possible entry sites."
+e068,e068.g05,detail,Maintaining appropriate storage temperatures and marketing fruit before decay develops reduce losses.
+e068,e068.m01,core,"Inoculation of fruit going into storage likely occurs mainly from the superficial-scald drench solution, whose spore load builds with each drenched bin if the solution is not changed regularly; contaminated packinghouse water also inoculates fruit."
+e068,e068.m02,detail,"Infections sometimes occur through lenticels, especially when lenticels are cracked after sudden water following dryness or bruised late in storage when fruit is weakened."
+e068,e068.m03,detail,Fruit under controlled atmosphere keeps natural resistance to blue mold longer than fruit in regular cold storage; cold temperatures inhibit initiation of infection more than decay development.
+e068,e068.m04,detail,"Spores survive season to season on contaminated bins, a source of inoculum."
+e069,e069.g01,core,"Brooks spot appears as irregular, slightly sunken dark green lesions typically on the calyx end of immature fruit; as fruit matures they turn dark red or purple on red areas and remain dark green on green or yellow areas."
+e069,e069.g02,core,Brooks spot shows little browning of the flesh underneath the lesion.
+e069,e069.m01,core,Brooks spot usually appears earlier in the season than the physiological disorders it is confused with.
+e070,e070.g01,detail,Burr knots are root initials on the aboveground portion of the apple trunk.
+e070,e070.g02,core,High humidity and low light favour their development.
+e070,e070.g03,core,The source describes favourable temperatures of about 68–95°F.
+e070,e070.m01,core,"Some rootstocks, such as M.7, M.9, M.26, MM.106 and MM.111, are more prone to burr knots than others."
+e070,e070.m02,detail,Tree guards or tubes around the trunk enhance environmental conditions favouring burr knot development.
+e071,e071.g01,core,Place apples in interior or wind-sheltered rows.
+e071,e071.g02,core,"Expect lower fruit yield than in a conventional orchard, particularly without irrigation or fertiliser."
+e071,e071.g03,detail,Trees can be planted closer than in a typical orchard.
+e071,e071.g04,detail,Minimal pruning should allow air circulation through the canopy.
+e071,e071.m01,detail,"Apple trees in windbreaks are often short-lived; causes include planting too deep, over- or underwatering, and equipment damage."
+e072,e072.g01,core,Kaolin forms a dry film on plant surfaces.
+e072,e072.g02,core,The film creates a physical barrier and an unsuitable feeding or egg-laying surface.
+e072,e072.g03,core,Particles can irritate insects and provoke grooming.
+e072,e072.g04,detail,The white film may mask host cues.
+e073,e073.g01,core,The rust fungus spends parts of its life cycle on apple and cedar or juniper hosts.
+e073,e073.g02,core,It infects apple leaves and fruit.
+e073,e073.g03,detail,The source describes Delicious as nearly immune.
+e073,e073.m01,core,"The fungus overwinters in galls on cedar; wetted galls release basidiospores in spring that infect apple leaves and fruit, and all apple lesions come from cedar spores (no secondary infection within apple)."
+e073,e073.m02,core,"In late summer, spores from infected apple leaves re-infect nearby cedars, forming galls that produce spores in the spring after the next full growing season."
+e073,e073.m03,detail,Removing cedars within a 2-mile radius interrupts the life cycle and eases fungicide control; removing all within 4 to 5 miles provides complete control.
+e074,e074.g01,core,Consider adaptation to local growing conditions.
+e074,e074.g02,core,Consider fruit characteristics and intended use or market.
+e074,e074.g03,core,"Apples require cross-pollination between two cultivars that bloom at the same time, so time of bloom must be considered."
+e074,e074.m01,core,Disease resistance is an important factor in cultivar selection.
+e074,e074.m02,detail,Time of harvest is an important factor in cultivar selection.
+e075,e075.g01,core,Larvae tunnel into apples and feed around the core and seeds.
+e075,e075.g02,core,Frass at entry or exit holes is a common sign.
+e075,e075.g03,core,Pheromone traps monitor adult flight and can support degree-day-based spray timing.
+e075,e075.g04,detail,There are commonly two to three generations depending on temperature.
+e075,e075.g05,detail,The insect overwinters as a mature larva in a protected cocoon.
+e075,e075.m01,detail,"Larvae usually enter fruit through the calyx or sides; they are white to pinkish with a brown head, about 18 mm when grown, and feed 3–5 weeks before exiting to pupate."
+e075,e075.m02,detail,Adults are about 10 mm long with mottled gray wings bearing a copper-colored band at each forewing tip.
+e076,e076.g01,core,Water stress reduces turgor-driven cell expansion and shoot elongation.
+e076,e076.g02,core,Mild nitrogen stress can reduce shoot growth before visible deficiency symptoms appear.
+e076,e076.g03,core,There is a fine line between controlling vigour and weakening trees.
+e076,e076.g04,core,Stress can lead to a crop reduction and subsequent excessive growth.
+e076,e076.m01,core,Stress applied in one year might increase shoot growth the following year.
+e077,e077.g01,core,Fencing can exclude deer.
+e077,e077.g02,core,Repellents and frightening techniques can deter deer.
+e077,e077.g03,core,"Reducing the herd through contraception and, as a last resort, hunting."
+e078,e078.g01,core,Disease resistance can reduce the need for disease-control inputs.
+e078,e078.g02,core,Cultivar choice must still suit the intended market.
+e078,e078.g03,detail,Unfamiliar cultivars may face limited consumer recognition but offer niche-marketing opportunities.
+e078,e078.g04,detail,Organic growers should still apply broad-spectrum protective fungicides (e.g. lime sulfur or sulfur) during the primary scab infection period to prevent the scab pathogen overcoming Vf/Vm resistance.
+e078,e078.m01,detail,Vf and Vm scab resistance is no longer effective in some instances because the fungus has evolved to overcome it.
+e079,e079.g01,core,"Not all trees need staking; the more size-controlling the rootstock, the greater the need to stake."
+e079,e079.g02,core,Dwarf trees such as those on M.9 need support.
+e079,e079.g03,core,"Very high-density orchards (2 to 4 feet between trees) often use horizontal wires instead of individual stakes, because it is more cost-effective and gives superior support when well built."
+e079,e079.g04,core,"Trees on M.26 and larger generally do not need staking, with exceptions: triploid varieties on M.26 should be staked, and trees on M.7 may need support if the shank is under 10 inches."
+e079,e079.m01,detail,All trees benefit early in life from staking to prevent wind whipping and leaning.
+e080,e080.g01,core,The wax reduces moisture loss from the flesh and prolongs storage life.
+e080,e080.g02,detail,It repels moisture from the fruit surface.
+e081,e081.g01,core,"Apples should be harvested with stems intact, which prevents fruit loss."
+e081,e081.g02,detail,A detached stem leaves an entry point for microorganisms and can result in decay.
+e082,e082.g01,core,"No: fungicide applications remain essential on scab-resistant cultivars, because resistance genes are under continuous evolutionary pressure and overwintered spores can infect resistant cultivars if they carry the right gene combination."
+e082,e082.g02,core,"For scab-resistant cultivars, the most critical period for fungicide applications is the primary infection cycle in spring."
+e082,e082.g03,detail,Its example programme runs from green tip to petal fall at roughly 7–10-day intervals.
+e082,e082.g04,detail,"After petal fall, scout trees; if no scab lesions are observed, no further scab sprays are necessary, though sprays for other diseases may still be needed."
+e082,e082.m01,detail,"Do not plant scab-resistant varieties together with susceptible ones, since the pathogen may mutate on susceptible cultivars to infect resistant ones."
+e082,e082.m02,detail,"Cultural practices that help leaves dry quickly (sunny sites, adequate spacing, pruning to open the canopy) minimise scab."
+e083,e083.g01,core,Small fruit can be firmer and less juicy.
+e083,e083.g02,core,Large fruit can be more prone to calcium-related disorders.
+e083,e083.g03,detail,Fruit size alone does not determine a different basic cultivar flavour.
+e083,e083.m01,detail,Calcium-related disorders more common in large apples include bitter pit and corking.
+e084,e084.g01,core,Dwarfing rootstocks reduce tree size rather than necessarily reducing fruit size.
+e084,e084.g02,detail,Leaves and flowers are not reduced in size in the same way as the tree.
+e084,e084.m01,detail,Greater dwarfing does not mean smaller fruit; many dwarfing rootstocks such as M.9 actually give the largest fruit size.
+e085,e085.g01,core,Bloom timing and subsequent weather change the maturity date.
+e085,e085.g02,core,Calendar dates alone are therefore insufficient.
+e085,e085.g03,detail,"The source gives McIntosh as roughly 125 days after full bloom, with a range around 115–135 days."
+e085,e085.g04,detail,"Flavour, colour and starch tests help assess maturity."
+e086,e086.g01,core,Females can lay eggs in burr knots.
+e086,e086.g02,core,Larvae feed within burr knots and beneath bark.
+e086,e086.g03,core,Cambial injury can cause decline or death.
+e086,e086.g04,detail,Injury sites and pruning cuts may also receive eggs.
+e086,e086.m01,core,"Dogwood borer became an economic problem on apple only with Malling and Malling-Merton rootstocks, which are much more prone to produce burr knots."
+e086,e086.m02,detail,"Burr knots are aggregations of partially developed root initials, usually developing at or below the graft union on the exposed rootstock."
+e086,e086.m03,detail,"Planting deep and avoiding rootstock exposure, or mounding soil up to the graft union, prevents borer access to burr knots."
+e087,e087.g01,core,Dwarfing rootstocks produce substantially smaller trees than seedling rootstocks.
+e087,e087.g02,core,Trees on dwarfing rootstocks are typically about 25% to 60% of the size of trees on seedling rootstocks.
+e087,e087.g03,detail,Tree height may be about 6–12 feet.
+e087,e087.g04,detail,"Depending on soil, scion cultivar and training system, trees on dwarf rootstocks can be spaced from 20 ft x 14 ft (173 trees/acre) to 14 ft x 4 ft (778 trees/acre)."
+e088,e088.g01,core,Exposed roots can be damaged by drying or freezing during handling.
+e088,e088.g02,core,"Young trees are particularly susceptible to cold injury in late fall or early winter; when temperatures rapidly drop below freezing then, tissues near the soil surface can be injured."
+e088,e088.g03,detail,"Lack of water after planting, usually greater where soil temperatures are higher in the growing season, causes foliar wilting and/or eventual tree death."
+e088,e088.m01,detail,Trees whose roots dried out or froze generally fail to produce new growth or develop only a few leaves and then collapse.
+e088,e088.m02,detail,M.9 and M.27 are among the rootstocks most sensitive to winter low-temperature injury.
+e088,e088.m03,detail,"Trees on M.9 perform poorly at soil temperatures above 77°F, while M.7 is relatively resistant to high soil temperatures; extensive root systems such as MM.111 tolerate drought better."
+e089,e089.g01,core,"Dwarfing rootstocks with small, brittle root systems are prone to wind damage, and brittle cultivars (e.g. Gala, Golden Delicious) on brittle rootstocks (e.g. G.30, M.26) may snap at the bud union."
+e089,e089.g02,core,Trees on dwarf rootstocks cannot support the weight of a large crop and should not be grown without support.
+e089,e089.g03,core,Support reduces the risk of leaning or breakage.
+e089,e089.g04,detail,"M.7 trees are prone to leaning with certain vigorous cultivars (e.g. Granny Smith, Stayman, Gala, Golden Delicious, non-spur Delicious) but rarely with McIntosh, Empire or spur-type Delicious."
+e089,e089.m01,core,Susceptibility to wind damage appears to depend on the combination of rootstock and scion cultivar.
+e089,e089.m02,detail,Stakes should support the trunk to at least 4 feet above ground; leaning trees should be up-righted and staked as soon as possible.
+e090,e090.g01,core,Delicious is described as highly resistant under ordinary conditions.
+e090,e090.g02,core,"Frost, hail or high-wind injury can make tissues vulnerable despite this resistance."
+e090,e090.g03,detail,"Golden Delicious, Stayman and Liberty are described as moderately resistant, distinct from Delicious."
+e091,e091.g01,core,Burying the union can allow the scion to root.
+e091,e091.g02,core,Scion rooting can remove the size control supplied by the rootstock.
+e091,e091.g03,detail,This source recommends a graft-union height of about 3–6 inches.
+e091,e091.g04,detail,A higher exposed rootstock portion can further reduce tree size.
+e091,e091.m01,detail,Trees can settle after planting so that the bud union becomes covered with soil.
+e092,e092.g01,core,Hail creates wounds that can be colonised by pathogens.
+e092,e092.g02,core,Fire blight can spread rapidly through injured tissues in affected orchards.
+e092,e092.g03,detail,"In the source's setting, streptomycin within 24 hours is described only for orchards with a fire-blight history and no streptomycin resistance."
+e092,e092.g04,detail,Fungicide protection of wounds may also be needed.
+e093,e093.g01,core,Fruit size depends on cell number.
+e093,e093.g02,core,It also depends on cell size and the spaces between cells.
+e093,e093.g03,detail,"Genetic, environmental and cultural factors affect these components."
+e093,e093.m01,detail,"Some apples reach larger size through more cells, others through larger cells; an average apple has about 50 million cells."
+e093,e093.m02,detail,Early in the season fruit growth is dominated by cell division and later by cell expansion.
+e094,e094.g01,core,Small trees permit higher planting densities.
+e094,e094.g02,core,Orchard yield depends on the combination of yield per tree and tree density.
+e094,e094.g03,detail,Rootstock comparisons based only on individual tree yield can therefore be misleading.
+e094,e094.m01,detail,The most accurate assessment compares block yields of trees on each rootstock planted at appropriate densities.
+e095,e095.g01,core,Rootstocks must be established before budding or grafting a cultivar.
+e095,e095.g02,core,"The following early spring the rootstock liner is cut off above the bud, and the finished trees are dug in late fall."
+e095,e095.g03,core,"Nursery operations follow a seasonal schedule: dig liners in late fall, plant them in early spring, bud in late summer, cut back above the bud the next early spring, dig finished trees in late fall, and sell/ship in early spring."
+e096,e096.g01,core,Removing fallen infected leaves reduces overwintering disease inoculum.
+e096,e096.g02,core,Annual pruning improves light and air movement and removes diseased branches.
+e096,e096.g03,core,Avoid spraying insecticides during bloom.
+e096,e096.g04,detail,Use locally appropriate recommendations and follow product labels.
+e097,e097.g01,core,Spacing depends on rootstock vigour.
+e097,e097.g02,core,Scion cultivar and soil fertility also affect required space.
+e097,e097.g03,core,"Trees planted too close for their vigour are hard to maintain, and fruit amount and quality decline when inadequate light is available throughout the tree."
+e097,e097.g04,detail,"Crowding can reduce light and yield, while overly wide spacing underuses the site."
+e097,e097.m01,detail,Spacing slightly too wide is more desirable than spacing too closely.
+e097,e097.m02,detail,Soil fertility (with annual cropping) determines how vigorous trees become; soil analysis and local advice help set spacing.
+e098,e098.g01,core,"Choose a variety with an overlapping bloom period, e.g. from nursery pollination charts listing effective pollinizers."
+e098,e098.g02,core,Varieties that produce sterile pollen cannot be used to pollinate other apple varieties.
+e098,e098.g03,detail,"Winesap, Stayman, Mutsu and Jonagold are examples of unsuitable pollen sources in this source."
+e099,e099.g01,core,Infected pieces of wood remaining in the soil can serve as inoculum for new fruit-tree roots.
+e099,e099.g02,detail,"The source associates high prevalence with newly cleared, sandy, well-drained sites."
+e100,e100.g01,core,Seek advice based on local experience.
+e100,e100.g02,core,Trial a small planting before committing to a large block.
+e100,e100.g03,detail,The source suggests testing about 5–10 trees on dwarfing rootstock.
+e100,e100.m01,detail,Visit orchards of growers who have the strain to see fruit on the trees.
+e101,e101.g01,core,Shoots arise from established mother plants.
+e101,e101.g02,core,Soil or a rooting medium is mounded around shoot bases to encourage roots.
+e101,e101.g03,core,Rooted shoots are separated for use as rootstocks.
+e101,e101.g04,detail,A productive stool bed can be maintained for many years.
+e101,e101.m01,detail,"In mounding, the mother plant is cut off close to the ground, and sawdust is renewed during the season to keep shoot bases from sunlight."
+e101,e101.m02,detail,Alternatively the mother plant is trench layered: set horizontally in a shallow trench so side shoots become new mother plants.
+e102,e102.g01,core,The source reports a general orchard observation that M.9 can produce larger fruit than vigorous rootstocks such as seedling and MM.111.
+e102,e102.g02,detail,No experiments have compared fruit size on semi-dwarf or non-dwarfing rootstocks; the M.9 comparison rests on orchard observations.
+e103,e103.g01,core,"Large trees can support more fruit than small trees, so the ideal number of fruit per tree varies with tree size."
+e103,e103.g02,core,Excess crop load on a small tree can impair growth.
+e103,e103.g03,detail,The source uses trunk circumference measured about six inches above the ground as a practical guide.
+e103,e103.m01,core,"Too many fruit make fruit small, poorly coloured and possibly low in sugar, and over-cropping can cause limb breakage."
+e103,e103.m02,detail,"The source table gives recommended fruit per tree by trunk circumference, e.g. 3 in → 30, 10 in → 300, 20 in → 1100."
+e104,e104.g01,core,"Trees should produce a suitable amount of growth each year, on which fruit in subsequent years will be produced."
+e104,e104.g02,core,Annual growth depends most on rootstock (more dwarfing → less growth) and also on cultivar (e.g. vigorous Granny Smith vs less vigorous Honeycrisp).
+e104,e104.g03,core,The source uses about 10–12 inches of annual lateral growth as a practical reference.
+e104,e104.g04,detail,Spur-type selections (e.g. many Red Delicious) produce trees up to 30% smaller than non-spur cultivars.
+e104,e104.m01,detail,"Upright growth (water sprouts, central leader) should exceed lateral growth."
+e105,e105.g01,core,Cultivar vigour is one of the most important factors; select the cultivar/rootstock combination that gives the desired tree size.
+e105,e105.g02,core,"The desired tree size should suit the intended tree density, support system, soil and management system."
+e105,e105.g03,core,Consider the cultivar's disease sensitivity; where fire blight is an issue choose a rootstock with some fire-blight tolerance (e.g. Bud.9).
+e105,e105.g04,detail,Weak cultivars such as Honeycrisp and vigorous cultivars such as Pink Lady may require different choices.
+e105,e105.m01,core,Consider rootstock cold or heat tolerance: lighter soils and warmer environments may need a little more vigour; in colder regions the combination must tolerate the coldest temperatures.
+e105,e105.m02,core,"On a replant site, select a rootstock with some tolerance to replant issues."
+e106,e106.g01,core,"Healthy, growing rootstocks can be regrafted in the same season."
+e106,e106.g02,core,Chip budding is the earliest option (late spring to early summer); T-budding follows in late summer when the bark slips easily.
+e106,e106.g03,detail,A chip containing a healthy axillary bud is fitted into a matching cut.
+e106,e106.g04,detail,Sealing the union to prevent water loss is critical.
+e106,e106.m01,detail,"For a T-bud, cut a T in the rootstock bark, lift it to form a pocket, and slip in a shield of scion tissue with a healthy axillary bud."
+e107,e107.g01,core,Granny Smith is a suitable choice.
+e107,e107.g02,detail,Mollies Delicious is named as an alternative.
+e108,e108.g01,core,Provide full sun and well-drained soil.
+e108,e108.g02,core,Check soil nutrient status and pH before planting.
+e108,e108.g03,core,Choose a dwarfing rootstock with support.
+e108,e108.g04,core,Provide compatible pollen through a second cultivar or another suitable flowering tree.
+e108,e108.g05,detail,A multi-grafted tree can supply two cultivars in limited space.
+e108,e108.g06,detail,A crabapple flowering at the same time can supply pollen.
+e108,e108.m01,core,"Consider the diseases and insects of concern in your area when selecting the cultivar, since proper cultivar choice minimizes the pest management needed."
+e109,e109.g01,core,Dead branches can be removed at any time.
+e109,e109.g02,detail,The best time to prune is early spring before bud break.
+e109,e109.m01,detail,"Apart from removing dead or broken branches, keep other pruning outside that time to a minimum."
+e110,e110.g01,core,"The rootstock must induce enough vigour for the scion to grow without producing a tree with too much vigour, and the right choice depends on the local climate (hardiness zone)."
+e110,e110.g02,core,Spur-bearing cultivars are more suitable than cultivars that primarily bear at shoot tips.
+e110,e110.g03,detail,The source gives M.26 EMLA for colder zones 3–4 and M.9 EMLA for zones 5–6 as examples.
+e111,e111.g01,core,A vigorous rootstock forms the base.
+e111,e111.g02,core,A dwarfing interstem is grafted onto that rootstock.
+e111,e111.g03,core,The fruiting scion cultivar is grafted onto the interstem.
+e111,e111.g04,detail,"MM.111 or MM.106 are examples of understocks, and M.9 or M.27 of interstems."
+e112,e112.g01,core,Iodine stains remaining starch in a cut apple dark.
+e112,e112.g02,core,"As the apple matures its starch is converted to sugars, so less mature fruit retains more starch and shows more staining."
+e112,e112.g03,detail,The starch index is one of the better indicators for choosing harvest maturity according to how long the fruit will be stored.
+e112,e112.m01,detail,The test is done by cutting an apple in half and covering the cut surface with potassium iodide solution for several minutes.
+e113,e113.g01,core,"Yes, scab resistance can break down."
+e113,e113.g02,core,Relying solely on scab-resistant cultivars to manage scab has resulted in breakdown of Vf-based scab resistance worldwide.
+e113,e113.g03,detail,Breakdown can differ among locations and cultivars.
+e113,e113.m01,detail,"About 80 percent of scab-resistant cultivars released since 1970 carry the same Vf resistance gene from Malus floribunda 821, so breakdown of Vf resistance affects many cultivars."
+e114,e114.g01,core,Latent viruses are symptomless in most commercial cultivars.
+e114,e114.g02,core,"Latent viruses may cause symptoms in certain cultivars, scion/rootstock combinations and ornamental varieties."
+e114,e114.g03,detail,"Because most apple viruses are transmitted only through grafting, a tree with virus-free rootstock and scion remains healthy in the orchard."
+e114,e114.m01,core,"Even without marked symptoms in commercial cultivars, latent viruses may have a detrimental effect on the growth and cropping of some cultivars."
+e114,e114.m02,detail,Viruses from an infected tree can spread slowly to adjacent trees through natural root grafts.
+e115,e115.g01,core,A longer dwarfing interstem can increase the dwarfing effect.
+e115,e115.g02,detail,The source describes a usual interstem length of about six inches.
+e116,e116.g01,core,Producing an interstem tree requires an additional nursery year compared with a tree on a single rootstock.
+e117,e117.g01,core,Inspect nursery trees for cankers.
+e117,e117.g02,core,Return affected trees for replacement or discard them rather than planting them.
+e117,e117.m01,detail,"Cankers may be visible on nursery trunks at planting, but latent infections can appear later in the season."
+e118,e118.g01,core,Nectria twig blight is a fungal dieback that can be mistaken for fire blight.
+e118,e118.g02,core,"Leaves on infected shoots die from the base, not from the tip as with fire blight."
+e118,e118.g03,detail,No blighted blossom clusters remain on the twigs.
+e118,e118.g04,detail,"In mid to late summer, bright orange or coral-red sporodochia (1/8–1/6 inch) appear on the surface of the cankers."
+e118,e118.m01,detail,"Small, sunken cankers are found at the bases of the wilted shoots."
+e119,e119.g01,core,Collect budwood from true-to-name cultivar trees that are free of diseases and viruses.
+e119,e119.g04,detail,The source describes rootstock liners about 5–10 mm in diameter.
+e119,e119.m01,core,"Rootstock liners are graded by diameter, freedom from spines and general straightness of the stem."
+e120,e120.g01,core,The rootstock forms the root system and ultimately determines the height and spread of the mature tree.
+e120,e120.g02,core,The scion forms the fruiting cultivar above the graft union.
+e120,e120.m01,detail,Suckers emerging from the base of the tree originate from the rootstock.
+e121,e121.g01,core,Wet soil favours Phytophthora infection and movement.
+e121,e121.g02,core,Infection damages roots or basal bark and can cause decline.
+e121,e121.g03,detail,Rootstock susceptibility differs.
+e121,e121.g04,detail,Low-lying or poorly drained areas are particularly vulnerable.
+e121,e121.m01,detail,Secondary spread to new trees is greater in heavy soils during wet springs or with frequent irrigation.
+e121,e121.m02,detail,The pathogen survives in soil for several years as drought- and chemical-resistant oospores.
+e122,e122.g01,core,Keep roots moist and prevent drying.
+e122,e122.g02,core,Store trees cool without freezing.
+e122,e122.g03,core,Avoid exposure to ethylene.
+e122,e122.g04,detail,The source describes soaking roots in oxygenated water for about 4–20 hours before planting.
+e122,e122.g05,detail,Inspect roots and planting material for damage or galls.
+e122,e122.m01,core,"Trees kept for more than a few days should be heeled in at a well-drained location using moist light soil, wood shavings, sand or sawdust."
+e122,e122.m02,detail,Trees should not be stored in boxes longer than five days without adding moisture around the roots.
+e123,e123.g01,core,Plum curculio egg laying produces characteristic crescent-shaped scars.
+e123,e123.g02,core,Larvae can complete development in prematurely fallen apples.
+e123,e123.g03,core,Promptly collecting and destroying fallen fruit helps reduce future populations.
+e123,e123.g04,detail,Adults move into fruit plantings in spring.
+e123,e123.g05,detail,Expanding attached apple tissue normally prevents larval development.
+e124,e124.g01,core,Effective cross-pollination requires pollen from a different apple cultivar whose bloom period overlaps.
+e124,e124.g02,core,"Triploid cultivars (e.g. Mutsu, Jonagold, Shizuka) cannot supply viable pollen and are unsuitable as pollinizers."
+e124,e124.m01,detail,"The pollinizer is the cultivar supplying the pollen, whereas pollinators are the insects such as bees that transfer it."
+e124,e124.m02,detail,"To assure adequate pollination, select at least 2 to 3 cultivars that bloom within the same period."
+e125,e125.g01,core,Powdery mildew can infect without rain or dew wetting.
+e125,e125.m01,core,"Conidia germinate in the high relative humidity usually present on the leaf surface (50–77°F, optimum 66–72°F), and germination does not occur in free moisture."
+e125,e125.m02,detail,Early-season mildew development is affected more by temperature than by relative humidity.
+e126,e126.g01,detail,An abscission process separates fruit from the tree.
+e126,e126.g02,core,Drought and other stresses can increase preharvest drop.
+e126,e126.g03,core,Crop load and cultivar characteristics affect risk.
+e126,e126.g04,core,Wind and serious pest damage can also contribute.
+e126,e126.g05,detail,"Apples with short stems may push themselves, or other apples on the same fruiting spur, off the branch as fruit size increases toward harvest."
+e127,e127.g01,core,Infection first shows as a slightly raised purplish area on the calyx end; on mature fruit the lesion is sunken and dark green or purple.
+e127,e127.g02,core,Usually the entire calyx end is involved and the flesh is deformed to the core.
+e127,e127.g03,detail,Orange spores can be produced in tubular structures at the calyx.
+e128,e128.g01,core,Anthocyanin development contributes red colour.
+e128,e128.g02,core,"Cultivar, maturity and environmental conditions affect colour development."
+e128,e128.g03,detail,Nutrition and orchard management also influence colour.
+e128,e128.g04,detail,"As the fruit ripens the green may fade partially or completely, giving pale cream to green background colours."
+e128,e128.m01,core,Anthocyanin production is absolutely light dependent; both light intensity and light quality influence it.
+e128,e128.m02,core,Low temperatures increase and high temperatures reduce anthocyanin concentration in apple peel.
+e128,e128.m03,detail,The microenvironment within the canopy also affects anthocyanin accumulation.
+e128,e128.m04,detail,"Red colour can be improved by bagging fruit, reflective plastic films under trees, fruit thinning and pruning to improve light penetration."
+e129,e129.g01,core,Assess cold-air drainage and frost risk.
+e129,e129.g02,core,Provide good soil drainage with adequate water-holding capacity.
+e129,e129.g03,core,Test soil fertility and pH before planting.
+e129,e129.g04,detail,"Apples grow across a wide pH range, but pH 6.0–7.0 makes leaf-nutrient management easier."
+e129,e129.g05,detail,Excessive slope (>20%) is a site concern.
+e129,e129.m01,detail,"Ideal soil texture is sandy loam, loam or silt loam, although apples grow in a wide range of soils."
+e129,e129.m02,detail,Soil sampling and corrective actions should ideally be done a year or two before planting.
+e130,e130.g01,core,Use temperatures at the tree canopy rather than a sheltered porch reading.
+e130,e130.g02,core,Harvest apples before the canopy temperature drops below about 28°F.
+e131,e131.g01,core,Sooty blotch forms smudges or olive-green colonies on the fruit surface.
+e131,e131.g02,core,Flyspeck forms clusters of distinct shiny black specks.
+e131,e131.g03,detail,Flyspeck clusters can contain about 10–50 specks.
+e131,e131.g04,detail,The two diseases often occur together.
+e131,e131.m01,detail,Sooty blotch spots or smudges vary from discrete circular colonies to large lesions with diffuse margins.
+e131,e131.m02,detail,"Flyspeck colonies are round to irregular, usually 1/16 inch to 1 inch in diameter."
+e132,e132.g01,core,White web-like mycelium forms near the tree base and lower stem.
+e132,e132.g02,core,"Small light-brown, pink or yellow sclerotia develop in the mat."
+e132,e132.g03,core,Infection can girdle basal bark and rapidly kill the tree.
+e132,e132.g04,detail,The sclerotia act as survival and spread structures.
+e132,e132.m01,detail,The sclerotia are round and about 1/16 to 1/8 inch in diameter.
+e133,e133.g01,core,An unpruned standard tree can reach about 30 feet in height and crown diameter.
+e133,e133.g02,detail,Pruning can limit its size.
+e133,e133.g03,detail,The source gives about 24 feet as a pruned-tree height in its example system.
+e134,e134.g01,core,Sunburn browning combines radiant heat and UV-B exposure and affects surface tissues.
+e134,e134.g02,core,Sunburn necrosis is pure thermal death of the skin and underlying cortex tissue caused by excessive radiant heat; no light is needed for it to form.
+e134,e134.g03,core,Photooxidative sunburn occurs when previously shaded fruit is suddenly exposed to sunlight.
+e134,e134.g04,detail,Sunburn browning produces yellowish or brownish patches.
+e134,e134.g05,detail,Photooxidative injury can appear white after photobleaching.
+e135,e135.g01,core,Individual trees can be secured to substantial posts.
+e135,e135.g02,core,"In rows, conduit can be tied to a wire supported by posts."
+e135,e135.g03,core,Conduit alone does not adequately support a tree.
+e135,e135.g04,detail,The source gives 6–8-foot individual posts with about two feet buried.
+e135,e135.g05,detail,Row support posts are spaced no more than about 50 feet apart in its example.
+e135,e135.m01,core,"A lower-cost commercial alternative secures trees to 3 or 4 wires spaced about 3 feet apart vertically, starting about 3 feet above ground, forming a trellis."
+e135,e135.m02,detail,"For brittle-wood cultivars such as Gala, a second wire about 4 feet above ground with branches tied to it may improve survival."
+e135,e135.m03,detail,"Row conduit stakes are 8–10 ft long, 1/2–3/4 inch diameter, tied to a wire 8 feet above ground."
+e135,e135.m04,detail,Bamboo poles are cheaper than conduit but may split and break after about 8 years.
+e136,e136.g01,core,Feeding before pink can cause buds to fall.
+e136,e136.g02,core,Feeding after pink can result in dimpled fruit.
+e136,e136.g03,detail,Most feeding occurs from green tip through petal fall.
+e136,e136.g04,detail,Egg laying can produce deeper dimples than feeding alone.
+e136,e136.m01,detail,Feeding starts at the silver tip stage of bud development.
+e137,e137.g01,core,It is a natural wax coating secreted by fruit epidermal cells.
+e137,e137.g02,core,It reduces evaporation and helps preserve the fruit.
+e137,e137.g03,detail,Its amount differs among cultivars and environments.
+e137,e137.g04,detail,Washing and brushing during packing commonly remove it.
+e137,e137.m01,detail,The bloom is a powdery white coating on the fruit surface that can be easily rubbed off.
+e137,e137.m02,detail,"Ursolic acid accounts for 32–70% of the hydrocarbons in the epicuticular wax, with alkanes (mainly nonacosane) 16.6–49%."
+e138,e138.g01,core,"Brown, wilted leaves tend to occur in shaded or interior canopy portions."
+e138,e138.g02,core,Dead curled leaves remain attached to blighted sections while healthy leaves may remain on both sides.
+e138,e138.g03,detail,The source describes symptoms as appearing in early summer.
+e138,e138.m01,detail,Fine white mycelial threads connect to leaf petioles and twigs and may tie abscised leaves to twigs and other leaves.
+e139,e139.g01,core,It can supply pathogen-free planting material.
+e139,e139.g02,core,It can improve rooting and plant uniformity.
+e139,e139.g03,core,It enables rapid multiplication with fewer seasonal restrictions.
+e139,e139.g04,core,Its higher cost can limit adoption compared with stool-bed propagation.
+e139,e139.m01,detail,"Tissue culture allows propagation of rootstocks that are hard to propagate conventionally, such as Geneva 41 and the SH series."
+e139,e139.m02,detail,Commercial labs have recently reduced tissue culture cost to about that of layer-bed production.
+e140,e140.g01,core,The classes describe relative tree-size control by the rootstock.
+e140,e140.g02,core,Standard trees are largest and dwarf trees smallest.
+e140,e140.g03,core,Semi-dwarf trees are intermediate.
+e140,e140.g04,detail,"The source describes semi-dwarfs as roughly 60–90% of standard size, about 14–22 feet tall."
+e140,e140.m01,detail,"Standard trees grow on seedling rootstock and, unpruned, reach about 30 feet in height and crown diameter."
+e140,e140.m02,detail,"Dwarfing rootstocks produce trees about 30–60% of seedling-rootstock size, with a mature height of about 6–12 feet."
+e141,e141.g01,core,They can provide sites for disease infection and insect attack.
+e141,e141.g02,core,They can be vulnerable to winter injury.
+e141,e141.g03,core,Coalescing burr knots can partly girdle a tree.
+e142,e142.g01,core,A strain is a selection within the same cultivar with a distinctive characteristic.
+e142,e142.g02,core,"Differences commonly involve colour, fruit size or maturity."
+e142,e142.g03,detail,Names such as Grand Gala and Gale Gala identify strains of Gala.
+e143,e143.g01,core,A fruiting spur is generally a short shoot bearing a leaf rosette and a terminal flower bud.
+e143,e143.g02,core,Spurs arise on branch portions at least two years old.
+e143,e143.g03,core,Spur density differs among cultivars and strains.
+e143,e143.g04,detail,Spurs are commonly less than six inches long.
+e143,e143.g05,detail,A terminal flower bud typically opens into a cluster of five flowers.
+e143,e143.m01,detail,"Spur-type strains of Delicious, Golden Delicious and McIntosh have higher spur densities than non-spur strains; Tydeman's Red and Rome Beauty have low spur densities."
+e144,e144.g01,core,Appearance affects preference.
+e144,e144.g02,core,Flavour affects preference.
+e144,e144.g03,core,Texture affects preference.
+e144,e144.g04,detail,Preferences for tartness and sweetness differ among consumers.
+e144,e144.g05,detail,"Most consumers want a crisp, crunchy apple; softer-fleshed apples such as McIntosh need careful storage and handling to remain minimally crisp."
+e144,e144.m01,detail,"Most consumers prefer red apples over green or yellow, and good red colour indicates proper maturity."
+e144,e144.m02,detail,Apples must reach proper maturity for best flavour and generally get sweeter the longer they mature on the tree.
+e145,e145.g01,core,Fungal digestion of wood cell-wall components reduces structural integrity.
+e145,e145.g02,core,The weakened wood can fail mechanically.
+e146,e146.g01,core,"Affected tissue is brown but firm, and the firmness distinguishes internal browning from other internal physiological disorders."
+e146,e146.g02,core,"Browning usually radiates out from the core; occasionally it is confined to the core, or the core is normal and browning is in the outer layers."
+e146,e146.g03,core,It is a low-temperature storage disorder of certain cultivars that develops in some fruit stored at or just below freezing.
+e147,e147.g01,core,The side with more developed seeds may grow more than the side with fewer seeds.
+e147,e147.g02,core,Uneven pollination and seed development can therefore produce asymmetrical fruit.
+e147,e147.m01,core,The growth difference results from seed control of the hormone balance in the associated sides of the fruit.
+e147,e147.m02,detail,"When seeds develop all around the core, the fruit usually develops well and symmetrically."
+e148,e148.g01,core,Fire blight is caused by Erwinia amylovora.
+e148,e148.g02,core,Infected shoots and blossoms can be pruned out.
+e148,e148.g03,core,Tools should be sanitised between cuts when pruning active infections.
+e148,e148.g04,detail,The source lists 10% bleach or 70% isopropyl alcohol for tool sanitation.
+e148,e148.g05,detail,"Otherwise, blighted shoots can be pruned out in winter before the new growing season; the bacteria overwinter on infected wood."
+e149,e149.g01,core,Planting resistant apple cultivars can reduce cedar-apple rust risk.
+e149,e149.g02,detail,"Red Delicious, McIntosh, Arkansas Black, Winesap, Mollies Delicious, Spartan, Priscilla, Liberty and Empire are resistant examples listed by the source."
+e149,e149.m01,detail,"Prima, Sir Prize, Lodi, Jonathan, Rome, Golden Delicious and Jonafree are usually highly susceptible."
+e150,e150.g01,core,"Clay-rich soils can remain wet and favour Phytophthora root, crown and collar rot."
+e150,e150.g02,core,Cool heavy soil can delay bloom until warmer air conditions favour fire blight.
+e150,e150.g03,detail,Phytophthora zoospores can move in wet soil.
+e150,e150.g04,detail,"The fire-blight association is conditional on the delayed bloom and warmer weather, not an inevitable effect of clay."
+e151,e151.g01,core,The cultivar produces less ethylene than standard cultivars.
+e151,e151.g02,core,"Because ethylene triggers ripening, lower production can slow ripening."
+e151,e151.g03,detail,This can affect storage life.
+e152,e152.g01,core,"Hail can injure leaves, fruit, shoots and limbs."
+e152,e152.g02,core,Damage ranges from shallow fruit dents to severe crop destruction or bark injury.
+e152,e152.g03,detail,Large amounts of bark damage can require replacement of young trees.
+e152,e152.g04,detail,"Severity depends on hail size, shape and event duration."
+e153,e153.g01,core,It is a physiological disorder rather than a diagnosed infectious disease.
+e153,e153.g02,core,Its precise cause is not known.
+e153,e153.g03,core,"Occurrence is associated with temperature, light intensity and soil moisture."
+e153,e153.g04,detail,"A hormonal imbalance has been suggested, not established as a definitive cause."
+e153,e153.m01,detail,Hormonal involvement is suggested because symptoms are enhanced by gibberellins and reduced by abscisic acid.
+e154,e154.g01,core,Brooks spot is caused by Mycosphaerella pomi.
+e154,e154.g02,core,"Jonathan, Golden Delicious, Stayman, Grimes Golden and Rome Beauty are listed as susceptible cultivars."
+e155,e155.g01,core,The fungus grows into wood and kills newly formed wound callus.
+e155,e155.g02,core,Repeated annual killing of callus layers produces a zonate target-like canker.
+e155,e155.g03,detail,"Eventually the cankers girdle the tree, causing dieback of infected limbs or trees."
+e156,e156.g02,core,"Recognising Nectria twig blight is important because it is often confused with fire blight, which requires different control measures."
+e157,e157.g01,core,Cultivar susceptibility affects disease severity.
+e157,e157.g02,core,The intended fruit market affects the need for control.
+e158,e158.g01,core,"It describes a small, circular, depressed, necrotic spot typically on the calyx end of apple fruit."
+e158,e158.g02,core,X-rot and Nigrospora spot are alternative names.
+e159,e159.g01,core,They limit tree size.
+e159,e159.g02,core,"On dwarfing rootstocks most orchard work, such as pruning and harvesting, can be handled from the ground or on short ladders."
+e159,e159.g03,detail,"They generally require a stake, trellis or similar support."
+e159,e159.m01,detail,"Dwarfing rootstocks produce the smallest trees, about 6 feet to 12–14 feet tall."
+e160,e160.g01,core,"The best long-term control is adding agricultural ground limestone to the soil at planting according to soil-test recommendations, and again at three- to five-year intervals based on soil tests."
+e160,e160.g02,core,Calcium sprays may reduce incidence but are not effective in every situation.
+e160,e160.g03,core,Preventing excessive shoot growth — reducing or withholding soil nitrogen for one to two years and summer-pruning excessive growth and water sprouts in late July or early August — can reduce cork spot.
+e160,e160.g04,core,The source warns against calcium chloride sprays above 85°F.
+e160,e160.g05,core,"Calcium chloride is corrosive, so equipment should be rinsed."
+e160,e160.g06,core,Local recommendations determine rate and frequency.
+e161,e161.g01,core,Yield effects vary from no reduction to substantial loss.
+e161,e161.g02,core,Bud set can be severely affected in some cultivars.
+e161,e161.g03,core,Golden Delicious and Jonathan are described as severely affected compared with milder effects in Winesap and McIntosh.
+e161,e161.g04,detail,"The source reports yield reductions as high as 50%, without implying every infection causes that loss."
+e161,e161.m01,detail,"Except in severe cases, infected trees can still produce a crop."
+e162,e162.g01,core,Fruit or pedicel infection directly reduces marketable production.
+e162,e162.g02,core,Repeated defoliation can reduce tree growth and yield.
+e162,e162.g03,detail,"If not controlled, scab can cause extensive losses (70% or greater) where humid, cool weather occurs in spring."
+e163,e163.g01,core,Established infected trees cannot be cured of the virus.
+e163,e163.g02,core,Purchase certified virus-free trees from a reputable nursery to avoid introduction.
+e164,e164.g01,core,"Prolonged warm, wet conditions favour rapid and severe bitter-rot outbreaks."
+e164,e164.g02,detail,The disease causes fruit rot during summer and the preharvest period.
+e165,e165.g01,core,Helminthosporium papulosum causes black pox.
+e165,e165.g02,core,"The disease can affect bark, fruit and foliage."
+e166,e166.g01,core,It is also called dead man's fingers or Xylaria root rot.
+e166,e166.g02,core,The source identifies Xylaria mali and Xylaria polymorpha as causes.
+e167,e167.g01,core,Fruit rot makes apples unmarketable.
+e167,e167.g02,core,"Frogeye leaf spot, if severe, can cause defoliation that weakens the tree."
+e167,e167.g03,core,Limb cankers can girdle and kill branches.
+e168,e168.g01,core,"Even though fruit grow to maturity with no detectable yield loss, severe infection makes fruit ugly and greatly reduces fresh-market quality."
+e168,e168.g02,detail,The disease is of economic importance mainly on Mutsu (Crispin).
+e168,e168.g03,detail,Golden Delicious can be affected when grown near Mutsu.
+e169,e169.g01,core,Penicillium expansum causes fruit decay.
+e169,e169.g02,core,"It produces the mycotoxin patulin, which may rise to unacceptable levels in fruit destined for processing."
+e169,e169.g03,core,It can cause off-flavours.
+e169,e169.m01,core,Blue mold is the most important postharvest decay of stored apples (in the United States).
+e170,e170.g01,core,Gymnosporangium juniperi-virginianae causes cedar-apple rust.
+e170,e170.g02,detail,The fungus alternates between apple and cedar hosts.
+e171,e171.g01,core,Overwintering inoculum varies.
+e171,e171.g02,core,The specific requirements governing infection contribute to erratic outbreaks.
+e171,e171.g03,core,The stage of development of the cultivars available contributes to erratic outbreaks.
+e171,e171.g04,detail,"The disease can develop through several epidemic phases, complicating control."
+e171,e171.m01,core,Variations in specific local weather conditions contribute to erratic outbreaks.
+e172,e172.g01,core,They are superficial blemish diseases and do not cause fruit decay.
+e172,e172.g02,core,Their appearance reduces marketability.
+e172,e172.g03,core,Increased water loss can shorten storage life.
+e173,e173.g01,core,Orange spores from structures on infected apple fruit can infect young cedar stems.
+e173,e173.g02,core,Cedar cankers later produce inoculum for apple infection.
+e173,e173.g03,detail,The source describes cankers on cedar branches about 2–5 years old.
+e173,e173.g04,detail,On most apple cultivars the fungus infects fruit but not leaves.
+e174,e174.g01,core,Dormant and summer pruning to open the canopy helps fruit dry after rain or dew and favours better spray coverage.
+e174,e174.g02,core,Thinning fruit clusters improves drying and spray coverage.
+e174,e174.g03,core,Poor air movement makes control more difficult.
+e175,e175.g01,core,The disease is most severe on trees about 1–3 years old.
+e175,e175.g02,core,"Root, crown and collar tissues become more resistant as bark thickens with age."
+e175,e175.m01,detail,"The fungus kills the bark of the lower stems and roots, girdling the tree, and tree death usually occurs rapidly."
+e176,e176.g01,core,"Sunburn symptoms do not disappear after formation, so management focuses on prevention."
+e176,e176.g02,core,"Cooling, shade nets and fruit bagging can lower fruit-surface temperature."
+e176,e176.g03,core,Particle films or protective wax emulsions can reduce exposure.
+e176,e176.m01,detail,"Other materials (vitamin C, vitamin E, antitranspirants) have been tried with more or less success; abscisic acid recently showed a significant effect in reducing sunburn."
+e177,e177.g01,core,Expected days from full bloom to harvest differ by cultivar.
+e177,e177.g02,core,Background skin colour and flesh colour change as many cultivars mature.
+e177,e177.g03,core,"Besides days after bloom, other factors to consider include seed maturity, background colour change, flesh colour and fruit drop."
+e177,e177.g04,detail,The source gives about 135–155 days for Red Delicious and 170–180 for Granny Smith.
+e177,e177.g06,detail,Immature flesh may be greenish and mature flesh creamy white or yellow.
+e177,e177.m01,core,Days after full bloom is probably the most reliable harvest-maturity index.
+e177,e177.m02,detail,As red apples reach picking maturity the green ground colour becomes slightly yellowish; green or yellow varieties change from green to creamy white or yellowish.
+e178,e178.g01,core,Cork spot can occur anywhere on the fruit and is associated with early-season calcium deficiency.
+e178,e178.g02,core,"Bitter pit develops only on the half of the apple opposite the stem (calyx half) and is caused by late-season calcium deficiency, which might result from late-summer drought."
+e178,e178.g03,core,Both involve corky tissue beneath affected skin.
+e178,e178.g04,detail,Cork spots are generally larger and more diffuse.
+e178,e178.g05,detail,"When the number of fruit on a tree is low, vegetative growth often competes with fruit for the tree's calcium, and bitter pit usually develops."
+e178,e178.m01,detail,"Cork spots are relatively few per fruit, sunken, and about 1/2 inch in diameter."
+e179,e179.g01,core,Provide suitable pollinizer cultivars or flowering crabapples within the planting.
+e179,e179.g02,core,Introduce honeybees when the first blossoms open.
+e179,e179.g03,detail,Cross-pollination can improve regularity and quantity of fruit set even for cultivars described as self-fruitful.
+e179,e179.m01,detail,"Suitable solid-block pollinizers include spur-type 'Winter Banana', spur-type 'Golden Delicious', and flowering crabapples such as 'Manchurian' and 'Snodrift'."
+e179,e179.m02,detail,All apple varieties require some cross-pollination for fruit set.
+e180,e180.g01,core,Hold the fruit in the palm.
+e180,e180.g02,core,Rotate and lift it upward.
+e180,e180.g03,core,Leave the stem attached.
+e180,e180.g04,detail,Do not grip with fingertips or pull downward.
+e181,e181.g01,core,"White mycelial fans and fine threads connect affected leaves, petioles and twigs."
+e181,e181.g02,core,Rhizomorphs and sclerotia occur on twig surfaces.
+e181,e181.g03,core,These structures are superficial and can be scraped from the bark.
+e181,e181.g04,detail,Threads can hold abscised leaves to the tree.
+e181,e181.g05,detail,Underlying bark and wood may not be visibly damaged.
+e181,e181.m01,detail,Positive field diagnosis of thread blight comes from observing signs of the fungus.
+e181,e181.m02,detail,Sclerotia and rhizomorphs can also grow superficially on fruit.
+e182,e182.g01,core,"No, white root rot can occur in both bearing and non-bearing orchards."
+e183,e183.g01,core,Drought stress has been associated with an increase in white-rot infection and canker expansion.
+e183,e183.g02,core,Winter injury has been associated with an increase in white-rot infection and canker expansion.
+e184,e184.g01,core,A heavy bloom with favourable pollination can leave few fruit to drop naturally.
+e184,e184.g02,core,"The earlier the fruit are thinned, the greater the size of the remaining fruit."
+e184,e184.g03,core,"In that case (few fruit dropping naturally), heavy thinning is required."
+e184,e184.g04,detail,The source describes common thinning at about three-quarter-inch fruit diameter after natural drop.
+e185,e185.g01,core,T-budding (or chip budding) is performed when the bark readily slips; in warmer climates sufficient early-season growth can allow June T-budding.
+e185,e185.g02,core,Dormant chip budding is done before physiological growth begins.
+e185,e185.g03,core,Suitable calendar timing depends on climate and budding technique.
+e185,e185.g04,detail,Bark slipping means it separates readily from the underlying wood.
+e185,e185.m01,detail,"Above about 36 degrees latitude in the northern hemisphere, trees are traditionally budded in late August to early September when the bark slips."
+e185,e185.m02,detail,Dormant chip budding can be performed in mid- to late March (northern hemisphere).
+e186,e186.g01,core,Both scion and rootstock susceptibility contribute to orchard risk.
+e186,e186.g02,core,Some combinations are highly susceptible even though susceptibility varies among cultivars.
+e186,e186.g03,detail,The source gives Gala on M.26 in the eastern United States as a high-risk example.
+e186,e186.g04,detail,No cultivar is described as completely immune.
+e187,e187.g01,core,"Rootstock effects on cold hardiness are complex and depend on the time of winter: rootstocks differ in early-winter hardening, maximum midwinter hardiness, and loss of hardiness in response to late-winter warm periods."
+e187,e187.g02,core,A stock suited to consistently cold winters may suffer where temperatures fluctuate.
+e187,e187.g03,detail,Robusta 5 is an example that hardens early but can lose hardiness early in response to warming.
+e188,e188.g01,core,A white or cream mycelial layer can occur on affected roots near the collar.
+e188,e188.g02,core,Root wood becomes soft and lightweight and may show zonate or bird's-eye markings.
+e188,e188.g03,core,Poor shoot growth and small pale leaves occur above ground.
+e188,e188.g04,detail,"Trees often die suddenly, usually within 2 years after aboveground symptoms first appear."
+e188,e188.g05,detail,"Trees of all ages may be killed by white root rot, although it occurs more commonly in older trees."
+e188,e188.m01,detail,Affected roots may appear knotted or gnarled.
+e189,e189.g01,core,Lesions begin as small brown spots and can expand until the whole fruit rots.
+e189,e189.g02,core,Red-skinned fruit may bleach to light brown.
+e189,e189.g03,core,Rot is soft and watery under warm conditions but firmer under cool conditions.
+e189,e189.g04,detail,Black fungal fruiting structures can appear on advanced lesions.
+e189,e189.m01,detail,"Rotted fruit usually drop from the tree, but some mummify and remain attached."
+e190,e190.g01,core,Seedlings do not reproduce a named cultivar true to type.
+e190,e190.g02,core,Vegetative propagation preserves the cultivar.
+e190,e190.g03,core,"Apple cuttings are difficult to root, so budding or grafting is used."
+e190,e190.m01,detail,Seedlings from one apple produce fruit different from the parent tree and differ from each other.
+e191,e191.g01,core,Sexual reproduction combines parental characteristics rather than copying the parent cultivar.
+e191,e191.g02,core,Seedlings can therefore have different fruiting traits.
+e191,e191.g03,core,Cross-pollination commonly contributes pollen from another cultivar.
+e191,e191.m01,detail,"Seeds from self-pollination within the same cultivar tend to produce trees with fruiting characteristics very similar to the parent, but not 100% of the time."
+e192,e192.g01,core,"Apples are not self-fertile; without another tree of a different variety to supply pollen, flowers are not pollinated and fruit does not set."
+e192,e192.g02,core,Poor bee activity can limit pollination.
+e192,e192.g03,core,Frost or bad weather can damage flowers or prevent pollination.
+e192,e192.g04,core,Insects can damage newly set fruit.
+e192,e192.g05,detail,"Temperatures as low as 28°F during the pre-bloom, bloom and post-bloom period can damage flower parts and prevent pollination."
+e192,e192.g06,detail,Avoid insecticides during bloom to protect bees.
+e193,e193.g01,core,A young tree may not yet be fully reproductive.
+e193,e193.g02,core,"A young tree may be overly vigorous, spending its energy on wood and leaves rather than flowers; over-fertilization is a possible cause."
+e193,e193.g03,core,Stress in the previous season can reduce flower-bud formation.
+e193,e193.g04,core,A heavy previous crop can suppress return bloom and lead to biennial bearing.
+e193,e193.g05,detail,Flower buds form roughly 10–11 months before bloom in the source's description.
+e193,e193.m01,detail,"Previous-season conditions that weaken the tree include drought, excessive water and/or disease."
+e194,e194.g01,core,Budding uses one bud for each tree.
+e194,e194.g02,core,Grafting uses a piece of scion wood with two buds.
+e194,e194.g03,core,Grafting also requires closer diameter matching between scion and rootstock.
+e194,e194.m01,core,Therefore fewer trees can be propagated by grafting than by budding.
+e195,e195.g01,core,Moisture loss causes shrivelling.
+e195,e195.g02,core,"Cultivars with less protective surface wax, such as Golden Delicious, are more prone."
+e195,e195.g03,core,A loosely sealed plastic bag during refrigeration reduces moisture loss.
+e195,e195.g04,detail,"Shrivelled apples are still edible, with pretty good flavor."
+e195,e195.m01,detail,Shrivelling in cold storage is cultivar dependent.
+e195,e195.m02,detail,Loosely bagging apples during refrigeration also extends storage life and firmness.
+e196,e196.g01,core,A buried union may allow scion rooting and loss of dwarfing.
+e196,e196.g02,core,A high union can reduce vigour but increase exposed burr-knot and borer risks.
+e196,e196.g03,core,Check final planting height after soil settling.
+e196,e196.g04,detail,The source recommends about 2–3 inches above soil for conventional grafted trees.
+e196,e196.g05,detail,Interstem trees are treated differently: partial burial of the interstem is described as beneficial.
+e196,e196.m01,detail,"If the graft union is buried, the tree may send up shoots from the roots."
+e196,e196.m02,detail,Burrknot cracks on an exposed rootstock can be entry points for fire blight.
+e197,e197.g01,core,Cold acclimation progresses from branch tips inward and downward.
+e197,e197.g02,core,The trunk area just above the soil surface is the last tissue to acclimate (harden off).
+e197,e197.g03,detail,Shorter days and cooler autumn temperatures initiate acclimation.
+e197,e197.g04,detail,"Temperatures in the roughly two weeks before a freeze, and how far the temperature drops, often determine tree survival, because trees acclimate and de-acclimate with fluctuating temperatures."
+e197,e197.m01,core,"Consequently, the rootstock tissue just above the soil surface on young trees is susceptible to low-temperature injury or death in late fall."
+e197,e197.m02,detail,Rootstocks that cease growth earlier have high resistance to early winter freezes.
+e198,e198.g01,core,Fungal fruiting bodies may appear on bark or wood.
+e198,e198.g02,core,Limb or trunk breakage can reveal weakened wood.
+e198,e198.g03,core,Some infections produce papery or blistery bark and dieback.
+e198,e198.g04,detail,Absence of fruiting bodies does not rule out wood rot.
+e198,e198.m01,detail,"With central-leader dieback, infected tissue appears water-soaked and darker than surrounding tissue, and shoots above the infection die."
+e199,e199.g01,core,Feeding produces root galls and can reduce young-tree growth.
+e199,e199.g02,core,Malling-Merton rootstocks were selected for resistance and generally have lower infestation.
+e199,e199.g03,core,Resistance is not total.
+e199,e199.m01,core,Choosing MM rootstocks is a recommended control tactic.
+e199,e199.m02,detail,Mature trees are affected by root injury to a lesser degree than young trees.
+e200,e200.g01,core,"A fungus has been associated with lesions, but typical symptoms have not been reproduced by controlled inoculation in the source."
+e200,e200.g02,core,The disease cycle remains unresolved.
+e200,e200.m01,core,"X-spot is likely a fungal disease, although the pathogen is undetermined."
+e201,e201.g01,core,"Specialized cider apple varieties have flavours, acidity levels and tannin contents quite different from common culinary apples."
+e201,e201.g02,core,"The Long Ashton (English) system, developed at the Long Ashton Research Station in Bristol, England, is the cider apple classification most commonly used in North America."
+e201,e201.g03,core,The Long Ashton system classifies cider apples by percent tannin and percent malic acid (w/v).
+e201,e201.g04,detail,Bittersweets: tannin > 0.2% and malic acid < 0.45%.
+e201,e201.g05,detail,Bittersharps: tannin > 0.2% and malic acid > 0.45%.
+e201,e201.g06,detail,Sharps: tannin < 0.2% and malic acid > 0.45%.
+e201,e201.g07,detail,Sweets: tannin < 0.2% and malic acid < 0.45%.
+e201,e201.g08,detail,"European ciders are usually made with bittersweet and bittersharp varieties, which have high tannin or polyphenolic content."
+e201,e201.g09,detail,Tannins contribute complex textures and enhanced flavours to finished ciders.
+e201,e201.g10,detail,"Ciders can be made from specialized cider varieties, dessert varieties and/or crabapples."
+e201,e201.g11,detail,"Apple chemical composition may vary somewhat with region, horticultural practices and seasonal growing conditions."
+e201,e201.g12,detail,Highly tannic varieties are not readily available in large quantities in the U.S.
+e201,e201.g13,core,Cider apple trees must generally be ordered 18 months in advance and the rootstock usually has to be specified.
+e201,e201.g14,detail,Cider budwood for grafting can be obtained from the USDA Apple (Malus) Germplasm Catalog.
+e201,e201.m01,detail,More nurseries are now offering cider apple varieties for sale.
+e204,e204.g01,core,B.10 was formerly Bud. 62-396 and is a release from the Michurinsk University of Agriculture (Russia).
+e204,e204.g02,detail,Synonyms are Bud 10 / Budagovsky 10; the breeding program is selecting for improved winter hardiness.
+e204,e204.g03,core,Parentage is Malling 27 x Robusta 5.
+e204,e204.g04,detail,B.10 is commercially available.
+e204,e204.g05,core,Precocity is very early.
+e204,e204.g06,core,Winter hardiness is rated very hardy; it is cold hardy and yield efficient.
+e204,e204.g07,core,It is fire blight tolerant with good root anchorage and stress tolerance.
+e204,e204.g08,detail,Its production is similar to M.9.
+e206,e206.g01,core,For a cultivar still under patent you must contact the nursery or patent holder and pay a royalty for each tree propagated.
+e206,e206.g02,detail,"Failing to do so can lead to criminal penalties, a monetary judgment and/or fine, and destruction of the propagated trees."
+e206,e206.g03,core,"Club or licensed cultivars are illegal to propagate, usually with no avenue for non-club members to propagate, grow or market them."
+e206,e206.g04,core,"Cultivars with expired patents can be propagated, provided the specific strain is not patent-protected."
+e206,e206.g05,detail,The safest approach is to check thoroughly with nurseries that the cultivar can legally be propagated.
+e206,e206.g06,detail,"Horticulturally, use virus-free propagation wood and graft onto virus-free rootstocks to ensure high-quality trees and fruit."
+e207,e207.g01,core,"Ask whether the nursery has the cultivar and strain, rootstock, tree size and quality wanted, and enough stock to meet your needs."
+e207,e207.g02,core,Do not accept an undesirable cultivar-rootstock combination.
+e207,e207.g03,detail,"Planting a mixed block of cultivars, strains and rootstocks can create a spacing problem in the orchard."
+e207,e207.g04,detail,It is better to delay planting for a year until you can get exactly what you want.
+e207,e207.g05,core,Buy the best trees you can; bargain or low-priced trees are often more costly in the long run.
+e207,e207.g06,detail,A planting begun with poor-quality trees may never recover; an orchard is only as good as its young trees.
+e207,e207.g07,core,Talk to other growers who have ordered from a nursery you do not know; their experience can be invaluable in choosing a nursery.
+e207,e207.g08,detail,Ask them about the condition of trees on arrival and about problems ordering or receiving trees.
+e207,e207.g09,detail,Be aware of the nursery's policy on replacing incorrectly labelled trees.
+e207,e207.g10,detail,Visit the nursery if at all possible.
+e207,e207.g11,core,"Before ordering, find out the nursery's guarantee concerning survivability, quality and trueness to name."
+e207,e207.g12,detail,"Ask whether the nursery participates in a certification program (state or its own), which guarantees trees true to name and free from all disease and insect problems."
+e209,e209.g01,core,Order trees as far in advance as possible and research choices before ordering.
+e209,e209.g02,detail,Nurseries are overloaded in late winter with last-minute orders and may not deliver trees until too late to plant.
+e209,e209.g03,detail,Ordering early gives a better choice of cultivars and rootstocks.
+e209,e209.g04,detail,"For custom budding or grafting from your own budwood, contact the nursery no later than June or July, two years before the planting year."
+e209,e209.g05,detail,Fruit trees are sold according to trunk caliper.
+e209,e209.g06,core,"For a high-density planting, paying extra for feathered trees is beneficial because they are larger and bear earlier if handled properly."
+e209,e209.g07,detail,"Otherwise, unbranched whip trees may be acceptable."
+e209,e209.g08,detail,Feathered trees start larger with some scaffolds and often wide branch angles.
+e209,e209.g09,detail,Disadvantages of feathered trees: branches may be in the wrong location or height and can be broken during handling and shipping.
+e209,e209.g10,core,"The ideal whip is 1/2 to 5/8 inch in diameter, usually 4 to 6 feet tall."
+e209,e209.g11,detail,"If that size is unavailable, the source says the next smaller size (3/8 to 1/2 inch) is better than the next larger (5/8 to 3/4 inch)."
+e209,e209.g12,detail,"The source also states that unless planting a high-density system, the larger tree is the better second choice."
+e209,e209.g13,detail,Nursery trees normally grow two years in beds; budded rootstocks are field-grown and budded in late summer the first year.
+e209,e209.g14,detail,"In the second spring the rootstock is cut above the bud to force the scion, and the tree is dug in fall or late winter."
+e209,e209.g15,detail,Budded interstem trees require an extra nursery year; bench-grafted interstem trees do not.
+e209,e209.g16,detail,Interstem trees cost more because they require additional handling.
+e209,e209.g17,detail,"'Sleeping eye' trees have the rootstock cut off above the bud before shipping, which saves the nursery growing and shipping costs."
+e209,e209.m01,detail,An exception: in southern nurseries trees are budded in June and forced the same year for shipment the following spring.
+e210,e210.g01,core,"For cider apples, fruit size is not typically important, nor necessarily is reducing fruit clustering."
+e210,e210.g02,core,"Cider growers usually seek high total tonnage of smaller apples with a higher skin-to-flesh ratio, preferably annually."
+e210,e210.g03,core,"Aggressive thinning, and especially thinners that promote cell division such as benzyladenine-containing materials, are not generally recommended in cider orchards."
+e210,e210.g04,core,Many European cider cultivars respond little to most chemical thinners and tend toward biennial bearing regardless of crop-load management.
+e212,e212.g01,core,The program aims for rootstocks resistant to fire blight (Erwinia amylovora) and crown rot (Phytophthora cactorum).
+e212,e212.g02,core,They should tolerate a wide range of soils and provide a wide range of vigour classes for all orchard situations.
+e212,e212.g03,core,"New rootstocks must be precocious, productive and easy to propagate, yet free of burr knots."
+e212,e212.g04,detail,Crosses use parent material known to be pest-resistant and dwarfing.
+e212,e212.g05,detail,"Common successful parents include Malus robusta (Robusta No. 5), Malus floribunda, 'Beauty' crab apple, M.9, M.26, M.27 and Ottawa 3."
+e212,e212.g06,core,Progeny undergo a harsh selection that removes those not showing disease resistance.
+e212,e212.g07,core,"Surviving candidates are grafted to a number of scion varieties for field testing, first at experiment stations."
+e212,e212.g08,core,The best candidates are then evaluated in replicated trials on grower-cooperator farms.
+e212,e212.g09,detail,"The next testing stage is on-farm commercial-scale plantings by growers, and full benefits and disadvantages will take more time to determine."
+e212,e212.g10,detail,"Fire blight, crown rot and replant disease resistance plus improved productivity and fruit size are considered advantages enough to warrant investment."
+e214,e214.g01,core,Trees on an M.27/M.9 interstem with MM.106 rootstock are rated 55-60% for tree size.
+e214,e214.g02,core,Precocity is early.
+e214,e214.g03,core,Winter hardiness is slightly hardier when the interstem-rootstock graft union is below ground.
+e214,e214.g04,core,Suckering is high.
+e214,e214.g05,core,Tree support is needed.
+e214,e214.g06,detail,"Because many dwarfing rootstocks have less than the desired cold resistance and trees on all dwarfing rootstocks require support, dwarf rootstocks are sometimes used as interstems to combine a vigorous understock with the dwarfing interstem."
+e214,e214.g07,detail,"Although the approach seems well conceived, results with interstem trees are usually disappointing."
+e215,e215.g01,core,Tree size is about 55-60%.
+e215,e215.g02,core,Precocity is early.
+e215,e215.g03,core,Winter hardiness is moderate.
+e215,e215.g04,core,Suckering is high.
+e215,e215.g05,core,Tree support is needed.
+e215,e215.g06,detail,"Because many dwarfing rootstocks have less than the desired cold resistance and trees on all dwarfing rootstocks require support, dwarf rootstocks are sometimes used as interstems to combine the desirable characteristics of a vigorous understock and the dwarfing interstem."
+e215,e215.g07,detail,Results with interstem trees are usually disappointing.
+e217,e217.g01,core,"Apples' self-incompatibility system generally prohibits self-fertilization, so each seed is a hybrid of a maternal (seed) and paternal (pollen) parent."
+e217,e217.g02,detail,Self-incompatibility is why two or more cultivars must be planted to get fruit through insect-vectored pollen movement.
+e217,e217.g03,core,"Chance seedlings are cultivars of unknown parentage found by chance (e.g. in an orchard, forest or along a fencerow) or so old their origin record is lost."
+e217,e217.g04,detail,"Most cultivars from the early 1900s are chance seedlings, e.g. McIntosh, Delicious, Golden Delicious and Granny Smith."
+e217,e217.g05,core,Breeders isolate flowers on the female tree with a paper or mesh bag and sometimes emasculate them (remove stamens) to prevent self- or unwanted cross-pollination.
+e217,e217.g06,core,The breeder then hand-pollinates the flowers with pollen collected from the paternal parent.
+e217,e217.g07,core,By convention the maternal parent is listed first and the paternal second (e.g. 'Redstart' x 'Pippin').
+e217,e217.g08,detail,"Examples of bred cultivars: Gala ('Kidd's Orange' x 'Golden Delicious'), Macoun ('McIntosh' x 'Jersey Black'), Fuji ('Ralls Janet' x 'Delicious')."
+e217,e217.g09,detail,"Recorded parentage may be incorrect due to stray pollen, seed mix-ups at harvest or seedling mix-ups at planting."
+e217,e217.g10,core,DNA fingerprinting allows breeders to check and confirm a cultivar's parentage.
+e218,e218.g01,core,Precocity is a measure of time to flowering within the life span of an orchard.
+e218,e218.g02,detail,Dwarf rootstocks are typically more precocious than semi-dwarf or standard rootstocks.
+e218,e218.g03,core,Apple varieties can differ in precocity.
+e218,e218.g04,core,Honeycrisp is typically very precocious.
+e218,e218.g05,core,Northern Spy is notoriously late bearing.
+e219,e219.g01,core,A rootstock is the trunk and/or root material onto which buds or scions are inserted in grafting or budding.
+e220,e220.g01,core,Semi-dwarf rootstocks typically produce trees about 60% to 90% of standard size.
+e220,e220.g02,core,"Trees on semi-dwarf rootstocks are about 14 to 22 feet tall, depending on the rootstock."
+e220,e220.g03,core,"Budagovsky and Geneva rootstocks listed as semi-dwarf include B.118, B.490, G.11, G.210, G.30, G.890 and G.969."
+e220,e220.g04,core,"Other semi-dwarf rootstocks listed include J-TE-H, M.4, M.26, M.7 EMLA, MM.106 EMLA and V.1."
+e220,e220.g05,core,Interstem combinations of M.27/M.9 interstem on MM.106 or MM.111 rootstock are also listed as semi-dwarf.
+e221,e221.g01,core,A stool bed is a plant or group of plants of a specific clone or rootstock to be multiplied by mound layering.
+e222,e222.g01,detail,"Fire blight is a destructive bacterial disease of apples and pears that kills blossoms, shoots, limbs and sometimes entire trees."
+e222,e222.g02,detail,"Outbreaks are very erratic, causing severe losses in some orchards in some years and little or no significant damage in others."
+e222,e222.g03,core,Moderately resistant (MR) cultivars need control only when on fire blight susceptible rootstocks or under high disease pressure.
+e222,e222.g04,core,Susceptible (S) cultivars usually need control when conditions are favourable for infection.
+e222,e222.g05,core,Highly susceptible (HS) cultivars always need control when conditions favour infection.
+e222,e222.g06,core,Highly susceptible cultivars should receive first priority when control is required.
+e222,e222.g07,detail,"Delicious is rated moderately resistant, while Quinte is susceptible."
+e222,e222.g08,detail,Empire is rated moderately resistant.
+e222,e222.g09,detail,Liberty and Viking are rated moderately resistant.
+e222,e222.g10,detail,McIntosh and Winesap are rated susceptible.
+e222,e222.g11,detail,Cortland is rated susceptible.
+e222,e222.g12,detail,"Braeburn is highly susceptible, Northern Spy susceptible."
+e222,e222.g13,detail,Gala and Rome Beauty are rated highly susceptible.
+e222,e222.g14,detail,Ben Davis and Nittany are rated highly susceptible.
+e223,e223.g01,detail,Bitter rot is a fungus disease that causes fruit rot during the summer and the preharvest period.
+e223,e223.g02,detail,"Outbreaks can occur rapidly and losses can be severe, especially under prolonged warm, wet weather."
+e223,e223.g03,core,Moderately resistant (MR) cultivars need specific control under high disease pressure.
+e223,e223.g04,core,Susceptible (S) cultivars usually need control where the disease is prevalent.
+e223,e223.g05,core,Highly susceptible (HS) cultivars always need control where the disease is prevalent and should receive first priority when control is required.
+e223,e223.g06,detail,"Delicious is rated moderately resistant, Northern Spy susceptible."
+e223,e223.g07,detail,"Golden Delicious is highly susceptible, Rome Beauty moderately resistant."
+e223,e223.g08,detail,Granny Smith and Smokehouse are rated highly susceptible.
+e223,e223.g09,detail,"Arkansas Black is highly susceptible, Maiden Blush moderately resistant."
+e223,e223.g10,detail,Gala is rated susceptible.
+e223,e223.g11,detail,Braeburn is susceptible and Nittany highly susceptible.
+e223,e223.g12,detail,Ginger Gold is susceptible and Winesap moderately resistant.
+e224,e224.g01,detail,Cedar-apple rust is a fungus disease of apple and cedar that spends parts of its life cycle on each host.
+e224,e224.g02,detail,The fungus can infect leaves and fruit of most cultivars in the eastern region.
+e224,e224.g03,core,Very resistant (VR) cultivars need no control; very few cultivars are in this category for any disease.
+e224,e224.g04,core,Resistant (R) cultivars need control only under high disease pressure.
+e224,e224.g05,core,Susceptible (S) cultivars usually need control where the disease is prevalent.
+e224,e224.g06,core,Highly susceptible (HS) cultivars always need control where the disease is prevalent and should receive first priority when control is required.
+e224,e224.g07,detail,"McIntosh is very resistant, York Imperial highly susceptible."
+e224,e224.g08,detail,Enterprise and Sansa are very resistant.
+e224,e224.g09,detail,Empire is resistant and Runkel very resistant.
+e224,e224.g10,detail,Idared is susceptible and Sundance very resistant.
+e224,e224.g11,detail,Honeycrisp is susceptible and Suncrisp resistant.
+e224,e224.g12,detail,Fuji is highly susceptible and Scotia resistant.
+e224,e224.g13,detail,Gala is highly susceptible and Senshu susceptible.
+e224,e224.g14,detail,Braeburn is highly susceptible and Paulared resistant.
+e225,e225.g01,core,Need for mildew control depends on cultivar susceptibility and the intended fruit market.
+e225,e225.g02,core,Resistant (R) cultivars need control only under high disease pressure.
+e225,e225.g03,core,Susceptible (S) cultivars usually need control where the disease is prevalent.
+e225,e225.g04,core,Highly susceptible (HS) cultivars always need control where the disease is prevalent and get first priority when control is required.
+e225,e225.g05,detail,Baldwin is highly susceptible; Nittany is resistant.
+e225,e225.g06,detail,Cortland is highly susceptible.
+e225,e225.g07,detail,Idared is highly susceptible.
+e225,e225.g08,detail,Jonathan is highly susceptible.
+e225,e225.g09,detail,Julyred is highly susceptible; Winesap is resistant.
+e225,e225.g10,detail,Ginger Gold is highly susceptible.
+e225,e225.g11,detail,Delicious is resistant.
+e225,e225.g12,detail,Fuji is resistant.
+e225,e225.g13,detail,Gala is resistant.
+e225,e225.g14,detail,Honeycrisp is susceptible.
+e225,e225.g15,detail,Jonagold is susceptible.
+e225,e225.g16,detail,McIntosh is susceptible.
+e225,e225.g17,detail,Powdery mildew is the only fungal apple disease able to infect without wetting from rain or dew.
+e226,e226.g01,core,Quince rust infects fruit but not leaves of most apple cultivars.
+e226,e226.g03,detail,Resistant cultivars need control only under high disease pressure; susceptible ones usually need control where the disease is prevalent.
+e226,e226.g04,detail,Highly susceptible cultivars always need control where the disease is prevalent and get first priority.
+e226,e226.g05,detail,Ambrosia is highly susceptible; Milton is resistant.
+e226,e226.g06,detail,Arkansas Black is highly susceptible; Mutsu is resistant.
+e226,e226.g07,detail,Cameo and Princess are highly susceptible.
+e226,e226.g08,detail,Delicious is highly susceptible.
+e226,e226.g09,detail,Rome Beauty is highly susceptible.
+e226,e226.g10,detail,Pinova is highly susceptible.
+e226,e226.g11,detail,Crimson Crisp is highly susceptible.
+e226,e226.g12,detail,Cripps Pink (Pink Lady) is resistant.
+e226,e226.g13,detail,Honeycrisp and Sunrise are resistant.
+e226,e226.g14,detail,McIntosh is resistant.
+e226,e226.g15,detail,Idared and Wealthy are resistant.
+e226,e226.g16,detail,Golden Delicious is susceptible.
+e226,e226.g17,detail,Jonagold and Winesap are susceptible.
+e227,e227.g01,core,"The disease often occurs on 3- to 8-year-old trees on MM.104, MM.106 and, to a lesser degree, MM.111."
+e227,e227.g02,core,"It often affects low orchard areas with heavy, poorly drained soils but can affect any site if trees were first infected in the nursery."
+e227,e227.g03,core,M.104 is highly susceptible.
+e227,e227.g04,core,M.106 is highly susceptible.
+e227,e227.g05,detail,M.111 is rated susceptible to moderately resistant.
+e227,e227.g06,detail,M.26 is susceptible to highly susceptible.
+e227,e227.g07,detail,M.7 and M.7a are susceptible.
+e227,e227.g08,core,Bud.9 and C-G 210 are resistant.
+e227,e227.g09,detail,Geneva 11 and Geneva 16 are moderately resistant; Geneva 30 and Geneva 65 are resistant.
+e227,e227.g10,detail,"Ottawa 3, P.2 and P.22 are resistant."
+e227,e227.g11,detail,M.9 is moderately resistant.
+e227,e227.g12,detail,Mark (MAC.9) is moderately resistant.
+e227,e227.g13,detail,M.27 and M.4 are moderately resistant.
+e227,e227.g14,detail,Seedling rootstock is moderately resistant.
+e227,e227.g15,detail,Resistant rootstocks need no control; moderately resistant ones need specific control under high disease pressure.
+e227,e227.g16,detail,Highly susceptible rootstocks always need control where the disease is prevalent and get first priority.
+e227,e227.g17,detail,"Because several Phytophthora species cause the disease, absolute statements about relative rootstock susceptibility are difficult."
+e228,e228.g01,detail,Cedar-apple rust spends parts of its life cycle on apple and on cedar.
+e228,e228.g02,detail,The fungus can infect leaves and fruit of most cultivars in the eastern region.
+e228,e228.g03,core,"Resistant crab apples include 'Adams', and J. ashei is a resistant juniper."
+e228,e228.g04,detail,'Beverly' crab apple is resistant.
+e228,e228.g05,detail,'Dolgo' crab apple is resistant.
+e228,e228.g06,detail,'Donald Wyman' crab apple is resistant.
+e228,e228.g07,detail,'Indian Summer' crab apple is resistant.
+e228,e228.g08,detail,'Red Jewel' crab apple is resistant.
+e228,e228.g09,detail,'Royalty' crab apple is resistant.
+e228,e228.g10,detail,'Special Radiant' and 'Zumi' crab apples are resistant.
+e228,e228.g11,core,Eastern red cedar (J. virginiana) cultivars listed as resistant include 'Berg's Rust Resistant'.
+e228,e228.g12,detail,J. sabina cultivars such as 'Broadmoor' are resistant.
+e229,e229.g01,core,Bitter rot is a fungus disease that rots fruit during summer and the preharvest period.
+e229,e229.g02,detail,"Outbreaks can occur rapidly with severe losses, especially in prolonged warm, wet weather."
+e229,e229.g03,core,The primary hosts are apple and pear.
+e230,e230.g01,core,"The most susceptible eastern-region cultivars include York, Rome, Jonathan, Jonagold, Idared, Tydeman's Red, Gala, Fuji, Braeburn, Lodi and Pink Lady."
+e230,e230.g02,core,"Stayman, Liberty and Golden Delicious are moderately resistant."
+e230,e230.g03,core,"All strains of Delicious are highly resistant except when tissues are damaged by frost, hail or high winds."
+e230,e230.g04,detail,"Fire blight is a destructive bacterial disease that kills blossoms, shoots, limbs and sometimes entire trees."
+e230,e230.g05,detail,"Erratic outbreaks reflect overwintering inoculum, infection requirements, local weather and the cultivars' stage of development."
+e230,e230.g06,detail,"Its destructive, sporadic nature and multi-phase epidemics make it difficult and costly to control."
+e231,e231.g01,core,Mildew severity and the need for control measures are related to cultivar susceptibility.
+e231,e231.g02,core,The need for control also depends on the intended fruit market.
+e231,e231.g03,detail,Apple powdery mildew is a fungus disease caused by Podosphaera leucotricha.
+e231,e231.g04,detail,It can be a persistent disease of susceptible apple cultivars wherever apples are grown.
+e231,e231.g05,detail,It is the only fungal apple disease that can infect without wetting from rain or dew.
+e232,e232.g01,core,On most apple cultivars the quince rust fungus infects the fruit but not the leaves.
+e232,e232.g03,detail,Quince rust is a fungus disease caused by Gymnosporangium clavipes.
+e233,e233.g01,core,The fungus can infect leaves and fruit of most cultivars in the eastern region.
+e233,e233.g02,core,"'Delicious' is a notable exception, being nearly immune."
+e233,e233.g03,detail,Cedar-apple rust is a fungal disease of apple and cedar that spends parts of its life cycle on each host.
+e233,e233.g04,detail,It is caused by Gymnosporangium juniperi-virginianae.
+e234,e234.g01,core,At least 23 different apple rootstocks are available from rootstock nurseries.
+e234,e234.g02,detail,Most fruit tree nurseries propagate apple cultivars on about 7 to 10 different rootstocks.
+e234,e234.g03,core,"The most common dwarfing rootstocks offered include several clones of M.9 (T-337, NIC 29, Pajam 2 and M-9 EMLA)."
+e234,e234.g04,core,Bud 9 and EMLA 26 are also among the most common dwarfing rootstocks offered.
+e234,e234.g05,core,"Common semi-dwarf rootstocks include EMLA 7, EMLA 106 and EMLA 111."
+e235,e235.g01,core,Cider apples are apples intentionally grown for the purpose of making cider.
+e235,e235.g02,core,"Intentional cider-apple production differs from diverting lower-grade fruit of dessert cultivars (e.g., McIntosh, Empire, Honeycrisp) from fresh markets to a cider mill."
+e235,e235.g03,detail,"Here 'cider' means fermented, alcoholic apple juice and products made from it."
+e235,e235.g04,detail,Most juice made into cider in New England is sourced from culled dessert fruit.
+e235,e235.g05,detail,Many growers and cideries want fruit of specific cultivars that contribute unique aromas and flavours to finished cider.
+e235,e235.g06,detail,Others want fruit grown with reduced inputs to meet economic or marketing considerations.
+e236,e236.g01,core,"Redfree is recommended: an early-season, medium-sized, attractive red apple."
+e236,e236.g02,detail,Redfree apples can be stored up to 30 days.
+e236,e236.g03,core,"Prima is recommended: medium to large fruit, red blushed on yellow skin."
+e236,e236.g04,detail,"Prima has mild, juicy, white flesh and matures a week before McIntosh."
+e236,e236.g05,detail,Prima can be stored for one to two months.
+e236,e236.g06,core,Priscilla is recommended: a medium to large apple if trees are thinned adequately after bloom.
+e236,e236.g07,detail,"Priscilla is almost all red over yellow skin, with coarse, mild flesh of good dessert quality."
+e236,e236.g08,detail,Priscilla fruit splits on the tree when subjected to midsummer drought.
+e236,e236.g09,detail,Priscilla is a good pollinator for Prima.
+e236,e236.g10,core,"Jonafree is recommended; it closely resembles Jonathan, with pale yellow, firm, juicy flesh."
+e236,e236.g11,detail,Jonafree matures five to 10 days after McIntosh and may be too late maturing for best quality in areas with a short growing season.
+e236,e236.g12,core,"Liberty is recommended: a high-quality, red dessert apple maturing a few days after McIntosh."
+e236,e236.g13,detail,"Liberty has crisp, yellow flesh and is useful fresh or in cooking."
+e237,e237.g01,core,No general description of rootstock leaves exists because each rootstock has leaves characteristic of that particular rootstock.
+e237,e237.g02,detail,"Rootstock leaves vary in size, shape, colour, leaf-margin serration, pubescence, petiole thickness and petiole length."
+e237,e237.g03,detail,They also differ in the presence of stipules at the petiole base.
+e237,e237.g04,detail,Leaves may be flat or cupped.
+e237,e237.g05,core,"Rootstock leaves generally look different from scion-cultivar leaves, so leaf characteristics can be used to distinguish rootstock from scion growth."
+e238,e238.g01,core,Many apple rootstocks are evaluated for potential U.S. use by the NC-140 Multi-State Research Committee.
+e238,e238.g02,core,"The rootstocks come from breeding programs in the U.S. (CG, G), Great Britain (M), Germany (PiAu, Supporter), Poland (P), Czech Republic (J-TE), Japan (JM) and Russia (B)."
+e238,e238.g03,detail,"Budagovsky (B) selections under evaluation include B.9, B.10, B.7-3-150, B.7-20-21, B.67-5-32, B.64-194, B.70-6-8, B.70-20-20 and B.71-7-22."
+e238,e238.g04,detail,"Geneva selections under evaluation include G.11, G.16, G.41, G.202, G.935 and many CG numbers (CG.2034 through CG.6210)."
+e238,e238.g05,detail,"Other entries include J-TE-G, J-TE-H, M.9 Burgmer 756, M.9 Nic 29, M.9 NAKBT337, M.26 EMLA, M.26 NAKB, P.14, Supporter 3 and Supporter 4."
+e238,e238.g06,detail,"Japanese JM.1, JM.2, JM.4, JM.5, JM.7, JM.8, JM.10 and German PiAu 9-90, 36-2, 51-11, 51-4 and 56-83 are also being evaluated."
+e238,e238.g07,core,"Rootstock evaluation is long term: each planting is evaluated over 10 years for tree survival, yield efficiency and tree size, among other traits."
+e238,e238.g08,detail,Superior rootstocks take additional years after evaluation to enter commerce.
+e239,e239.g01,core,"A strain is a known cultivar that differs from the original cultivar's natural vegetative characteristics, such as fruit colour development, fruit maturity or growth habit."
+e239,e239.g02,detail,Example: 'Daybreak Fuji' is an early-maturing strain of 'Fuji'.
+e239,e239.g03,detail,"Some cultivars have hundreds of strains, some no longer commercially available as better strains are found."
+e239,e239.g04,core,A strain arises when a bud naturally mutates during cell division on an established tree.
+e239,e239.g05,detail,"If the mutated bud grows into a branch producing fruit of different appearance, the grower may notice it, and the branch is marked and maintained."
+e239,e239.g06,core,The limb is observed for 2–3 growing seasons to be certain the change is permanent.
+e239,e239.g07,core,"Once the mutation is judged stable, budwood from the limb is budded onto rootstocks and the trees grown out to check the mutation is maintained."
+e239,e239.g08,core,Budwood from the second-generation trees is grafted onto new rootstocks and examined to confirm the trait persists in subsequent generations.
+e239,e239.g09,detail,"Because new trees are formed by grafting a single bud, a mutated bud grafted onto a rootstock can give rise to a whole-tree sport or strain."
+e240,e240.g01,core,Sooty blotch and flyspeck are fungal surface blemish diseases that commonly appear together on apple or pear in late summer and fall.
+e240,e240.g02,core,They do not cause decay; losses are due to unacceptable appearance.
+e240,e240.g03,detail,They may shorten fruit storage life due to increased water loss.
+e240,e240.g04,core,In wet growing seasons losses of 25% or more are common even in fungicide-treated orchards.
+e240,e240.g05,core,"Many fungi form this pathogen complex, including Peltaster fructicola, Geastrumia polystigmatus, Leptodontium elatus and Zygophiala jamaicensis."
+e241,e241.g01,core,Southern blight is caused by the fungus Sclerotium rolfsii.
+e241,e241.g02,core,S. rolfsii is a widespread pathogen affecting several hundred plant species.
+e242,e242.g01,core,Sunburn damage is a skin discoloration of the exposed side of the fruit.
+e242,e242.g02,detail,Sunburn can be caused by several conditions.
+e242,e242.g03,core,Sunburn can be prevented by cultural and chemical means.
+e243,e243.g01,core,"The best dwarfing rootstock depends on location, soil type and the intended apple production system."
+e243,e243.g02,detail,"Location determines likely cold-hardiness, vigour and disease issues."
+e243,e243.g03,detail,Soil type influences tree vigour and ultimate tree size.
+e243,e243.g04,core,"The production system determines whether a rootstock giving a free-standing tree of a given size is needed, or a more dwarfing one giving a smaller tree supported by a stake or trellis."
+e243,e243.g05,detail,"With a candidate list, consult commercial nurseries about which rootstocks are available and which have the desired varieties grafted on them."
+e244,e244.g01,core,Thread blight is a fungal disease caused by Corticium stevensii.
+e244,e244.g02,detail,It is primarily a problem in poorly managed orchards in the southeastern United States.
+e244,e244.g03,detail,Symptoms are readily noticed in early summer.
+e244,e244.g04,core,"Leaves wilt and turn brown, usually in the interior or shaded portions of the tree."
+e244,e244.g05,core,"Dead, curled leaves cling to blighted branches, often mid-branch, with unaffected leaves on both sides of the diseased area."
+e244,e244.g06,core,"In well-managed orchards the disease is usually not seen until after harvest, when the fungicide spray program has been discontinued."
+e244,e244.g07,core,Positive diagnosis in the field is made by observing signs of the fungus.
+e246,e246.g01,core,Scab-resistant cultivars vary in their susceptibility to other early-season diseases.
+e246,e246.g02,core,All scab-resistant cultivars are susceptible to the summer diseases.
+e247,e247.g01,core,The stake type desired and the number required determine where to buy tree stakes.
+e247,e247.g02,core,Limited numbers of conduit stakes can be bought from a local general hardware or do-it-yourself warehouse.
+e247,e247.g03,detail,Larger quantities of conduit can usually be bought at a volume discount from an electrical supplier.
+e247,e247.g04,detail,Specialised metal tree stakes can be purchased and shipped.
+e247,e247.g05,detail,Shipping cost can be significant and alter the economics of the stake type used.
+e247,e247.g06,core,"For wood supports, use turned poles or stakes rather than sawn lumber, because of warping and breakage."
+e247,e247.g07,detail,Limited quantities of wooden stakes are available at many lumberyards and farm-supply establishments.
+e247,e247.g08,detail,Larger quantities can be bought from orchard supply dealers and shipped to the orchard.
+e247,e247.g09,detail,Many chemical distributors also carry this material.

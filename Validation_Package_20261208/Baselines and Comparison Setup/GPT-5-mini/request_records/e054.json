@@ -1,0 +1,16 @@
+{
+ "qid": "e054",
+ "question": "What is apple russeting, and how does it develop?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What is apple russeting, and how does it develop?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "qid": "e237",
+ "question": "What do apple rootstock leaves look like?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What do apple rootstock leaves look like?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

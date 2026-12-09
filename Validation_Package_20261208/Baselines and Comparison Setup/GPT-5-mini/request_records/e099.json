@@ -1,0 +1,16 @@
+{
+ "qid": "e099",
+ "question": "Why can newly cleared orchard land have a higher Armillaria root-rot risk?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why can newly cleared orchard land have a higher Armillaria root-rot risk?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

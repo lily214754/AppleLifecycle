@@ -1,0 +1,16 @@
+{
+ "qid": "e062",
+ "question": "Besides choosing a dwarfing rootstock, what broad horticultural approaches can limit apple tree size?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Besides choosing a dwarfing rootstock, what broad horticultural approaches can limit apple tree size?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

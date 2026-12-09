@@ -1,0 +1,18 @@
+{
+ "qid": "e181",
+ "question": "What fungal signs help confirm thread blight in the field?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What fungal signs help confirm thread blight in the field?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

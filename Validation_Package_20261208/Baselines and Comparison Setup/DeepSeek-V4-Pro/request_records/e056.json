@@ -1,0 +1,18 @@
+{
+ "qid": "e056",
+ "question": "What distinguishes T-budding from chip budding in apple propagation?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What distinguishes T-budding from chip budding in apple propagation?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

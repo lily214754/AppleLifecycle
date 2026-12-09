@@ -1,0 +1,18 @@
+{
+ "qid": "e171",
+ "question": "Why can fire-blight outbreaks differ greatly among years and orchards?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why can fire-blight outbreaks differ greatly among years and orchards?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

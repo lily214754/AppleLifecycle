@@ -1,0 +1,18 @@
+{
+ "qid": "e218",
+ "question": "What does precocity mean for an apple orchard, and how do apple varieties differ in it?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What does precocity mean for an apple orchard, and how do apple varieties differ in it?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

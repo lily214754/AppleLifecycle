@@ -1,0 +1,16 @@
+{
+ "qid": "e091",
+ "question": "Why should the graft union of a dwarf apple tree remain above the soil?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why should the graft union of a dwarf apple tree remain above the soil?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "qid": "e025",
+ "question": "How does G.210 compare with M.7, and which disease resistances are reported?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How does G.210 compare with M.7, and which disease resistances are reported?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

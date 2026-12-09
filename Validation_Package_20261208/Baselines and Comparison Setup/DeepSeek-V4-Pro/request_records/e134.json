@@ -1,0 +1,18 @@
+{
+ "qid": "e134",
+ "question": "How do sunburn browning, sunburn necrosis and photooxidative sunburn differ?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How do sunburn browning, sunburn necrosis and photooxidative sunburn differ?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

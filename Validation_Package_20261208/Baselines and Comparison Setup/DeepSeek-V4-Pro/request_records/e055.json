@@ -1,0 +1,18 @@
+{
+ "qid": "e055",
+ "question": "Why must tree size be considered when comparing apple productivity on different rootstocks?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why must tree size be considered when comparing apple productivity on different rootstocks?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

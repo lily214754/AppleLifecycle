@@ -1,0 +1,16 @@
+{
+ "qid": "e005",
+ "question": "What is bitter pit in apples, and how can orchard management reduce its risk?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What is bitter pit in apples, and how can orchard management reduce its risk?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

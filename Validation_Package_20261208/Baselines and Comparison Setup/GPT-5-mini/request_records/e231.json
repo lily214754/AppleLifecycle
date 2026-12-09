@@ -1,0 +1,16 @@
+{
+ "qid": "e231",
+ "question": "What causes apple powdery mildew, and how does cultivar susceptibility relate to how severe it gets and whether control is needed?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What causes apple powdery mildew, and how does cultivar susceptibility relate to how severe it gets and whether control is needed?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

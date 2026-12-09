@@ -1,0 +1,18 @@
+{
+ "qid": "e079",
+ "question": "Must all apple trees be staked, or does support depend on rootstock and planting system?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Must all apple trees be staked, or does support depend on rootstock and planting system?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

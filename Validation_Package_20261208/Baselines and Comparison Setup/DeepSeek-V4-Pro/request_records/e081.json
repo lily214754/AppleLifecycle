@@ -1,0 +1,18 @@
+{
+ "qid": "e081",
+ "question": "Should an apple retain its stem when it is harvested?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Should an apple retain its stem when it is harvested?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

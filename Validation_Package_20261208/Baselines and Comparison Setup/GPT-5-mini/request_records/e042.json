@@ -1,0 +1,16 @@
+{
+ "qid": "e042",
+ "question": "What propagation and virus-related limitations are described for Ottawa 3?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What propagation and virus-related limitations are described for Ottawa 3?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

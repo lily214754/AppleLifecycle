@@ -1,0 +1,18 @@
+{
+ "qid": "e096",
+ "question": "What non-spray practices help reduce apple pests and diseases, and what is a key spray precaution during bloom?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What non-spray practices help reduce apple pests and diseases, and what is a key spray precaution during bloom?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

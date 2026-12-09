@@ -1,0 +1,21 @@
+{
+ "qid": "e172",
+ "question": "Do flyspeck and sooty blotch rot apple flesh, and why can they still reduce storage or market quality?",
+ "arm": "claude_cb",
+ "turn": "initial",
+ "command": [
+  "claude",
+  "-p",
+  "--tools",
+  "",
+  "--strict-mcp-config",
+  "--setting-sources",
+  "",
+  "--no-session-persistence",
+  "--output-format",
+  "stream-json",
+  "--verbose"
+ ],
+ "cwd": "/private/tmp/claude-501/-Users-choya-Thesis-application-Make-source-complete/b73b5085-8457-46d2-b738-aee4217d7d74/scratchpad/closedbook_cwd",
+ "model": "claude-opus-5-5"
+}

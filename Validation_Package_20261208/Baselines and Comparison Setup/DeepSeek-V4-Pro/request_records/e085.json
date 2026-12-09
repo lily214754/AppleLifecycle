@@ -1,0 +1,18 @@
+{
+ "qid": "e085",
+ "question": "Why can the same apple cultivar reach harvest maturity at different dates in different years?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why can the same apple cultivar reach harvest maturity at different dates in different years?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

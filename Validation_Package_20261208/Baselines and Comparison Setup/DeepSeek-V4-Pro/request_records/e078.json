@@ -1,0 +1,18 @@
+{
+ "qid": "e078",
+ "question": "What trade-off should a grower consider before planting disease-resistant apple cultivars?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What trade-off should a grower consider before planting disease-resistant apple cultivars?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

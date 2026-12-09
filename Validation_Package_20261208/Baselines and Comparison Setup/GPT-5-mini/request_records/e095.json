@@ -1,0 +1,16 @@
+{
+ "qid": "e095",
+ "question": "Why is production of a finished nursery apple tree a multi-stage seasonal process?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why is production of a finished nursery apple tree a multi-stage seasonal process?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

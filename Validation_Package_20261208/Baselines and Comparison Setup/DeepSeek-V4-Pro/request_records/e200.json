@@ -1,0 +1,18 @@
+{
+ "qid": "e200",
+ "question": "How certain is the causal explanation for apple X-spot?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How certain is the causal explanation for apple X-spot?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

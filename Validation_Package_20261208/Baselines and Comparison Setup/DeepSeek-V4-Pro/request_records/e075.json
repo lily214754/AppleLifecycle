@@ -1,0 +1,18 @@
+{
+ "qid": "e075",
+ "question": "How can codling moth damage and seasonal activity be recognised and monitored?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can codling moth damage and seasonal activity be recognised and monitored?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

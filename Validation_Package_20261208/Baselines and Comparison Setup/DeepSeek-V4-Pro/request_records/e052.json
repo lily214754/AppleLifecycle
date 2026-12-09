@@ -1,0 +1,18 @@
+{
+ "qid": "e052",
+ "question": "What does virus-free EMLA status imply for the growth of an apple rootstock clone?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What does virus-free EMLA status imply for the growth of an apple rootstock clone?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

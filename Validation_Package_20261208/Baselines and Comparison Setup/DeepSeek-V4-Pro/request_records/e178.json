@@ -1,0 +1,18 @@
+{
+ "qid": "e178",
+ "question": "How do cork spot and bitter pit differ in appearance and timing of calcium deficiency?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How do cork spot and bitter pit differ in appearance and timing of calcium deficiency?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

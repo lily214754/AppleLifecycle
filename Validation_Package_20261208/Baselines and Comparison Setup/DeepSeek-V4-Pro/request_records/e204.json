@@ -1,0 +1,18 @@
+{
+ "qid": "e204",
+ "question": "What are the origin, parentage and general orchard traits of B.10 apple rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What are the origin, parentage and general orchard traits of B.10 apple rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

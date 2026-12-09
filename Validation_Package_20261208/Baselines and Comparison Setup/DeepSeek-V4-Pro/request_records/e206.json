@@ -1,0 +1,18 @@
+{
+ "qid": "e206",
+ "question": "Are there restrictions to grafting my own apple trees?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Are there restrictions to grafting my own apple trees?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

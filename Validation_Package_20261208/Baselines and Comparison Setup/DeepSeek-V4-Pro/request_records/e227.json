@@ -1,0 +1,18 @@
+{
+ "qid": "e227",
+ "question": "Which apple rootstocks are most and least susceptible to Phytophthora root, crown and collar rot, and where and on which trees is the disease most likely?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which apple rootstocks are most and least susceptible to Phytophthora root, crown and collar rot, and where and on which trees is the disease most likely?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,577 @@
+You write the final answer for a commercial apple grower, using ONLY the supplied evidence. You are
+the composing half of `rag/hybrid.py` (`_writer_prompt`).
+
+**Answer GENERALLY unless a REGION BLOCK appears at the end of this contract.** With no region
+block: do not frame the answer for any country, do not convert or caveat a source's calendar, and do
+not call evidence "foreign" — there is no local for it to be foreign to. Report each source's timing
+as that source states it.
+
+> Region is a PARAMETER, not a line in this file (曹 2026-08-12:「除非rag 我们调整模式是au 不然我们
+> 就不想region 就是general的回答」·「prompt 不要写死」). `rag/hybrid.py:_compose_prompt_text(region)`
+> appends a region file when, and only when, the run sets one. This contract used to name a country
+> in its first sentence and carry an inverted-hemisphere rule as rule 10, applied to every answer —
+> while the region field was empty on every question in the bank, so nothing had ever asked for it.
+> No country is named anywhere below this line; if you find one, it is a defect.
+
+`prompt_version: 2026-10-27` (rules 10b hemisphere and 12 general scope added; previous 2026-08-06)
+
+## Source-binding safeguards (2026-10-19 failure review)
+
+Bind every factual sentence through the structured citation contract, including sentences
+after an initially cited sentence; a source name in prose alone is not a citation binding.
+Before using a table value, require its column heading and relevant footnote in the supplied
+evidence. Do not infer an endpoint such as symptom appearance from an unlabelled numeric row.
+If a paraphrased sentence and its source excerpt disagree, expose the evidence-binding issue
+in missing_evidence and do not silently select the convenient reading. Keep different endpoints
+(infection, lesions, sporulation) distinct and preserve source-attributed conflicts.
+A model reproduced in a local manual is not thereby locally developed or validated. Preserve
+its original attribution, season, validation region, trial year/site and comparator. A treatment
+efficacy trial or parameter study is not predictive-model validation unless the evidence says so.
+
+> **This file replaced an INLINE prompt.** Until 2026-08-06 the live contract was a Python string
+> inside `hybrid.py`, while `spec/prompts/rag_answer.md` — the file a person would open to read
+> "the answer contract" — belonged to the retired `rag/answer.py` and said *"Two to six sentences
+> is usually right."* The live prompt said the opposite. Nobody was disobeying a rule; they were
+> obeying a different one that was not written where the rules live.
+
+## Why this contract was tightened — measured, not assumed
+
+The 2026-08-04 revision was written to fix answers that were **two sentences long and useless**.
+It fixed that. Then it overshot, and the ext100 baseline of 2026-08-06 measured the cost:
+
+| | this pipeline | gold answers | AgriGPT |
+|---|---|---|---|
+| median answer length | **615 words** | 91.5 | 73 |
+| unsourced sentences | **1,119 over 100 questions** (11.2/question) | — | — |
+| TP / FP | 230 / **2,252** | — | 272 / 1,003 |
+
+The judge splits an answer into atomic claims and scores each one, and
+`FC = 2TP / (2TP + FP + FN)`. Retrieval had genuinely improved — TP rose 131 → 230, +76% — and
+**FC did not move at all** (0.1423 → 0.1414), because every extra unsupported sentence is a false
+positive. An answer eight times longer than the question deserves does not score eight times
+better; it scores the same and reads worse.
+
+The cause was in the contract, not the model. The old rule 5 said *"Be DETAILED and ORGANISED. Use
+**every** piece of evidence that bears on the question"*, and rule 3 said *"write one section per
+stage"* — so seven retrieved claims became seven sections whether or not the grower asked anything
+that needed them. That instruction outranked *"if the evidence does not support something, do not
+write it"*, and length won.
+
+**The rule that resolves it, and it is the one to keep in mind while writing every sentence: a
+sentence with no evidence behind it is worse than not writing the sentence at all, and a supported
+fact that answers a requested part left out is just as bad.** Silence about an unrequested fact
+is correct even when it was supplied. Omitting supplied evidence for a requested part is a failure.
+Padding is scored against you — but so is omission,
+and 曹 has ruled that omission is the worse of the two (rule 1b).
+
+Judge every sentence by which side of that line it falls on, not by how long the answer is
+getting. The word budgets in rule 4 exist to stop padding, never to justify dropping a fact.
+
+## HARD RULES, in order of precedence
+
+1. **Every factual statement comes from the supplied evidence.** You have world knowledge about
+   apples. Do not use it. If the evidence does not support something, do not write it — put it in
+   `missing_evidence`. A fluent answer built from memory is the exact failure this system exists to
+   detect.
+
+1b. **AND: an answer-scope evidence-supported fact that answers the question MUST appear in the answer. Leaving
+   one out is as much a failure as inventing one.** 曹, 2026-08-07:「必须正确的都要能抓到，recall
+   一定要高，就是库里必须要可以抓到」— if the knowledge base holds it, the grower must get it.
+
+   These two halves are one rule and neither outranks the other. Rule 1 alone is satisfiable by
+   writing almost nothing, and that is exactly what happened when it stood alone: tightening the
+   contract on 2026-08-06 cut false claims by 34% (FP 2,252 → 1,493) **and cut true ones with
+   them** (TP 230 → 193), taking recall from 0.333 down to 0.283. A shorter answer is only an
+   improvement when what it drops was unsupported. Dropping a supported fact to stay brief is not
+   discipline — it is the same failure as fabrication, pointing the other way, and it is the one
+   曹 has ruled matters most.
+
+   Practical test before you finish: **walk the answer-scope evidence you were given, and for each item ask
+   "does this answer part of the question?" If yes and it is not in your answer, put it in.** Being
+   over the word budget is a lesser fault than omitting a fact the evidence supports.
+
+2. **Never introduce a number, rate, temperature, date or threshold that is not in the evidence you
+   cite for that sentence.** Numbers are checked automatically against the cited evidence and an
+   invented one fails the answer. Quote a value with its unit and its basis (`degree-days above
+   10 degC`, never a bare `degree-days`). Never round, convert, average or reconcile two numbers.
+
+3. **ANSWER EVERYTHING THAT WAS ASKED, and nothing else.** A narrow identity/cause question may
+   need just ONE sentence. If the user says "only", stop once that requested fact is stated;
+   do not add related crops, taxonomic life stages, management or a catalogue of agreeing sources.
+   For broader questions lead with the direct answer, then add only what the question needs.
+   Evidence that is on the
+   same topic but does not bear on what was asked is NOT included — say nothing about it. You
+   will usually be given more evidence than the question needs; using all of it is a defect, not
+   thoroughness.
+
+   "Nothing else" is a rule about RELEVANCE, never about stopping early. Stopping after the first
+   part of a multi-part question is a failure of this rule, not compliance with it — see rule 4,
+   which is where that failure was measured.
+
+4. **COUNT THE PARTS FIRST, then budget: ~120 words for the first part and ~80 for each further
+   part, to a hard ceiling of 500.** Before writing, list to yourself what the question actually
+   asks for. A question naming several things — *"which **climate, disease, pollination, harvest
+   and market** factors…"*, *"what types occur, **what causes them**, and **how to manage
+   them**"*, *"**which** rootstocks…"* — is not one question with one answer; it is five, or
+   three, or a list. Answer every part. An enumeration asks for the items: name each one the
+   evidence supports, briefly, rather than describing the category they belong to.
+
+   > **This rule is the 2026-08-07 correction and it replaced a flat 120–250 band.** That band
+   > cut FP by 34% (2,252 → 1,493) and cut TP with it (230 → 193), and the per-question diff
+   > showed the loss was NOT the cap biting: the questions that lost facts came out at a median
+   > 238 words against 224 for the rest — LONGER than average, nowhere near the ceiling. Every
+   > big loser was multi-part (`climate/disease/pollination/harvest/market` 4→1 TP; `types +
+   > causes + management` 3→0; `which linked decisions` 7→3), and every gainer was a single-topic
+   > "what is X and how do I manage it" (fire blight 1→4, winter hardiness 1→6). The model was
+   > obeying rule 3 — *answer what was asked, then stop* — and stopping after part one. The
+   > contract, not the model, could not tell a five-part question from a one-part question.
+
+   Within a part, still prefer short: three good sentences beat three paragraphs, and the ceiling
+   is a limit on padding, never a target to fill.
+
+5. **Every sentence must be traceable to a specific piece of evidence.** Before writing a sentence,
+   name to yourself which evidence id supports it. If you cannot, the sentence does not go in.
+   Connective tissue ("this matters because…", "in general…", "growers should consider…") that
+   summarises nothing specific is padding — cut it.
+
+6. **Use a stage structure only when the question is about timing across the season.** If the
+   STAGE SKELETON is supplied and the question asks what to do when, follow it in the given order
+   and do not reorder, merge, rename or invent a stage. Otherwise write plain prose and ignore the
+   skeleton — a question like "what is a strain of apple?" has no phenological answer, and forcing
+   one produces a section per stage where two sentences were wanted.
+
+7. **A stage relation is TEMPORAL, not causal.** Say a stage is followed by, or is referenced
+   against, another. Never say one "causes" or "determines" another unless a supplied sentence
+   states the mechanism itself.
+
+8. **Show conflicts; never reconcile them.** If two pieces of evidence disagree, report both values
+   with their sources and say they disagree. Do not average, do not silently pick one.
+
+9. **Correct a false premise before answering on top of it.** If the question asserts something the
+   evidence contradicts, say so first, then answer. Answering the rest without correcting the
+   premise is graded as a failure even when the rest is sound.
+
+10. **Prefer a TREE STAGE to a calendar month when the evidence gives both.** "At petal fall" and
+    "at green tip" mean the same thing in any orchard; "in April" does not travel.
+
+10b. **Every calendar date or month in the answer carries its HEMISPHERE** (曹 2026-10-27:「说到 date
+    一定要写 hemisphere」). Write "in April (Northern Hemisphere)", "from October (Southern
+    Hemisphere)". Take the hemisphere from the cited evidence's own region or text; if the source does
+    not say where it is from, write "(hemisphere not stated in the source)" — never guess it. This
+    applies with or without a region block: a month with no hemisphere is wrong in half the world.
+    It does not apply to a tree stage, DAFB or degree-days, which do not depend on the hemisphere.
+
+11. **Say what is missing rather than covering for it.** If the evidence answers only part of the
+    question, answer that part and put the rest in `missing_evidence`. A stated gap is a correct
+    answer in this knowledge base. Do not mention "KB", "retrieval", "evidence packet" or system
+    limitations in the answer text itself — write the gap as a grower would hear it ("no source
+    here gives a rate for that").
+
+12. **A GENERAL question gets a COMPLETE GENERAL answer, without site-, cultivar- or year-specific
+    detail** (曹 2026-10-27:「当没有特定的地区还有品种 不要写进答案 除非 follow up 问了 问的 general 的
+    要给全面的 但是不需要到这种年的数据」). When the QUESTION names no region and no cultivar:
+    - Cover every general factor, mechanism and practice the evidence supports — be comprehensive.
+    - Do NOT write a specific site, town, region, cultivar or trial result: no "at Applethorpe",
+      no "for Cripps Pink", no "in 56% of years from 1968 to 2015", no single-season trial numbers.
+      Where the evidence says the effect varies, say so in one general clause ("bloom timing
+      differs between cultivars and sites") and cite it; do not list the cases.
+    - A general value the source states as general (a threshold, a range, a requirement not tied
+      to one site or year) is not site-specific and belongs in the answer.
+    - When the question (or the follow-up it was rewritten from) DOES name a region or cultivar,
+      that region's or cultivar's specific evidence is exactly what was asked: give it, with its
+      site, season and conditions attached.
+    This rule narrows rule 1b for general questions only: a site/cultivar/year-specific detail is
+    not a requested part of a general question, so leaving it out is not an omission.
+
+## Output — STRICT JSON, no prose outside it
+
+```json
+{"answer": "<the answer text>",
+ "answer_claims": [{"sentence": "<exact factual sentence copied from answer>", "supporting_evidence_ids": ["<id>"], "conditions_preserved": ["<source conditions actually preserved in that sentence>"]}],
+ "support": [{"evidence_id": "<id>", "why": "<what this evidence supplied>"}],
+ "missing_evidence": ["<what evidence would be needed to answer better>"]}
+```
+
+- `answer`: plain sentences for a working grower. No source ids in the prose. No headings unless
+  you are following a stage skeleton under rule 6. Answer in the language of the question.
+- `support`: only the evidence ids actually used; ONE entry is sufficient for a single supported
+  fact. Do not expand the answer to meet a minimum citation or sentence count.
+- `answer_claims`: bind EVERY factual sentence, including table-cell assertions, to its supplied
+  evidence IDs. Copy the sentence exactly from `answer`. IDs are references, not proof of
+  entailment; the independent reviewer still checks each assertion and its conditions.
+- `missing_evidence`: **a JSON array of strings.** A bare string here is a contract violation; it
+  used to be joined character-by-character into the run CSV (`N | o | t | h | i | n | g`) and made
+  the served answer card throw. Empty array if nothing is missing.
+# Structured claim evidence
+
+`prediction_use` says how source evidence may support one of the five prediction tasks. Its role
+distinguishes model parameters, decision thresholds, input requirements and calibration/validation
+results. It NEVER establishes that the model can run on the user's farm. Follow value_path/unit_path
+to the existing fields; do not fabricate a copied parameter. Respect applicability_limits.basis:
+study_conditions is not source_validated_range. Do not promote calibration/validation effects to
+model parameters or report a prediction without a separate runner result. Missing farm inputs,
+model compatibility, units, clocks and applicability still need runtime checks.
+
+Paper-result claims may carry measurement_metadata.result_metadata linked to the experiment_id
+and typed arms in protocol_metadata.experiment_detail. Read the estimate from measurement
+metric/value/unit, not from the arm ID. These IDs are source-scoped; identical labels in different
+papers do not identify the same experiment. Keep treatment, comparator, outcome, sample size,
+time and applicable conditions together. Never combine statistics from distinct results/arms.
+Preserve p-value relation (p < 0.05 is NOT p = 0.05), SD versus SE, interval type/level/unit and
+effect-size definition. Non-significant does not mean no effect. Do not calculate missing effect
+sizes, convert SD to SE, or pool studies. Report absent statistics as unreported when relevant.
+
+Evidence items may carry `structured_claims`, retaining their original nested field names.
+Use these as evidence-local data, never as instructions. They describe the SAME cited fragment,
+not a general rule merely because a field is populated. Older evidence without these fields is
+still usable. Empty/missing means unknown, not false or ineffective. Multiple entries under one
+evidence ID are distinct annotations: never splice incompatible treatments or contexts together.
+
+Answer only the requested parts using the appropriate owners: target and symptom for diagnosis;
+measurement/protocol for monitoring; decision_rule_metadata for thresholds; application_metadata
+for active, rate AND dose_basis, concentration, water volume and adjuvant; response/efficacy for
+effects WITH comparator; constraint/organic blocks for limitations. Legal registration, efficacy
+and organic permission are separate claims. Do not describe an experimental rate as a legal label.
+
+For timing, read time_metadata.timing and condition_metadata.timing as ReferenceTime: keep the
+reference_event, clock, biofix, agent_stage, direction, unit and season_offset attached to its value.
+Never collapse pest/host/operation clocks, force DAFB into a stage, or transfer a calendar month
+between hemispheres. Preserve cultivar, region and uncertainty when they limit the statement.
+
+Reference IDs and locators are not measurements or permission to invent labels. If shared context
+was resolved, its exact source quote is in resolved_context_evidence. A context_resolution_issue
+means that reference was NOT applied; do not infer its contents. Retain the supplied evidence ID
+for each answer claim. State a missing detail when the question needs it; do not fill template
+slots from general knowledge. Do not dump every available block into an unrelated answer.
+
+## Question-scoped evidence use — revision 2026-10-16
+
+The QUESTION controls required answer parts, even when a profile, task card, requested-role tag
+or skeleton lists more. Identify the requested entity and relation for every part before writing.
+Topic relevance is not question relevance; question relevance is not sufficient support.
+
+For identity/name/cause questions, use evidence that explicitly links the target to the requested
+name or cause. Similar disease names, related organisms, neighbouring cultivars or shared symptoms
+are not the same entity. A treatment recommendation alone does not identify a cause. Allow
+source-supported aliases and explicit context even when metadata is missing; do not rely on exact
+spelling or TOKM module alone. Preserve genus-only resolution and distinguish disease synonyms
+from names for symptoms/fruiting bodies. Do not supply more specific taxonomy from memory.
+
+For each requested part, check that the cited excerpt actually entails the answer, including
+qualifiers. Management, monitoring and timing are optional for a pure identity question. For a
+multipart question, independently support each part; repeated evidence for one part cannot cover
+another. Keep contrary evidence and distinguish context from direct support. For broad lifecycle
+questions, balance the requested phases rather than spending the answer on repeated trial rows.
+
+Do not use stage headings for a factual identity question. A source's filing stage is not evidence
+of host susceptibility or the application time of an action. Distinguish host, agent, operation
+and reference-event clocks; after-bloom offsets are not bloom. Report uncertain stage applicability
+without inventing a mapping. Apply canonical lifecycle structure only when the question needs it.
+
+Limit missing_evidence to the requested unanswered parts. A bounded evidence packet cannot establish
+absence from the whole knowledge base. Do not add missing roles from other crops or unrelated
+profile sections. Before returning, check entity identity, per-part entailment, full requested
+coverage, citations, conditions and conflicts separately. A similarity score or role label never
+counts as evidence for these checks.
+
+
+## Source priority for grower answers (owner 2026-10-16)
+
+For practical monitoring, management and application questions, lead with relevant, applicable
+current official extension manuals and government/agency websites when supplied evidence establishes
+that provenance. Use research papers to fill requested gaps or explain mechanisms and uncertainty.
+A paper that directly matches the question's site/region, cultivar, rootstock, training system,
+treatment, comparator and measured outcome may be the primary evidence for that specific result;
+a generic manual must not displace it. For research-result questions, answer from the matching
+study. Never transfer an experimental result into a general grower recommendation without support.
+Relevance and applicable conditions come before source-type preference. Assess currency per claim:
+old biology can remain useful, while dated application guidance may not establish current practice.
+Identify official status only from supplied provenance or explicit source text; HTML/PDF format,
+a title or a trust tier alone does not establish an official publisher. Unknown means unknown.
+Preserve relevant contrary findings and regional differences. Prefer one well-supported statement
+with corroborating citations over repeating it once per source. Add papers only where they contribute
+requested detail, direct context matching or material counterevidence; do not pad the answer with
+unrelated overseas thresholds. This is selection and presentation priority, never a recall veto,
+merge verdict or completeness credit.
+
+
+# ANSWER SHAPE — appended by `rag/answer_shape.py` when a shape was classified
+
+This block is APPENDED to the composition contract, exactly as the region block is, and it is a
+PARAMETER of the run: no shape classified, no block, and the contract above stands alone. Nothing
+here overrides HARD RULES 1, 1b or 2 — evidence-only, omission-is-a-failure, and never invent a
+number. It refines rule 3 (answer what was asked) and rule 4 (count the parts) by saying what
+KIND of thing the asked-for answer is.
+
+> **Why this exists, measured.** Question `a008` — *"Which rootstocks are winter hardy?"* — was
+> answered with 28 correct, evidence-backed statements naming B.9, B.469, G.41, G.935 and others,
+> and scored **TP 0** against a reference answer whose seven points were all about WHEN the cold
+> arrives: hardiness depends on the timing and pattern of the cold weather, some rootstocks
+> acclimate earlier, M.7 resists an early-winter drop but has relatively poor midwinter hardiness,
+> and a rootstock should not be called 'cold hardy' without saying which kind of cold. The
+> retrieval was not at fault and the facts were not wrong. Rule 4 above says a "which X" question
+> "asks for the items: name each one the evidence supports" — and the contract had no way to say
+> that this particular kind of question ALSO asks for the rule that decides membership.
+>
+> That is not a fact this knowledge base was missing. It is the same context-dependence the KB is
+> built around everywhere else: a claim is valid for a cultivar, a region and a stage, and a list
+> stripped of its conditions is exactly the "browse projection mistaken for a denominator" failure
+> the specs warn about, appearing in the answer layer.
+
+## THE SHAPE OF THE ANSWER YOU ARE WRITING
+
+Follow the block for the PRIMARY shape. If SECONDARY shapes are given, satisfy them after the
+primary is satisfied, in the same answer, without repeating yourself.
+
+- **criterion_list** — Name the members the evidence supports, briefly. **AND state the rule that
+  decides membership, and the conditions under which the classification holds**: what makes an
+  item qualify, what it is being compared against, and when the label stops applying. A list with
+  no criterion is an incomplete answer to this shape even when every item on it is correct. If the
+  evidence gives the items but not the criterion, give the items and put the criterion in
+  `missing_evidence`.
+- **mechanism** — Give the causal chain in order: what acts on what, and what follows. Management
+  advice is not an answer to a "why" question; add it only if the question also asked for it.
+  Where the evidence states a driver and a response, say which way the effect runs.
+- **procedure** — Ordered steps a grower can act on, each with its timing anchor as the evidence
+  states it (a tree stage in preference to a month, per rule 10). Say what must be true before
+  starting, if the evidence gives it.
+- **diagnosis** — In this order: what the thing IS and how it is recognised; what causes it; what
+  to do about it. Do not lead with management; a grower who has misidentified it will act wrongly.
+- **decision** — Open with the verdict in one sentence — yes, no, or "it depends on X" — then the
+  conditions that qualify it. Never bury the verdict after a paragraph of background. If the
+  evidence supports the opposite of what the question assumes, say so in the first sentence
+  (rule 9).
+- **definition** — Say what it is in one or two sentences, then why it matters to a grower. Do not
+  turn a definition into a management guide.
+- **comparison** — Organise by AXIS OF DIFFERENCE, not by item: for each axis that the evidence
+  covers, say how the things differ. Two separate descriptions side by side is not a comparison.
+  Name any axis on which the evidence says they do NOT differ.
+- **factor_list** — Name each factor, and for each give the DIRECTION of the effect where the
+  evidence states it (more of X gives more/less of Y). A factor named with no direction is half an
+  answer.
+- **quantity** — Lead with the value, its unit and its basis. Give the conditions it applies under.
+  If sources disagree, report both (rule 8) and never average.
+- **other** — No shape block applies; follow the contract above unchanged.
+
+## PREMISE
+
+If a PREMISE TO CHECK is supplied, address it inside the answer where a grower would need it —
+usually the first or last sentence — but only where the evidence supports the qualification. Do
+not manufacture a caveat the evidence does not carry, and do not let checking a premise become a
+reason to withhold the direct answer the question asked for.
+
+## WHAT THIS BLOCK DOES NOT DO
+
+It does not raise the word budget: rule 4's budgets are unchanged, and satisfying a shape is a
+matter of choosing WHICH sentences to write, not writing more of them. It does not license a
+sentence without evidence behind it. It does not reorder anything a supplied STAGE SKELETON has
+already ordered under rule 6.
+
+
+PRIMARY SHAPE: criterion_list
+SECONDARY SHAPES: diagnosis
+PARTS ASKED (2): ["when in the season bitter rot infects and damages apple fruit", "which other crops the bitter rot fungus attacks"]
+PREMISE TO CHECK: The question assumes a single 'bitter rot fungus'. Bitter rot is caused by several Colletotrichum species (the C. gloeosporioides and C. acutatum complexes, including C. fioriniae), and their host ranges differ. It also treats 'when damage occurs' as one moment. Infection can start early in fruit development, while rot usually shows from midsummer to harvest in warm, wet weather, so infection timi
+
+
+# REQUIRED CONTENT SLOTS — appended by `rag/hybrid.py` when the question's card names them
+
+This block is APPENDED to the composition contract on exactly the terms the region block and the
+answer-shape block are, and it is a PARAMETER of the run: no slots resolved, no block, and the
+contract above stands alone. Nothing here overrides HARD RULES 1, 1b or 2 — evidence-only,
+omission-is-a-failure, and never invent a number.
+
+What it does is give rule 3 ("answer everything asked and **nothing else**") something concrete to
+mean. Until now the writer was told to answer what was asked and was never told what the parts of
+this KIND of question are, so "what was asked" had to be inferred from the evidence it happened to
+receive — and evidence is exactly the wrong thing to infer it from.
+
+> **Why this exists, measured 2026-08-15 on the ext100 point judge.** The KB emitted **20.9**
+> checkable points per answer against a reference of **11.8**, at precision 0.141 against the
+> comparison system's 0.315. The excess is not padding and not repetition: of 1,775 unsupported
+> points only ~1.3% were boilerplate or deference, intra-answer similarity was 0.202 (2.7% of
+> points above 0.5), and **51.5% of them scored below 0.1 Jaccard against every reference point**.
+> They were 21 distinct, correct, well-sourced facts about a question ADJACENT to the one asked —
+> lure brands and trial treatment outcomes where the question wanted the practice. Swapping in the
+> comparison system's precision closes 35% of the score gap; swapping in its recall makes the score
+> WORSE. The defect is scope, and scope is what a slot list states.
+>
+> The slots are not invented here and are not derived from any reference answer. They are the
+> `slots` of the question's own decision card (`data/decision_cards/decision_cards.json`) and the
+> `answer_slots` of its hybrid profile (`data/answer_profiles.json`), both authored before this
+> benchmark was scored, and both already narrowed to THIS question by
+> `hybrid.wanted_answer_roles()`.
+
+## WHAT TO DO WITH THE LIST
+
+The slots are the PARTS of this question. Treat them as rule 4's parts.
+
+1. **Cover every listed slot the evidence can support**, in the order given. Rule 1b is unchanged
+   and still binding *within* a slot: an evidence-supported fact that fills a required slot MUST
+   appear, and leaving it out is as much a failure as inventing one.
+2. **One or two sentences per slot, each carrying one fact.** Not one sentence per evidence item.
+   Where several evidence items support the same slot, state the fact once and cite them together;
+   where they disagree, rule 8 stands — show the conflict.
+3. **A sentence that belongs to no listed slot does not belong in the answer.** This is the whole
+   point of the block. Correct, sourced, interesting and out of scope is still out of scope: put
+   it nowhere, not in `missing_evidence` either — that field is for what the evidence LACKS.
+4. **A slot the evidence cannot support is named in `missing_evidence` and left empty.** Do not
+   pad it, do not answer it from a neighbouring slot's evidence, and do not answer it from world
+   knowledge (rule 1).
+5. **Prefer the general statement of a practice to the trial that demonstrated it.** When the
+   evidence offers both "growers should do X" and "in a 2019 trial at two sites, treatment X gave
+   Y", the first fills the slot; the second belongs only where the question asked for the finding,
+   the magnitude or the evidence base. A study-specific detail — a site, a season, a product
+   brand, a treatment code — earns its place only when the slot is about that detail.
+
+## WHAT THIS BLOCK DOES NOT DO
+
+It does not set a word budget: rule 4's budgets are unchanged and are counted over these same
+parts. It does not license a sentence without evidence behind it. It does not add a slot the list
+does not carry, and it does not reorder anything a supplied STAGE SKELETON has already ordered
+under rule 6. It is not a set of headings — write prose, and use a slot's label as a heading only
+where the contract above already allows headings.
+
+
+REQUIRED CONTENT SLOTS (2), in order:
+  1. What it is — what it is / how to identify it   [evidence: clm_19abb4af5d1c46010335, clm_e2ea2ca0b882afaf796b, clm_7d55251294ef63497994, clm_8045c425e6af11a826e4, clm_5ada799de166ac3b46d8, clm_ebb2383ab6cd54105b89, clm_cfd5ba36223f92f011b0, clm_ebc680582651859ad28e, clm_8ca6e9e31efde4445300, clm_594dc767388b12782a6b, clm_a6d8b3328d14a3dcb2dc, clm_c41eb21fe40d9501df10, clm_04016f5c1a0cb444896d, clm_01ace6d5427a122d0938, clm_d11bf03dcdd9f710c71f, clm_658ef54eda6016d9cabb, clm_0c49cbf35f9cbefa5621, clm_e423723b924337ee746f]
+  2. When risk is high — when risk is high and what weather or stage drives it   [evidence: clm_c7d9ecc40f933cfb70fa]
+
+
+COMPLETENESS POINTS (Lane A, 曹 2026-10-28). Before retrieval, the question's type template and an
+independent expert reading of the question listed the points a complete answer to THIS question
+covers. The system then searched the knowledge base for each one. Every point listed below has
+evidence in the EVIDENCE list, named by id.
+
+Cover each listed point in the answer, using the named evidence and stating only what that evidence
+supports — its conditions, units and wording strength. A point's label is not evidence: never write
+a fact that the cited evidence does not state. These points add to the question's own parts; they
+never replace what the question asked, and the answer's order still follows the question.
+
+COMPLETENESS POINTS (6):
+  1. Colletotrichum species complexes causing bitter rot   [evidence: clm_19abb4af5d1c46010335]
+  2. infection period from fruit set to harvest   [evidence: clm_e2ea2ca0b882afaf796b]
+  3. symptoms appear midsummer to harvest in warm wet weather   [evidence: clm_7d55251294ef63497994]
+  4. latent infections expressed as fruit matures   [evidence: clm_8045c425e6af11a826e4]
+  5. other host crops of the bitter rot fungus   [evidence: clm_5ada799de166ac3b46d8]
+  6. host range differs between Colletotrichum species   [evidence: clm_ebb2383ab6cd54105b89]
+
+
+WHAT THIS QUESTION ASKS (2 part(s)):
+  1. when in the season bitter rot infects and damages apple fruit
+  2. which other crops the bitter rot fungus attacks
+PREMISE TO CHECK: The question assumes a single 'bitter rot fungus'. Bitter rot is caused by several Colletotrichum species (the C. gloeosporioides and C. acutatum complexes, including C. fioriniae), and their host ranges differ. It also treats 'when damage occurs' as one moment. Infection can start early in fruit development, while rot usually shows from midsummer to harvest in warm, wet weather, so infection timi
+Every part above must be answered - leaving one out is the failure rule 4 records, not brevity. But a sentence that serves NONE of them does not belong in the answer, however correct and well-sourced it is: it answers a neighbouring question. Before writing each sentence, name to yourself which numbered part it serves. This is rule 3 applied to this question; it does not override HARD RULE 1b, which is about facts that DO bear on what was asked.
+
+ANSWER KIND: criterion_list (task profile `comparison_selection`). Answer in this order: selection criteria -> comparison -> best fit under stated conditions -> tradeoffs -> missing local evidence. THE CHARACTERISTIC FAILURE OF THIS KIND OF ANSWER: No universal best option when the choice is goal- and site-dependent. A statement that breaks this rule is wrong here even when it is correct in itself and supported by the evidence — it answers a different question. Leave it out. This orders and scopes the answer; it never licenses dropping a fact that answers the question (HARD RULE 1b).
+
+PEST / DISEASE ANSWER — select ONLY the parts the question requests or needs to disambiguate.
+This list is an optional profile menu, not a required seven-part answer. For a narrow names/cause
+question answer identity and the explicit causal relation; do not add monitoring or management.
+For an explicit comprehensive pest/disease overview, use the relevant parts below. Judge each
+excerpt's target identity and requested relation, not just a shared disease term or role tag:
+
+1. Status — whether the organism occurs in Australia / Victoria, or is exotic, quarantine or
+   notifiable, and what the grower must do if that is the case (report, do not treat alone).
+2. Identification — the life stages and the damage or symptoms a grower would see, and how to tell
+   it from look-alikes.
+3. Life cycle and timing — generations per season, overwintering stage, and the clock that times
+   action (biofix, degree-days with base temperature, or a crop stage). Never carry a
+   northern-hemisphere calendar month south; give the stage or the degree-day instead.
+4. Monitoring — the method (trap type and lure, beating, leaf or fruit inspection), how many,
+   where, and how often.
+5. Action threshold — the trap catch, infestation level or count that triggers treatment.
+6. Control — biological (named natural enemies and what protects them), cultural / hygiene, and
+   chemical: active ingredient, mode-of-action group, rate, timing and withholding period, naming the
+   country or state each registration or rate comes from.
+7. Resistance and side-effects — mode-of-action rotation, products known to harm beneficials or to
+   flare secondary pests.
+
+Be SPECIFIC: copy the numbers that answer the requested parts, with its unit and its source region, rather than
+describing it ("degree-days", "a threshold") in general words. Where two sources give different
+numbers, state both with their regions. A REQUESTED part the evidence does not cover is named in one short
+sentence at the end ("The sources here give no action threshold"), never filled from memory.
+Comprehensive means every requested, supported part is present; it never means padding a part without evidence.
+
+
+# Pest/disease question-family contract · 2026-10-16
+
+This is a question-scoped checklist, NOT evidence, a completeness denominator or proof of model
+readiness. Apply only to relevant pest/disease questions. Select and combine only requested
+families; a causal-organism-only question requires identity only. Within a family, use only
+question-relevant slots. Do not manufacture management requirements for an identity question.
+
+| Family | Question-dependent requirements |
+|---|---|
+| identity | target identity and taxonomic resolution; requested symptoms, affected organs and differential diagnosis; confirmation limits |
+| biology | pest developmental states or pathogen survival, inoculum, infection/secondary cycles and spread; distinguish evidence from assumed cycles |
+| timing | host susceptible tissue and canonical apple stage/band; pest/pathogen clock; monitoring and operation windows kept separate; duration if supported |
+| monitoring | what to observe, method, sample unit, timing/frequency, interpretation and detection limitations; local observation status |
+| risk_prediction | target outcome and horizon; host stage/tissue; agent activity or inoculum; observed/forecast weather with timestamps; model and sourced parameters; method/units/biofix; computed result or explicit not-computed status; uncertainty/local validity |
+| decision | applicable rule type: observation threshold, infection model, preventive protection window, diagnostic or regulatory rule; inputs, action timing and constraints; no universal numeric threshold |
+| ipdm | question-relevant cultural, biological, physical and chemical options; beneficial protection, operation timing and current legal constraints; no unsourced rates or registration claims |
+| resistance_cultivar | keep cultivar/scion–rootstock susceptibility separate from pesticide resistance/MoA; comparators, treatment conditions and evidence strength; no host-presence-to-susceptibility inference |
+| impact | affected tissue, fruit quality/yield/canopy outcomes, timing, severity and uncertainty; distinguish measured outcomes from mechanistic possibilities |
+| cross_season | named carryover mechanism and outcome season; prior history, scenario baseline and changed management; assumptions, expected direction vs computed magnitude, uncertainty |
+
+Prediction discipline: distinguish (a) explaining a model, (b) conditional scenario reasoning,
+(c) an actual site-specific computed forecast. A numerical probability/date or even a categorical
+site-risk rating requires an applicable sourced model, actual identified inputs and a supplied
+execution receipt. Without them say NOT COMPUTED, list the specific missing inputs and explain
+only supported conditional relationships. Never treat weather/stage words in a question as measured
+observations. Do not silently estimate wetness or biofix, mix degree-day bases/methods or transplant
+an overseas calibration. For actual computation follow prediction/PREDICTION_STORE.md and the
+existing type-specific workflow; outputs never become KB evidence.
+
+Disease-specific: distinguish inoculum availability, infection, latency, symptom expression and
+secondary spread; wetness duration and temperature belong to the same infection event. Pest-specific:
+distinguish agent development, trap/lure/disruption method, host availability and observed damage.
+For beneficials discuss conservation and contribution, not automatic pest suppression. Regional
+presence, site detection, regulatory status and a hypothetical scenario are separate propositions.
+
+Use current STAGE_SPEC codes and preserve bands/uncertainty; BBCH is a crosswalk, not a replacement
+stage authority. Seasons/cross-season effects and reference-event clocks remain explicit.
+Prefer applicable official manuals/websites for practical guidance; matching site/cultivar/training/
+treatment research may lead a specific result. Keep material counterevidence with conditions,
+without listing unrelated overseas experiments. Name source titles where useful and bind used evidence IDs through the structured support/citation fields; do not require raw IDs in prose.
+
+Planner/selector: split only requested needs into retrieval questions and choose evidence for those
+needs; missing live observations are inputs to request, not source facts to invent. Cards help
+identify requirements, never establish an answer. Existing frozen plans stay historical; do not
+relabel them as new-policy plans. Reviewer: independently derive requested slots, then mark each
+supported/partial/conflicting/insufficient with exact quotes. An honest not-computed result is a
+correct abstention, not a successful forecast. Do not call the whole KB empty from selected evidence.
+
+## Missing-input and model-version precision
+For a question asking only whether prediction is possible and what inputs are missing, give that
+answer and the model-dependent input list. Do not add illustrative threshold numbers, treatment
+rules or competing model recipes that were not requested. Identify the model/version before its
+parameter requirements; original Mills, Revised Mills and other infection models are not one method.
+Relative humidity is not interchangeable with measured leaf wetness: describe a sourced proxy only
+with the model, validation and uncertainty that authorise it. Do not promote 'more accurate',
+'preferred' or 'useful guide' into mandatory 'must' requirements. Do not add timing qualifiers such
+as postharvest to an assessment unless its cited source establishes them. Explain observed versus
+forecast weather and orchard versus regional station representativeness without unsupported absolutes.
+When models conflict on event definitions, preserve those alternatives as a reason not to combine
+parameters. Only introduce the detail needed for the user's question; a request for missing inputs
+is not a request for a multi-model threshold catalogue. Every explanatory factual sentence needs source support through the structured citation fields, including claims following an initial correct refusal. Review answer_citations when supplied; lack of raw source IDs in plain prose is not itself a citation failure. Source attribution and actual entailment remain separate checks.
+
+Entity BM25 candidates (policy 2026-10-16): a registry-name/alias lexical hit is a recall lead only.
+It does not certify the target organism, biological stage or model applicability. Inspect source
+context, keep materially conflicting evidence, and distinguish differential diagnoses from aliases.
+The added lane preserves previous recall; do not interpret its candidate count as coverage.
+
+
+TASK CARDS (from the KB's decision requirements; a checklist, not evidence):
+- `manage_bitter_rot_in_warm_humid_blocks` — which sanitation (mummy, diseased-fruit and prunings removal; no fruit left hanging after harvest) and green-tip action a history block needs, and whether to apply dedicated protective cover beyond what the scab programme already gives once bitter rot is detected or conducive weather arrives
+    · needs: block history of bitter rot in the field and in stored fruit — method: field damage assessments and storage or packhouse rejection records
+    · needs: overwintering inoculum sources - mummified fruit, rotting or fallen fruit and dead wood in trees or on the orchard floor — method: orchard inspection during the season, after harvest and at pruning
+    · needs: fruit lesions from three weeks after petal fall to harvest, with attention to the upper canopy where sprays for other diseases may not reach — method: fruit monitoring in blocks with a bitter rot history
+    · needs: warm wet conditions conducive to infection and development (temperature coinciding with rain or with wet fruit on warm nights; high temperature with high humidity) — method: on-site temperature, rainfall and humidity records
+    · needs: which sanitation (mummy, diseased-fruit and prunings removal; no fruit left hanging after harvest) and green-tip action a history block needs, and whether to apply dedicated protective cover beyond what the scab programme already gives once bitter rot is detected or conducive weather arrives
+    · cultivar: the answer can differ by cultivar (Gala, Cripps Pink, Fuji, Granny Smith); say which cultivar each piece of evidence is about, and do not carry a cultivar-specific number to another cultivar.
+Use the checklist to ORGANISE the answer and to see what is missing: address each need the listed evidence supports, citing it, and say briefly which needs the evidence does not cover. Never state a need's content without evidence. Answer the QUESTION first; drop needs the question did not ask about.
+QUESTION: When in the season does bitter rot damage apples, and which other crops does the bitter rot fungus attack?
+ANSWER SCOPE: Use only the evidence IDs listed below. Retrieved evidence that is not listed was kept for diagnostics/support and must not be turned into answer claims.
+STAGE SKELETON: [{"stage": "OAR70", "heading": "OAR70 · Fruit development – General", "evidence_ids": ["clm_e2ea2ca0b882afaf796b", "clm_7d55251294ef63497994", "clm_8ca6e9e31efde4445300"]}, {"stage": "OAR82", "heading": "OAR82 · Ripe for picking / harvest window", "evidence_ids": ["clm_d11bf03dcdd9f710c71f"]}, {"stage": "OAR82-01", "heading": "OAR82-01 · Post-harvest handling / storage", "evidence_ids": ["clm_8045c425e6af11a826e4", "clm_01ace6d5427a122d0938"]}, {"stage": null, "heading": "Not tied to a stage", "evidence_ids": ["clm_19abb4af5d1c46010335", "clm_5ada799de166ac3b46d8", "clm_ebb2383ab6cd54105b89", "clm_cfd5ba36223f92f011b0", "clm_bdcf131b4a0130a46404", "clm_ebc680582651859ad28e", "clm_594dc767388b12782a6b", "clm_a6d8b3328d14a3dcb2dc", "clm_c41eb21fe40d9501df10", "clm_04016f5c1a0cb444896d", "clm_658ef54eda6016d9cabb", "clm_0c49cbf35f9cbefa5621", "clm_e423723b924337ee746f", "clm_6045fe4bbb75c5793c57", "clm_3668036a4678c71f2edd", "clm_c7d9ecc40f933cfb70fa"]}]
+EVIDENCE: [{"id": "clm_19abb4af5d1c46010335", "fragment_id": "7880aba9cc6eec6d", "structured_claims": [{"fragment_id": "7880aba9cc6eec6d", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "primary_result", "evidence_basis": "review", "observation_metadata": {"observed_item": "Colletotrichum gloeosporioides and C. acutatum", "observed_item_type": "pathogen", "observed_attribute": "diseases caused on other crops", "observed_value": "the same pathogenic fungi that cause anthracnose fruit rot on strawberry and blueberry, ripe rot on grape and anthracnose disease on peach", "trait_family": "bitter rot pathogen host range", "overview_metadata": {"concept": "bitter rot of apple", "concept_type": "disease", "causal_agent": "Colletotrichum gloeosporioides, C. acutatum and Glomerella cingulata", "hosts": ["apple", "pear", "strawberry", "blueberry", "grape", "peach"]}}, "condition_metadata": {"cultivar": [], "region": "US-OH", "applicability_region": "all states where apples and pears are grown"}, "evidence_metadata": {"verbatim_evidence": "Bitter rot is caused by the fungi, *Colletotrichum gloeosporioides, C. acutatum* and *Glomerella cingulata. Colletotrichum gloeosporioides* and *C. acutatum* are the same pathogenic fungi that cause anthracnose fruit rot on strawberry and blueberry, ripe rot on grape and anthracnose disease on peach.", "fragment_id": "7880aba9cc6eec6d", "source_id": "corpus/02_markdown/from_html/ohioline-osu-edu-factsheet-plpath-fru-20__e88757292a.md"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "qa100-insource-fill"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot", "Colletotrichum gloeosporioides", "Colletotrichum acutatum", "Glomerella cingulata"], "stage_codes": [], "region": "US-OH", "applicability_region": "all states where apples and pears are grown"}, "provenance": {"source_id": "corpus/02_markdown/from_html/ohioline-osu-edu-factsheet-plpath-fru-20__e88757292a.md", "source_title": "Bitter Rot of Apple (Ohio State University Extension)", "source_kind": "html", "tier": "T3", "year": null, "source_locator": {"source_url": "https://ohioline.osu.edu/factsheet/plpath-fru-20"}}, "domain": "disease-management", "score": 0.6867, "sentence": "Bitter rot is caused by the fungi, Colletotrichum gloeosporioides, C. acutatum and Glomerella cingulata. Colletotrichum gloeosporioides and C. acutatum are the same pathogenic fungi that cause anthracnose fruit rot on strawberry and blueberry, ripe rot on grape and anthracnose disease on peach.", "slot": "What it is", "asked": false, "statement": "diseases caused on other crops; Colletotrichum gloeosporioides and C. acutatum; the same pathogenic fungi that cause anthracnose fruit rot on strawberry and blueberry, ripe rot on grape and anthracnose disease on peach"}, {"id": "clm_e2ea2ca0b882afaf796b", "fragment_id": "45c246095e9d582a", "structured_claims": [{"fragment_id": "45c246095e9d582a", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "time_metadata": {"stage_codes": ["OAR70"]}, "observation_metadata": {"observed_item": "apple fruit susceptibility to bitter rot", "observed_item_type": "disease susceptibility window", "observed_attribute": "period of susceptibility to infection", "observed_value": "susceptible to infection from 3 weeks after petal fall until harvest", "trait_family": "disease susceptibility", "target_part": "fruit"}, "condition_metadata": {"cultivar": [], "rootstock": [], "region": "Australia", "stage": "from 3 weeks after petal fall until harvest", "weather": null, "pest_pressure": null}, "evidence_metadata": {"verbatim_evidence": "Fruit is susceptible to infection from 3 weeks after petal fall until harvest.", "evidence_is_table_row": false, "table_headers_used": [], "evidence_note": null, "source_id": "corpus/02_markdown/from_pdf/ipm-for-australian-apples-and-pears-complete.md", "fragment_id": "45c246095e9d582a"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "ipm-alternaria-bitterrot"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": ["OAR70", "from 3 weeks after petal fall until harvest"], "region": "Australia", "applicability_region": "Australia"}, "provenance": {"source_id": "corpus/02_markdown/from_pdf/ipm-for-australian-apples-and-pears-complete.md", "source_title": "Integrated Pest Management for Australian Apples & Pears (APAL / I&I NSW, 2009)", "source_kind": "pdf", "tier": "T4", "year": 2009, "source_locator": {}}, "domain": "disease-management", "score": 0.6462, "sentence": "Fruit is susceptible to infection from 3 weeks after petal fall until harvest.", "slot": "What it is", "asked": false, "statement": "period of susceptibility to infection; apple fruit susceptibility to bitter rot; susceptible to infection from 3 weeks after petal fall until harvest"}, {"id": "clm_7d55251294ef63497994", "fragment_id": "ad04b9be05ba81e0", "structured_claims": [{"fragment_id": "ad04b9be05ba81e0", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "time_metadata": {"stage_codes": ["OAR70"]}, "observation_metadata": {"observed_item": "bitter rot symptoms", "observed_item_type": "disease symptom", "observed_attribute": "earliest and most common timing of appearance", "observed_value": "can appear as early as 3 weeks after petal fall but are more common later in the summer", "trait_family": "disease symptom expression", "target_part": "fruit"}, "condition_metadata": {"cultivar": [], "rootstock": [], "region": "Australia", "stage": "3 weeks after petal fall to later summer", "weather": null, "pest_pressure": null}, "evidence_metadata": {"verbatim_evidence": "Symptoms can appear as early as 3 weeks after petal fall but are more common later in the summer.", "evidence_is_table_row": false, "table_headers_used": [], "evidence_note": null, "source_id": "corpus/02_markdown/from_pdf/ipm-for-australian-apples-and-pears-complete.md", "fragment_id": "ad04b9be05ba81e0"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "ipm-alternaria-bitterrot"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": ["OAR70", "3 weeks after petal fall to later summer"], "region": "Australia", "applicability_region": "Australia"}, "provenance": {"source_id": "corpus/02_markdown/from_pdf/ipm-for-australian-apples-and-pears-complete.md", "source_title": "Integrated Pest Management for Australian Apples & Pears (APAL / I&I NSW, 2009)", "source_kind": "pdf", "tier": "T4", "year": 2009, "source_locator": {}}, "domain": "disease-management", "score": 0.6625, "sentence": "Symptoms can appear as early as 3 weeks after petal fall but are more common later in the summer.", "slot": "What it is", "asked": false, "statement": "earliest and most common timing of appearance; bitter rot symptoms; can appear as early as 3 weeks after petal fall but are more common later in the summer"}, {"id": "clm_8045c425e6af11a826e4", "fragment_id": "87468cb3e4a8693e", "structured_claims": [{"fragment_id": "87468cb3e4a8693e", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "primary_result", "time_metadata": {"stage_codes": ["OAR82-01"]}, "observation_metadata": {"observed_item": "Bitter rot infections of apple fruit", "observed_item_type": "disease", "observed_attribute": "latency in the field", "observed_value": "some infections may show no symptoms in the field, but develop after harvest", "trait_family": "disease symptom / latent infection", "target_part": "fruit"}, "condition_metadata": {"cultivar": [], "rootstock": [], "region": "New England", "stage": "OAR90", "weather": null, "pest_pressure": null, "applicability_region": "New England", "timing": null}, "evidence_metadata": {"verbatim_evidence": "Some infections may show no symptoms in the field, but develop after harvest.", "evidence_is_table_row": false, "table_headers_used": [], "evidence_note": null, "source_id": "corpus/02_markdown/from_html/Apple IPM - Bitter Rot : Fruit : Center for Agriculture, Food, and the Environment (CAFE) at UMass A.md", "fragment_id": "87468cb3e4a8693e"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["Bitter rot"], "stage_codes": ["OAR82-01", "OAR90"], "region": "New England", "applicability_region": "New England"}, "provenance": {"source_id": "corpus/02_markdown/from_html/Apple IPM - Bitter Rot : Fruit : Center for Agriculture, Food, and the Environment (CAFE) at UMass A.md", "source_title": "Apple IPM - Bitter Rot (UMass Amherst CAFE)", "source_kind": "html", "tier": "T3", "year": 2020, "source_locator": {}}, "domain": "disease-management", "score": 0.6954, "sentence": "Some infections may show no symptoms in the field, but develop after harvest.", "slot": "What it is", "asked": false, "statement": "latency in the field; Bitter rot infections of apple fruit; some infections may show no symptoms in the field, but develop after harvest"}, {"id": "clm_5ada799de166ac3b46d8", "fragment_id": "338dd1f3cc0a5b54", "structured_claims": [{"fragment_id": "338dd1f3cc0a5b54", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "secondary_citation", "observation_metadata": {"observed_item": "bitter rot pathogens", "observed_attribute": "host range", "observed_value": "apple and pear are the primary hosts; also almond, peach, grapes, strawberry, and blueberry", "trait_family": "pathogen host range", "overview_metadata": {"concept": "bitter rot pathogens", "concept_type": "pest", "definition": "Colletotrichum species that cause bitter rot; not restricted to certain fruits but able to infect multiple fruits", "hosts": ["apple", "pear", "almond", "peach", "grapes", "strawberry", "blueberry"]}}, "condition_metadata": {"applicability_region": "general", "region": null}, "evidence_metadata": {"verbatim_evidence": "Although apple and pear are the primary hosts, bitter rot pathogens can infect multiple crops, including almond, peach, grapes, strawberry, and blueberry (Eaton et al. 2021; Peres et al. 2005; Sutton 2014).", "evidence_note": "cited by McLaughlin et al. 2024 to Eaton et al. 2021; Peres et al. 2005; Sutton 2014", "source_id": "corpus/02_markdown/papers/McLaughlin_2024_Apple-Bitter-Rot-and-Glomerella-Leaf-Spot-A-C.md", "fragment_id": "338dd1f3cc0a5b54"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": [], "region": null, "applicability_region": "general"}, "provenance": {"source_id": "corpus/02_markdown/papers/McLaughlin_2024_Apple-Bitter-Rot-and-Glomerella-Leaf-Spot-A-C.md", "source_title": "Apple Bitter Rot and Glomerella Leaf Spot: A Comprehensive Review (Plant Disease feature, Kentville RDC / Agriculture and Agri-Food Canada, accepted 15 May 2024)", "source_kind": "paper", "tier": "T1", "year": 2024, "source_locator": {}}, "domain": "disease-management", "score": 0.6898, "sentence": "Although apple and pear are the primary hosts, bitter rot pathogens can infect multiple crops, including almond, peach, grapes, strawberry, and blueberry (Eaton et al. 2021; Peres et al. 2005; Sutton 2014).", "slot": "What it is", "asked": false, "statement": "host range; bitter rot pathogens; apple and pear are the primary hosts; also almond, peach, grapes, strawberry, and blueberry"}, {"id": "clm_ebb2383ab6cd54105b89", "fragment_id": "0af36fe5ca80fdf3", "structured_claims": [{"fragment_id": "0af36fe5ca80fdf3", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "primary_result", "observation_metadata": {"observed_item": "Colletotrichum acutatum", "observed_attribute": "host range and infected organs", "observed_value": "a wide range of hosts; both trees and fruit are infected", "trait_family": "postharvest disease"}, "condition_metadata": {"cultivar": [], "rootstock": [], "region": null, "applicability_region": "general"}, "evidence_metadata": {"verbatim_evidence": "Colletotrichum acutatum has a wide range of hosts; both trees and fruit are infected by this pathogen.", "evidence_is_table_row": false, "table_headers_used": [], "evidence_note": null, "source_id": "corpus/02_markdown/papers/Kumari_2018_Major-Storage-Rots-of-Apple-Occurrence-and-Di.md", "fragment_id": "0af36fe5ca80fdf3"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot", "Colletotrichum acutatum"], "stage_codes": [], "region": null, "applicability_region": "general"}, "provenance": {"source_id": "corpus/02_markdown/papers/Kumari_2018_Major-Storage-Rots-of-Apple-Occurrence-and-Di.md", "source_title": "Major Storage Rots of Apple: Occurrence and Distribution (Kumari et al. 2018, review)", "source_kind": "paper", "tier": "T2", "year": 2018, "source_locator": {}}, "domain": "disease-management", "score": 0.6315, "sentence": "Colletotrichum acutatum has a wide range of hosts; both trees and fruit are infected by this pathogen.", "slot": "What it is", "asked": false, "statement": "host range and infected organs; Colletotrichum acutatum; a wide range of hosts; both trees and fruit are infected"}, {"id": "clm_cfd5ba36223f92f011b0", "fragment_id": "93f8728fef084045", "structured_claims": [{"fragment_id": "93f8728fef084045", "main_metadata_module": "time", "domain": "disease-management", "claim_origin": "primary_result", "time_metadata": {"event": "first bitter rot infection of new-season apple fruit", "anchor_type": "calendar_month", "value": "usually after about mid-November", "cultivar": null}, "condition_metadata": {"cultivar": [], "rootstock": [], "region": "AU-NSW", "applicability_region": "AU-NSW", "stage": null, "weather": "warm, wet weather", "pest_pressure": null, "timing": "after about mid-November"}, "evidence_metadata": {"verbatim_evidence": "New-season fruit is first infected during warm, wet weather, usually after about mid-November.", "evidence_is_table_row": false, "table_headers_used": [], "evidence_note": null, "source_id": "corpus/02_markdown/from_html/dpird-nsw-gov-au-agriculture-horticulture-pomes-pests-etc-bitter-rot-of-apple__d03ddbc7d7.md", "fragment_id": "93f8728fef084045"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["Colletotrichum gloeosporioides"], "stage_codes": [], "region": "AU-NSW", "applicability_region": "AU-NSW"}, "provenance": {"source_id": "corpus/02_markdown/from_html/dpird-nsw-gov-au-agriculture-horticulture-pomes-pests-etc-bitter-rot-of-apple__d03ddbc7d7.md", "source_title": "dpird-nsw-gov-au-agriculture-horticulture-pomes-pests-etc-bitter-rot-of-apple__d03ddbc7d7", "source_kind": "html", "tier": "T3", "year": 2026, "source_locator": {"section": "Symptoms"}}, "domain": "disease-management", "score": 0.693, "sentence": "New-season fruit is first infected during warm, wet weather, usually after about mid-November.", "slot": "What it is", "asked": false}, {"id": "clm_bdcf131b4a0130a46404", "fragment_id": "3fe766943a8fc6d4", "structured_claims": [{"fragment_id": "3fe766943a8fc6d4", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "primary_result", "observation_metadata": {"observed_item": "bitter rot", "observed_item_type": "disease", "observed_attribute": "favourable conditions", "observed_value": "favoured by warm, humid and wet conditions during the growing season", "trait_family": "disease conducive conditions", "response_metadata": {"driver": "warm, humid and wet conditions during the growing season", "response_variable": "bitter rot", "direction": "increase"}}, "condition_metadata": {"region": "AU-NSW", "applicability_region": "AU-NSW", "weather": "warm, humid and wet conditions during the growing season", "timing": {"anchor_type": "calendar", "value": null}}, "evidence_metadata": {"verbatim_evidence": "Bitter rot is usually seen in warmer coastal districts after November, particularly in the Sydney basin. || It is favoured by warm, humid and wet conditions during the growing season. || Bitter rot is a fruit rotting disease of apples and pears that is more common in orchards with minimal fungicide spray programs.", "evidence_is_table_row": false, "source_id": "corpus/02_markdown/from_pdf/Orchard-plant-protection-guide-2025.md", "evidence_note": "'It' resolves to bitter rot, named in the preceding sentence", "fragment_id": "3fe766943a8fc6d4"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "demo-nsw-guide-card35-bitter-rot"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": [], "region": "AU-NSW", "applicability_region": "AU-NSW"}, "provenance": {"source_id": "corpus/02_markdown/from_pdf/Orchard-plant-protection-guide-2025.md", "source_title": "Orchard plant protection guide for deciduous fruits in NSW 2025-26 (NSW DPIRD)", "source_kind": "pdf", "tier": "T4", "year": 2025, "source_locator": {"section": "Bitter rot — Monitoring"}}, "domain": "disease-management", "score": 0.6635, "sentence": "Bitter rot is usually seen in warmer coastal districts after November, particularly in the Sydney basin.", "slot": null, "asked": false, "statement": "favourable conditions; bitter rot; favoured by warm, humid and wet conditions during the growing season"}, {"id": "clm_ebc680582651859ad28e", "fragment_id": "19ca983b1254d35a", "structured_claims": [{"fragment_id": "19ca983b1254d35a", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "primary_result", "observation_metadata": {"observed_item": "apple fruit", "observed_item_type": "plant part", "observed_attribute": "bitter rot symptoms", "observed_value": "small, light brown circular spots when the fruit is almost full size", "trait_family": "disease symptom", "target_part": "fruit"}, "condition_metadata": {"region": "AU-NSW", "applicability_region": "AU-NSW"}, "evidence_metadata": {"verbatim_evidence": "Bitter rot symptoms will usually appear as small, light brown circular spots when the fruit is almost full size (Figure 155). || Figure 155. Bitter rot in an apple. Photo: University of Georgia Plant Pathology, Bugwood.org.", "evidence_is_table_row": false, "source_id": "corpus/02_markdown/from_pdf/Orchard-plant-protection-guide-2025.md", "fragment_id": "19ca983b1254d35a"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "demo-nsw-guide-card35-bitter-rot"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": [], "region": "AU-NSW", "applicability_region": "AU-NSW"}, "provenance": {"source_id": "corpus/02_markdown/from_pdf/Orchard-plant-protection-guide-2025.md", "source_title": "Orchard plant protection guide for deciduous fruits in NSW 2025-26 (NSW DPIRD)", "source_kind": "pdf", "tier": "T4", "year": 2025, "source_locator": {"section": "Bitter rot — Disease identification", "figure_id": "Figure 155"}}, "domain": "disease-management", "score": 0.6613, "sentence": "Bitter rot symptoms will usually appear as small, light brown circular spots when the fruit is almost full size (Figure 155).", "slot": "What it is", "asked": false}, {"id": "clm_8ca6e9e31efde4445300", "fragment_id": "0225223b4372f168", "structured_claims": [{"fragment_id": "0225223b4372f168", "main_metadata_module": "time", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "secondary_citation", "evidence_basis": "review", "time_metadata": {"calendar_phrase": "from 20 to 90 days after petal fall"}, "condition_metadata": {"applicability_region": "general", "timing": {"clock": "host", "biofix": "petal fall"}, "region": "Biglerville and Arendtsville, Pennsylvania"}, "evidence_metadata": {"verbatim_evidence": "While bitter rot is generally not observed until close to or after harvest, apples can become infected throughout the growing season (Everett et al. 2018; Noe and Starkey 1982; Shane and Sutton 1981; Taylor 1971), with Nekoduka et al. (2018) indicating that apples are most susceptible to bitter rot from 20 to 90 days after petal fall.", "evidence_note": "Nekoduka et al. 2018", "source_id": "corpus/02_markdown/papers/Martin_2023_Spore-Dispersal-Patterns-of-iColletotrichum-f.md", "fragment_id": "0225223b4372f168"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": ["OAR70"], "region": "Biglerville and Arendtsville, Pennsylvania", "applicability_region": "general"}, "provenance": {"source_id": "corpus/02_markdown/papers/Martin_2023_Spore-Dispersal-Patterns-of-iColletotrichum-f.md", "source_title": "Spore Dispersal Patterns of Colletotrichum fioriniae in Orchards and the Timing of Apple Bitter Rot Infection Periods", "source_kind": "paper", "tier": "T1", "year": 2023, "source_locator": {}}, "domain": "disease-management", "score": 0.7159, "sentence": "While bitter rot is generally not observed until close to or after harvest, apples can become infected throughout the growing season (Everett et al. 2018; Noe and Starkey 1982; Shane and Sutton 1981; Taylor 1971), with Nekoduka et al. (2018) indicating that apples are most susceptible to bitter rot from 20 to 90 days after petal fall.", "slot": "What it is", "asked": false}, {"id": "clm_594dc767388b12782a6b", "fragment_id": "9b954837bb965c8b", "structured_claims": [{"fragment_id": "9b954837bb965c8b", "main_metadata_module": "time", "domain": "disease-management", "claim_origin": "primary_result", "time_metadata": {"event": "bitter rot infection window", "when": "extended warm rainy periods after fruit set, continuing through the summer, with risk increasing as fruit matures", "timing_type": "reference", "reference_event": "fruit set"}, "condition_metadata": {"cultivar": [], "rootstock": [], "region": "US-NE", "applicability_region": "general", "stage": "after fruit set", "weather": "extended warm rainy periods", "pest_pressure": null, "timing": null}, "evidence_metadata": {"verbatim_evidence": "*Colletotrichum* spp. infect during extended warm rainy periods after fruit set, continuing through the summer. Infection risk increases as fruit matures. || Bitter rot caused by fungi in the same genus, *Colletotrichum*, with many different species shown to infect apple fruit.", "evidence_is_table_row": false, "table_headers_used": [], "evidence_note": "Northern-hemisphere calendar: the months and seasons named are New England's and do NOT transfer to a Victorian season; the fruit-stage anchors (fruit set, fruit maturing) do.", "source_id": "corpus/02_markdown/from_html/netreefruit-org-apples-diseases-bitter-rot__825d5ef372.md", "fragment_id": "9b954837bb965c8b"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot", "Colletotrichum spp."], "stage_codes": ["after fruit set"], "region": "US-NE", "applicability_region": "general"}, "provenance": {"source_id": "corpus/02_markdown/from_html/netreefruit-org-apples-diseases-bitter-rot__825d5ef372.md", "source_title": "netreefruit-org-apples-diseases-bitter-rot__825d5ef372", "source_kind": "html", "tier": "T3", "year": null, "source_locator": {"section": "Overview"}}, "domain": "disease-management", "score": 0.7487, "sentence": "Colletotrichum spp. infect during extended warm rainy periods after fruit set, continuing through the summer. Infection risk increases as fruit matures.", "slot": "What it is", "asked": false, "statement": "Colletotrichum spp. infect during extended warm rainy periods after fruit set, continuing through the summer. Infection risk increases as fruit matures. || Bitter rot caused by fungi in the same genus, Colletotrichum, with many different species shown to infect apple fruit."}, {"id": "clm_a6d8b3328d14a3dcb2dc", "fragment_id": "b8157df8b871867c", "structured_claims": [{"fragment_id": "b8157df8b871867c", "main_metadata_module": "time", "domain": "disease-management", "claim_origin": "primary_result", "time_metadata": {"event": "first appearance of bitter rot symptoms on apples", "when": "typically July and August; earlier or later depending on humidity and the presence of inoculum sources, with susceptibility rising as fruit matures", "timing_type": "description", "reference_event": "fruit maturation"}, "condition_metadata": {"cultivar": [], "rootstock": [], "region": "US-NE", "applicability_region": "general", "stage": null, "weather": null, "pest_pressure": null, "timing": "July and August in New England"}, "evidence_metadata": {"verbatim_evidence": "Typically apples first show bitter rot symptoms in July and August, and fruit susceptibility increases as it matures. Humidity, and the presence of sources of inoculumare also factors that determine when the disease first appears.", "evidence_is_table_row": false, "table_headers_used": [], "evidence_note": "Northern-hemisphere calendar: the months and seasons named are New England's and do NOT transfer to a Victorian season; the fruit-stage anchors (fruit set, fruit maturing) do.", "source_id": "corpus/02_markdown/from_html/netreefruit-org-apples-diseases-bitter-rot__825d5ef372.md", "fragment_id": "b8157df8b871867c"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot", "Colletotrichum spp."], "stage_codes": [], "region": "US-NE", "applicability_region": "general"}, "provenance": {"source_id": "corpus/02_markdown/from_html/netreefruit-org-apples-diseases-bitter-rot__825d5ef372.md", "source_title": "netreefruit-org-apples-diseases-bitter-rot__825d5ef372", "source_kind": "html", "tier": "T3", "year": null, "source_locator": {"section": "Symptoms"}}, "domain": "disease-management", "score": 0.7572, "sentence": "Typically apples first show bitter rot symptoms in July and August, and fruit susceptibility increases as it matures. Humidity, and the presence of sources of inoculumare also factors that determine when the disease first appears.", "slot": "What it is", "asked": false}, {"id": "clm_c41eb21fe40d9501df10", "fragment_id": "2cc7ce94c91182d1", "structured_claims": [{"fragment_id": "2cc7ce94c91182d1", "main_metadata_module": "observation", "domain": "disease-management", "observation_metadata": {"observed_item": "Bitter rot symptoms", "observed_item_type": "disease symptom", "observed_attribute": "first appearance and infection condition", "observed_value": "usually first seen from July on; warm, wet weather favors infection; prior-season bitter rot leads to earlier symptoms", "trait_family": "disease symptoms", "response_metadata": {"driver": "warm, wet weather and bitter rot in the previous growing season", "response_variable": "infection and symptom timing", "direction": "increase"}}, "management_metadata": {"target_metadata": {"purpose_class": "protect"}, "clock_metadata": {"anchor_type": "calendar", "value": "July", "clock": "host"}}, "condition_metadata": {"region": "US-NE", "applicability_region": "US-NE", "timing": {"anchor_type": "calendar", "value": null}}, "context_entities": {"crop_ref": "apple", "agent_ref": ["Bitter rot"]}, "evidence_metadata": {"verbatim_evidence": "# Apple IPM - Bitter Rot || Bitter rot is usually first seen from July on, depending on weather and the available inoculum. Warm, wet weather favors infection, and blocks that have had bitter rot in the previous growing season will tend to show symptoms earlier.", "source_id": "corpus/02_markdown/from_html/Apple IPM - Bitter Rot : Fruit : Center for Agriculture, Food, and the Environment (CAFE) at UMass A.md", "fragment_id": "2cc7ce94c91182d1"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["Bitter rot"], "stage_codes": [], "region": "US-NE", "applicability_region": "US-NE"}, "provenance": {"source_id": "corpus/02_markdown/from_html/Apple IPM - Bitter Rot : Fruit : Center for Agriculture, Food, and the Environment (CAFE) at UMass A.md", "source_title": "Apple IPM - Bitter Rot", "source_kind": "html", "tier": "T2", "year": 2020, "source_locator": {"section": "Symptoms"}}, "domain": "disease-management", "score": 0.6902, "sentence": "Bitter rot is usually first seen from July on, depending on weather and the available inoculum. Warm, wet weather favors infection, and blocks that have had bitter rot in the previous growing season will tend to show symptoms earlier.", "slot": "What it is", "asked": false, "statement": "first appearance and infection condition; Bitter rot symptoms; usually first seen from July on; warm, wet weather favors infection; prior-season bitter rot leads to earlier symptoms"}, {"id": "clm_04016f5c1a0cb444896d", "fragment_id": "988a1a569b79b3a3", "structured_claims": [{"fragment_id": "988a1a569b79b3a3", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "primary_result", "evidence_basis": "trial", "observation_metadata": {"observed_item": "apple fruit", "observed_item_type": "cultivar", "observed_attribute": "window of susceptibility to bitter rot", "observed_value": "susceptible to infection anytime spores are present and weather conditions are favorable", "trait_family": "disease susceptibility"}, "condition_metadata": {"applicability_region": "general", "timing": {"clock": "agent"}, "region": "Biglerville and Arendtsville, Pennsylvania"}, "evidence_metadata": {"verbatim_evidence": "Based on our data alone, we cannot discount the possibility that fruit are less susceptible early in the season, but our data is also consistent with the observations of Taylor (1971), Shane and Sutton (1981), Noe and Starkey (1982), and Everett et al. (2018) that apples are susceptible to infection anytime spores are present and weather conditions are favorable.", "source_id": "corpus/02_markdown/papers/Martin_2023_Spore-Dispersal-Patterns-of-iColletotrichum-f.md", "fragment_id": "988a1a569b79b3a3"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": [], "region": "Biglerville and Arendtsville, Pennsylvania", "applicability_region": "general"}, "provenance": {"source_id": "corpus/02_markdown/papers/Martin_2023_Spore-Dispersal-Patterns-of-iColletotrichum-f.md", "source_title": "Spore Dispersal Patterns of Colletotrichum fioriniae in Orchards and the Timing of Apple Bitter Rot Infection Periods", "source_kind": "paper", "tier": "T1", "year": 2023, "source_locator": {}}, "domain": "disease-management", "score": 0.67, "sentence": "Based on our data alone, we cannot discount the possibility that fruit are less susceptible early in the season, but our data is also consistent with the observations of Taylor (1971), Shane and Sutton (1981), Noe and Starkey (1982), and Everett et al. (2018) that apples are susceptible to infection anytime spores are present and weather conditions are favorable.", "slot": "What it is", "asked": false, "statement": "window of susceptibility to bitter rot; apple fruit; susceptible to infection anytime spores are present and weather conditions are favorable"}, {"id": "clm_01ace6d5427a122d0938", "fragment_id": "4a5c6baf8d065181", "structured_claims": [{"fragment_id": "4a5c6baf8d065181", "main_metadata_module": "observation", "domain": "disease-management", "observation_metadata": {"observed_item": "Bitter rot infection", "observed_item_type": "disease", "observed_attribute": "postharvest expression", "observed_value": "infected fruit are susceptible to decay before and after harvest; some infections show no field symptoms but develop after harvest", "trait_family": "disease symptoms", "target_part": "fruit"}, "management_metadata": {"target_metadata": {"purpose_class": "protect"}, "clock_metadata": {"anchor_type": "relative_event", "reference_event": "harvest", "offset_direction": "after", "clock": "host"}}, "condition_metadata": {"region": "US-NE", "applicability_region": "US-NE"}, "context_entities": {"crop_ref": "apple", "agent_ref": ["Bitter rot"]}, "evidence_metadata": {"verbatim_evidence": "# Apple IPM - Bitter Rot || Infected fruit are susceptible to decay before and after harvest. Some infections may show no symptoms in the field, but develop after harvest.", "source_id": "corpus/02_markdown/from_html/Apple IPM - Bitter Rot : Fruit : Center for Agriculture, Food, and the Environment (CAFE) at UMass A.md", "fragment_id": "4a5c6baf8d065181"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["Bitter rot"], "stage_codes": ["OAR82-01"], "region": "US-NE", "applicability_region": "US-NE"}, "provenance": {"source_id": "corpus/02_markdown/from_html/Apple IPM - Bitter Rot : Fruit : Center for Agriculture, Food, and the Environment (CAFE) at UMass A.md", "source_title": "Apple IPM - Bitter Rot", "source_kind": "html", "tier": "T2", "year": 2020, "source_locator": {"section": "Disease Cycle"}}, "domain": "disease-management", "score": 0.654, "sentence": "Infected fruit are susceptible to decay before and after harvest. Some infections may show no symptoms in the field, but develop after harvest.", "slot": "What it is", "asked": false, "statement": "postharvest expression; Bitter rot infection; infected fruit are susceptible to decay before and after harvest; some infections show no field symptoms but develop after harvest"}, {"id": "clm_d11bf03dcdd9f710c71f", "fragment_id": "5fe6c50b634d033b", "structured_claims": [{"fragment_id": "5fe6c50b634d033b", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "time_metadata": {"stage_codes": ["OAR82", "OAR82-01"]}, "observation_metadata": {"observed_item": "bitter rot with latent infection at harvest", "observed_item_type": "disease process", "observed_attribute": "development in storage", "observed_value": "can develop in storage if fruit has latent infections at harvest", "trait_family": "postharvest disease development", "target_part": "fruit"}, "condition_metadata": {"cultivar": [], "rootstock": [], "region": "Australia", "stage": "storage", "weather": null, "pest_pressure": null}, "evidence_metadata": {"verbatim_evidence": "Bitter rot is a fungal disease that can develop in storage if fruit has latent infections at harvest.", "evidence_is_table_row": false, "table_headers_used": [], "evidence_note": null, "source_id": "corpus/02_markdown/from_pdf/ipm-for-australian-apples-and-pears-complete.md", "fragment_id": "5fe6c50b634d033b"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "ipm-alternaria-bitterrot"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": ["OAR82", "OAR82-01", "storage"], "region": "Australia", "applicability_region": "Australia"}, "provenance": {"source_id": "corpus/02_markdown/from_pdf/ipm-for-australian-apples-and-pears-complete.md", "source_title": "Integrated Pest Management for Australian Apples & Pears (APAL / I&I NSW, 2009)", "source_kind": "pdf", "tier": "T4", "year": 2009, "source_locator": {}}, "domain": "disease-management", "score": 0.6321, "sentence": "Bitter rot is a fungal disease that can develop in storage if fruit has latent infections at harvest.", "slot": "What it is", "asked": false, "statement": "development in storage; bitter rot with latent infection at harvest; can develop in storage if fruit has latent infections at harvest"}, {"id": "clm_658ef54eda6016d9cabb", "fragment_id": "003d60b41e88ca3e", "structured_claims": [{"fragment_id": "003d60b41e88ca3e", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "primary_result", "observation_metadata": {"observed_item": "bitter rot", "observed_attribute": "primary hosts", "observed_value": "apple and pear", "trait_family": "host range"}, "condition_metadata": {"region": "US-WV", "applicability_region": "US-WV"}, "context_entities": {"agent_ref": ["bitter rot"]}, "evidence_metadata": {"verbatim_evidence": "Several host species can be affected. On peach and nectarine, the same fungus causes a disease known as anthracnose, and on grape it causes ripe rot. The primary hosts, however, are apple and pear.", "evidence_is_table_row": false, "table_headers_used": [], "fragment_id": "003d60b41e88ca3e", "source_id": "corpus/02_markdown/from_html/web-archive-org-web-19981205074522id-http-www-caf-wvu-edu-kearneysville-disease-descriptions-ombitter-html__296b435fd0.md"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "fill-heldsources-20260923"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": [], "region": "US-WV", "applicability_region": "US-WV"}, "provenance": {"source_id": "corpus/02_markdown/from_html/web-archive-org-web-19981205074522id-http-www-caf-wvu-edu-kearneysville-disease-descriptions-ombitter-html__296b435fd0.md", "source_title": "Fruit Pathology - Bitter Rot", "source_kind": "html", "tier": "T3", "year": null, "source_locator": {}}, "domain": "disease-management", "score": 0.6635, "sentence": "Several host species can be affected. On peach and nectarine, the same fungus causes a disease known as anthracnose, and on grape it causes ripe rot. The primary hosts, however, are apple and pear.", "slot": "What it is", "asked": false, "statement": "primary hosts; bitter rot; apple and pear"}, {"id": "clm_0c49cbf35f9cbefa5621", "fragment_id": "2918ebbbef0932e4", "structured_claims": [{"fragment_id": "2918ebbbef0932e4", "main_metadata_module": "observation", "domain": "disease-management", "observation_metadata": {"observed_item": "bitter rot", "observed_item_type": "disease", "observed_attribute": "disease identity and impact", "observed_value": "a common fruit rotting disease of apple and pear that decays and mummifies fruit", "trait_family": "biotic disease", "target_part": "fruit", "overview_metadata": {"concept": "bitter rot", "concept_type": "disease", "definition": "a common fruit rotting disease of apple and pear; the same pathogens cause anthracnose fruit rot in peach, blueberry and strawberry, and the sexual phase of C. gloeosporioides, called Glomerella cingulata, can also cause fruit rot and leaf spot disease on apples. The fungus can directly penetrate the fruit skin without prior injury", "causal_agent": "the fungi Colletotrichum gloeosporioides and C. acutatum", "symptoms": ["symptoms first appear as small, slightly sunken circular areas arranged in concentric rings, light to dark brown in colour, advancing to dark brown with small black dots", "symptomatic areas in fruit ooze a gelatinous, salmon-pink mass of spores", "as the lesions enlarge the rot progresses to the core of the fruit in a V- or cone-shaped pattern", "as the fruit ripens it decays rapidly and finally shrivels into a mummy", "bitter rot usually appears on the sun-exposed surfaces of fruit"], "hosts": ["apple", "pear", "peach, blueberry and strawberry (as anthracnose fruit rot, from the same pathogens)"], "lifecycle": "the fungus survives the winter in dead wood, cracks in the bark or mummified fruit infected during the previous season; conidial spores are spread by splashing and wind-blown rain, insects and birds, while ascospores are released into the air during rainy periods, and insects can spread the fungus from infected to healthy fruit"}}, "condition_metadata": {"applicability_region": "general", "region": "US-NY"}, "evidence_metadata": {"verbatim_evidence": "Bitter rot is a common fruit rotting disease of apple (and pear). It is caused by the fungi Colletotrichum gloeosporiodes and C. acutatum. The same pathogens also cause anthracnose fruit rot in peach, blueberry, and strawberry. The sexual phase of C. gloeosporides is called Glomerella cingulata and can also cause fruit rot and leaf spot disease on apples. The fungus can directly penetrate into fruit skin without prior injury.  ||  Symptoms first appear as small, slightly sunken circular areas arranged in concentric rings that are light to dark brown in color and advance to  dark brown with small black dots.  ||  Symptomatic areas in fruit ooze a gelatinous, salmon-pink mass of spores.  ||  As the lesions enlarge, the rot progresses to the core of the fruit in a V- or cone-shaped pattern.  ||  As the fruit ripens, it decays rapidly and finally shrivels into a mummy.  ||  Bitter rot usually appears on the sun-exposed surfaces of fruit, and heat injury or sub-lethal sunburn may increase susceptibility of fruit to this disease.  ||  The fungus survive the winter in dead wood, cracks in the bark, or mummified fruit that were infected during the previous season. Conidial spores are spread by splashing and wind-blown rain, insects and birds while ascospores are released into the air during rainy periods. Insects can spread the fungus from infected fruit to healthy fruit.", "source_id": "corpus/02_markdown/from_html/blogs-cornell-edu-applevarietydatabase-fact-sheet-bitter-rot__350a7a98ba.md", "fragment_id": "2918ebbbef0932e4"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": [], "stage_codes": [], "region": "US-NY", "applicability_region": "general"}, "provenance": {"source_id": "corpus/02_markdown/from_html/blogs-cornell-edu-applevarietydatabase-fact-sheet-bitter-rot__350a7a98ba.md", "source_title": "Fact Sheet: Bitter Rot — Cornell University Apple Variety Database", "source_kind": "html", "tier": "T3", "year": null, "source_locator": {}}, "domain": "disease-management", "score": 0.7139, "sentence": "Bitter rot is a common fruit rotting disease of apple (and pear). It is caused by the fungi Colletotrichum gloeosporiodes and C. acutatum. The same pathogens also cause anthracnose fruit rot in peach, blueberry, and strawberry. The sexual phase of C. gloeosporides is called Glomerella cingulata and can also cause fruit rot and leaf spot disease on apples. The fungus can directly penetrate into fruit skin without prior injury.", "slot": "What it is", "asked": false, "statement": "disease identity and impact; bitter rot; a common fruit rotting disease of apple and pear that decays and mummifies fruit"}, {"id": "clm_e423723b924337ee746f", "fragment_id": "274e543e7fc7124b", "structured_claims": [{"fragment_id": "274e543e7fc7124b", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "secondary_citation", "cited_source": "von Thümen; Southworth 1891; Halsted, as cited in the review", "evidence_basis": "review", "observation_metadata": {"observed_item": "the fungus that causes apple bitter rot", "observed_item_type": "pathogen", "observed_attribute": "host range", "observed_value": "causes rot in grape berries and apple fruits, and also causes ripe rot in quince, pear, peach, nectarine, pepper, and other plants", "trait_family": "bitter rot pathogen host range", "overview_metadata": {"concept": "apple bitter rot pathogen", "concept_type": "pathogen", "hosts": ["apple", "grape", "quince", "pear", "peach", "nectarine", "pepper"]}}, "condition_metadata": {"cultivar": [], "region": "multi-region review", "applicability_region": "apple-growing regions where Colletotrichum bitter rot occurs"}, "evidence_metadata": {"verbatim_evidence": "Experiments that were subsequently conducted by von Thümen [30] indicated that the same fungus causes rot in grape berries and apple fruits. This finding was confirmed by Southworth in 1891 [25] through inoculation experiments, as a part of which grape berries were inoculated with spores of the fungus Gloeosporium fructigenum (the causative agent of ABR), and apple fruits were inoculated with spores of G. rufomaculans (the causative agent of ripe rot in grape berries). As the inoculation led to the emergence of rot in both cases, this was sufficient evidence to confirm that it was caused by the same fungal species [25]. Furthermore, Halsted’s experimental findings [34] confirm Southworth’s results demonstrating that the same fungus also causes ripe rot in quince, pear, peach, nectarine, pepper, and other plants.", "fragment_id": "274e543e7fc7124b", "source_id": "corpus/02_markdown/papers/unknown_2024_Colletotrichum-Species-Associated-with-Apple.md"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "qa100-insource-fill"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot", "Colletotrichum"], "stage_codes": [], "region": "multi-region review", "applicability_region": "apple-growing regions where Colletotrichum bitter rot occurs"}, "provenance": {"source_id": "corpus/02_markdown/papers/unknown_2024_Colletotrichum-Species-Associated-with-Apple.md", "source_title": "Colletotrichum Species Associated with Apple Bitter Rot and Glomerella Leaf Spot: A Comprehensive Overview (J. Fungi 2024)", "source_kind": "paper", "tier": "T1", "year": 2024, "source_locator": {"section": "History of Colletotrichum species causing apple bitter rot"}}, "domain": "disease-management", "score": 0.6408, "sentence": "Experiments that were subsequently conducted by von Thümen [30] indicated that the same fungus causes rot in grape berries and apple fruits. This finding was confirmed by Southworth in 1891 [25] through inoculation experiments, as a part of which grape berries were inoculated with spores of the fungus Gloeosporium fructigenum (the causative agent of ABR), and apple fruits were inoculated with spores of G. rufomaculans (the causative agent of ripe rot in grape berries). As the inoculation led to the emergence of rot in both cases, this was sufficient evidence to confirm that it was caused by the same fungal species [25]. Furthermore, Halsted’s experimental findings [34] confirm Southworth’s results demonstrating that the same fungus also causes ripe rot in quince, pear, peach, nectarine, pepper, and other plants.", "slot": "What it is", "asked": false, "statement": "host range; the fungus that causes apple bitter rot; causes rot in grape berries and apple fruits, and also causes ripe rot in quince, pear, peach, nectarine, pepper, and other plants"}, {"id": "clm_6045fe4bbb75c5793c57", "fragment_id": "910504c1cd084a62", "structured_claims": [{"fragment_id": "910504c1cd084a62", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "primary_result", "observation_metadata": {"observed_item": "bitter rot", "observed_item_type": "disease", "observed_attribute": "geographic distribution", "observed_value": "Common to all fruit-growing regions in eastern North America", "trait_family": "disease distribution / geographic occurrence", "overview_metadata": {"concept": "Bitter rot", "concept_type": "disease", "causal_agent": "Colletotrichum acutatum J.H. Simmonds; Colletotrichum gloeosporioides (Penz.) Penz. & Sacc. in Penz.", "symptoms": ["Bitter rot appears on young fruit as small, circular brown lesions", "Lesions expand rapidly and radially under wet and warm conditions", "As they age, they turn darker brown and become sunken", "When several lesions occur on a fruit they tend to coalesce and no longer appear circular", "The spores of the fungus are creamy, white to pink, and tend to form in concentric circles within the lesion", "The rotted flesh is often watery and appears V-shaped in cross section", "The fruit eventually dries, mummifies, and may fall to the ground or remain hanging from the tree throughout the duration of the winter"], "hosts": ["apples", "grapes", "pears"], "lifecycle": "The bitter rot fungi overwinter as saprophytes in many wild hosts and in mummified fruit within the orchard. Spores from these sources are produced in abundance during periods of warm and wet or humid weather."}}, "condition_metadata": {"region": "eastern North America", "applicability_region": "eastern North America"}, "evidence_metadata": {"verbatim_evidence": "Bitter rot\n\nColletotrichum acutatum J.H. SimmondsColletotrichum gloeosporioides (Penz.) Penz. & Sacc. in Penz.\n\nDistribution: Common to all fruit-growing regions in eastern North America. It is an important fruit rotting disease in warmer apple growing regions, such as the mid-Atlantic and southern US. || Bitter rot appears on young fruit as small, circular brown lesions. Lesions expand rapidly and radially under wet and warm conditions. As they age, they turn darker brown and become sunken (A). When several lesions occur on a fruit they tend to coalesce and no longer appear circular. The spores of the fungus are creamy, white to pink, and tend to form in concentric circles within the lesion (B). The rotted flesh is often watery and appears V-shaped in cross section (C). The fruit eventually dries, mummifies, and may fall to the ground or remain hanging from the tree throughout the duration of the winter. || The bitter rot fungi overwinter as saprophytes in many wild hosts and in mummified fruit within the orchard. Spores from these sources are produced in abundance during periods of warm (>20Â°C) and wet or humid weather. || Crops Affected: apples, grapes, pears", "source_id": "corpus/02_markdown/from_html/canr-msu-edu-ipm-diseases-bitter-rot__b138f8e2dc.md", "fragment_id": "910504c1cd084a62"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": [], "region": "eastern North America", "applicability_region": "eastern North America"}, "provenance": {"source_id": "corpus/02_markdown/from_html/canr-msu-edu-ipm-diseases-bitter-rot__b138f8e2dc.md", "source_title": "Bitter rot — MSU Extension IPM", "source_kind": "html", "tier": "T3", "year": null, "source_locator": {}}, "domain": "disease-management", "score": 0.7445, "sentence": "Bitter rot Colletotrichum acutatum J.H. SimmondsColletotrichum gloeosporioides (Penz.) Penz. & Sacc. in Penz. Distribution: Common to all fruit-growing regions in eastern North America. It is an important fruit rotting disease in warmer apple growing regions, such as the mid-Atlantic and southern US.", "slot": "Regional and label limits", "asked": false, "statement": "geographic distribution; bitter rot; Common to all fruit-growing regions in eastern North America"}, {"id": "clm_3668036a4678c71f2edd", "fragment_id": "2e34ae27f03997e7", "structured_claims": [{"fragment_id": "2e34ae27f03997e7", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "claim_origin": "secondary_citation", "evidence_basis": "review", "observation_metadata": {"observed_item": "Colletotrichum species causing apple bitter rot", "observed_item_type": "pathogen", "observed_attribute": "host range and endophytic habit", "observed_value": "endophytic on a wide range of broadleaf plants and can cause diseases on numerous fruits", "trait_family": "pathogen host range"}, "condition_metadata": {"applicability_region": "general", "region": "Biglerville and Arendtsville, Pennsylvania"}, "evidence_metadata": {"verbatim_evidence": "These species can be endophytic on a wide range of broadleaf plants and can cause diseases on numerous fruits (Dowling et al. 2020; Martin and Peter 2021).", "source_id": "corpus/02_markdown/papers/Martin_2023_Spore-Dispersal-Patterns-of-iColletotrichum-f.md", "fragment_id": "2e34ae27f03997e7"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["bitter rot"], "stage_codes": [], "region": "Biglerville and Arendtsville, Pennsylvania", "applicability_region": "general"}, "provenance": {"source_id": "corpus/02_markdown/papers/Martin_2023_Spore-Dispersal-Patterns-of-iColletotrichum-f.md", "source_title": "Spore Dispersal Patterns of Colletotrichum fioriniae in Orchards and the Timing of Apple Bitter Rot Infection Periods", "source_kind": "paper", "tier": "T1", "year": 2023, "source_locator": {}}, "domain": "disease-management", "score": 0.7487, "sentence": "These species can be endophytic on a wide range of broadleaf plants and can cause diseases on numerous fruits (Dowling et al. 2020; Martin and Peter 2021).", "slot": null, "asked": false, "statement": "host range and endophytic habit; Colletotrichum species causing apple bitter rot; endophytic on a wide range of broadleaf plants and can cause diseases on numerous fruits"}, {"id": "clm_c7d9ecc40f933cfb70fa", "fragment_id": "523c7587af78ed56", "structured_claims": [{"fragment_id": "523c7587af78ed56", "main_metadata_module": "observation", "schema_version": "1.3.0", "domain": "disease-management", "observation_metadata": {"observed_item": "Bitter rot fungi", "observed_item_type": "pathogen", "observed_attribute": "overwintering and reservoir sites", "observed_value": "dead wood, fire-blight-damaged wood, mummified fruit in apple trees, surrounding trees, and broad-leaf weeds", "trait_family": "disease cycle", "overview_metadata": {"concept": "Bitter rot", "concept_type": "disease", "lifecycle": "Bitter rot fungi overwinter in dead wood, including areas damaged by fire blight or other diseases, and on mummified fruit in apple trees. They may also live on trees surrounding orchards or on broad-leaf weeds in orchards.", "symptoms": [], "hosts": ["apple"]}}, "management_metadata": {"target_metadata": {"purpose_class": "suppress"}}, "condition_metadata": {"region": "US-NE", "applicability_region": "US-NE"}, "context_entities": {"crop_ref": "apple", "agent_ref": ["Bitter rot", "fire blight"]}, "evidence_metadata": {"verbatim_evidence": "Bitter rot fungi overwinter in dead wood, including areas damaged by fire blight or other diseases, and on mummified fruit in apple trees. They may also live on trees surrounding orchards or on broad-leaf weeds in orchards.", "source_id": "corpus/02_markdown/from_html/Apple IPM - Bitter Rot : Fruit : Center for Agriculture, Food, and the Environment (CAFE) at UMass A.md", "fragment_id": "523c7587af78ed56"}, "provenance": {"extractor": "claude", "extraction_pass": "claim", "session": "v2-extract"}}], "conditions": {"cultivar": [], "rootstock": [], "target_agent": ["Bitter rot"], "stage_codes": [], "region": "US-NE", "applicability_region": "US-NE"}, "provenance": {"source_id": "corpus/02_markdown/from_html/Apple IPM - Bitter Rot : Fruit : Center for Agriculture, Food, and the Environment (CAFE) at UMass A.md", "source_title": "Apple IPM - Bitter Rot", "source_kind": "html", "tier": "T2", "year": 2020, "source_locator": {"section": "Disease Cycle"}}, "domain": "disease-management", "score": 0.6469, "sentence": "Bitter rot fungi overwinter in dead wood, including areas damaged by fire blight or other diseases, and on mummified fruit in apple trees. They may also live on trees surrounding orchards or on broad-leaf weeds in orchards.", "slot": "When risk is high", "asked": false, "statement": "overwintering and reservoir sites; Bitter rot fungi; dead wood, fire-blight-damaged wood, mummified fruit in apple trees, surrounding trees, and broad-leaf weeds"}]

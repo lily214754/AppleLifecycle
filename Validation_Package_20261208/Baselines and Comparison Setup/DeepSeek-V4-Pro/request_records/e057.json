@@ -1,0 +1,18 @@
+{
+ "qid": "e057",
+ "question": "Why is cambial contact essential when grafting an apple scion onto a rootstock?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why is cambial contact essential when grafting an apple scion onto a rootstock?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

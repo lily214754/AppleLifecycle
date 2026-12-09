@@ -1,0 +1,18 @@
+{
+ "qid": "e241",
+ "question": "What causes southern blight of apple trees, and how broad is the pathogen's host range?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What causes southern blight of apple trees, and how broad is the pathogen's host range?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

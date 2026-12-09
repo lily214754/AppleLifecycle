@@ -1,0 +1,18 @@
+{
+ "qid": "e045",
+ "question": "What should a grower expect from P.22 for size, support and pest susceptibility?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What should a grower expect from P.22 for size, support and pest susceptibility?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

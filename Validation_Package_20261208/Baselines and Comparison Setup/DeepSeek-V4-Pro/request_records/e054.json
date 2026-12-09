@@ -1,0 +1,18 @@
+{
+ "qid": "e054",
+ "question": "What is apple russeting, and how does it develop?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What is apple russeting, and how does it develop?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

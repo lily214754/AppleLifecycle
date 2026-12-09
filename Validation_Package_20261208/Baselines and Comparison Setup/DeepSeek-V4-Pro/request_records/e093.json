@@ -1,0 +1,18 @@
+{
+ "qid": "e093",
+ "question": "Which structural components determine apple fruit size?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which structural components determine apple fruit size?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

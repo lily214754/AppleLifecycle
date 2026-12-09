@@ -1,0 +1,16 @@
+{
+ "qid": "e026",
+ "question": "What size and support requirements are described for G.214?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What size and support requirements are described for G.214?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

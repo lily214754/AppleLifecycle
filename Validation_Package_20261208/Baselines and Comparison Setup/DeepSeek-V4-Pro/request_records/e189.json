@@ -1,0 +1,18 @@
+{
+ "qid": "e189",
+ "question": "How can white rot affect the appearance and texture of apple fruit?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can white rot affect the appearance and texture of apple fruit?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

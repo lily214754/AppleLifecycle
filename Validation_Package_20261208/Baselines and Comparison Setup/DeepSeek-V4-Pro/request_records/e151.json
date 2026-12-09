@@ -1,0 +1,18 @@
+{
+ "qid": "e151",
+ "question": "What does a low-ethylene apple cultivar imply for ripening?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What does a low-ethylene apple cultivar imply for ripening?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "qid": "e059",
+ "question": "Why does the scion–rootstock combination matter for apple union necrosis and decline?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why does the scion–rootstock combination matter for apple union necrosis and decline?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

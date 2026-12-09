@@ -1,0 +1,18 @@
+{
+ "qid": "e125",
+ "question": "What distinguishes apple powdery mildew from fungal diseases that require wet leaves?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What distinguishes apple powdery mildew from fungal diseases that require wet leaves?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

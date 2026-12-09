@@ -1,0 +1,16 @@
+{
+ "qid": "e061",
+ "question": "Which signs around roots and crowns support a diagnosis of Armillaria root rot?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Which signs around roots and crowns support a diagnosis of Armillaria root rot?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

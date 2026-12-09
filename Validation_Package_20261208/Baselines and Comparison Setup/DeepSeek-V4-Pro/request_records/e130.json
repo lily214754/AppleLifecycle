@@ -1,0 +1,18 @@
+{
+ "qid": "e130",
+ "question": "How should frost risk be assessed when deciding whether apples can remain on the tree?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How should frost risk be assessed when deciding whether apples can remain on the tree?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

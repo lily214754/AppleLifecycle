@@ -1,0 +1,18 @@
+{
+ "qid": "e165",
+ "question": "What causes black pox in apple, and which tree organs can it affect?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What causes black pox in apple, and which tree organs can it affect?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

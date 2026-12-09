@@ -1,0 +1,16 @@
+{
+ "qid": "e239",
+ "question": "How does a new strain of an apple cultivar arise, and how is it confirmed and propagated so the new trait is kept?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How does a new strain of an apple cultivar arise, and how is it confirmed and propagated so the new trait is kept?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

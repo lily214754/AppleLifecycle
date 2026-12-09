@@ -1,0 +1,18 @@
+{
+ "qid": "e156",
+ "question": "Why does distinguishing Nectria twig blight from fire blight matter for management?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why does distinguishing Nectria twig blight from fire blight matter for management?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

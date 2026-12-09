@@ -1,0 +1,18 @@
+{
+ "qid": "e140",
+ "question": "What distinguishes standard, semi-dwarf and dwarf apple tree-size classes?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What distinguishes standard, semi-dwarf and dwarf apple tree-size classes?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

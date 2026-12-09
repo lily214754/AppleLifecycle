@@ -1,0 +1,16 @@
+{
+ "qid": "e015",
+ "question": "How does rootstock influence the age at which an apple tree first flowers?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How does rootstock influence the age at which an apple tree first flowers?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

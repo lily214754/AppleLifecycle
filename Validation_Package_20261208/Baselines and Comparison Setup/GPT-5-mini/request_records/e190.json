@@ -1,0 +1,16 @@
+{
+ "qid": "e190",
+ "question": "Why are named apple cultivars usually budded or grafted onto rootstocks?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why are named apple cultivars usually budded or grafted onto rootstocks?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

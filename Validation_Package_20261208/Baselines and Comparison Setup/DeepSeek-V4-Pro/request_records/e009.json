@@ -1,0 +1,18 @@
+{
+ "qid": "e009",
+ "question": "Why may apple fruit crack after rain following a dry period?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why may apple fruit crack after rain following a dry period?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

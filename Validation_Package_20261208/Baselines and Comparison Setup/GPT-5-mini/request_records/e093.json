@@ -1,0 +1,16 @@
+{
+ "qid": "e093",
+ "question": "Which structural components determine apple fruit size?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Which structural components determine apple fruit size?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

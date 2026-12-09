@@ -1,0 +1,18 @@
+{
+ "qid": "e108",
+ "question": "What should be checked before planting apples in a small backyard?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What should be checked before planting apples in a small backyard?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

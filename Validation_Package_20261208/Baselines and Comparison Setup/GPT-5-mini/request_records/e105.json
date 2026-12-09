@@ -1,0 +1,16 @@
+{
+ "qid": "e105",
+ "question": "What orchard factors should be matched when choosing an apple rootstock?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What orchard factors should be matched when choosing an apple rootstock?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

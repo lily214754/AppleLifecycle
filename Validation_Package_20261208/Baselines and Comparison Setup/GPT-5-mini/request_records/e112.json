@@ -1,0 +1,16 @@
+{
+ "qid": "e112",
+ "question": "What does an iodine starch test reveal about apple maturity?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What does an iodine starch test reveal about apple maturity?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

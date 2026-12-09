@@ -1,0 +1,18 @@
+{
+ "qid": "e159",
+ "question": "Why are dwarfing rootstocks attractive for modern apple orchard work?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why are dwarfing rootstocks attractive for modern apple orchard work?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

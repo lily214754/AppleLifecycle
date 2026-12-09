@@ -1,0 +1,18 @@
+{
+ "qid": "e157",
+ "question": "Which factors determine how much powdery-mildew control an apple planting needs?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Which factors determine how much powdery-mildew control an apple planting needs?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

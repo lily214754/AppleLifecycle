@@ -1,0 +1,18 @@
+{
+ "qid": "e217",
+ "question": "Why does every apple cultivar have two parents, and how do breeders create, record and verify a cultivar's parentage compared with chance seedlings?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why does every apple cultivar have two parents, and how do breeders create, record and verify a cultivar's parentage compared with chance seedlings?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

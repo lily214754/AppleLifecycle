@@ -1,0 +1,16 @@
+{
+ "qid": "e058",
+ "question": "What practices help prevent virus problems in apple planting material?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What practices help prevent virus problems in apple planting material?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

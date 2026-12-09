@@ -1,0 +1,16 @@
+{
+ "qid": "e224",
+ "question": "How do cedar-apple rust susceptibility ratings for apple cultivars translate into control needs, and how are some widely grown cultivars rated?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "How do cedar-apple rust susceptibility ratings for apple cultivars translate into control needs, and how are some widely grown cultivars rated?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

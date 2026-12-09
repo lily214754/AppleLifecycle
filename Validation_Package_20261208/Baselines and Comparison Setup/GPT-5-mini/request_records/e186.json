@@ -1,0 +1,16 @@
+{
+ "qid": "e186",
+ "question": "Why should fire-blight risk be assessed for the scion–rootstock combination rather than either component alone?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why should fire-blight risk be assessed for the scion–rootstock combination rather than either component alone?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

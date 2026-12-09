@@ -1,0 +1,18 @@
+{
+ "qid": "e021",
+ "question": "How does the general description of B.9 compare with M.9 for tree size, yield efficiency and hardiness?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How does the general description of B.9 compare with M.9 for tree size, yield efficiency and hardiness?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

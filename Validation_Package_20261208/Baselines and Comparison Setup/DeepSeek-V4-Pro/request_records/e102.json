@@ -1,0 +1,18 @@
+{
+ "qid": "e102",
+ "question": "What general orchard observation is reported about fruit size on M.9 compared with more vigorous rootstocks?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "What general orchard observation is reported about fruit size on M.9 compared with more vigorous rootstocks?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "qid": "e225",
+ "question": "Which apple cultivars are resistant, susceptible or highly susceptible to powdery mildew, and how should a cultivar's rating guide mildew control?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Which apple cultivars are resistant, susceptible or highly susceptible to powdery mildew, and how should a cultivar's rating guide mildew control?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

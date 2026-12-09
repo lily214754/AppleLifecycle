@@ -1,0 +1,16 @@
+{
+ "qid": "e151",
+ "question": "What does a low-ethylene apple cultivar imply for ripening?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What does a low-ethylene apple cultivar imply for ripening?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

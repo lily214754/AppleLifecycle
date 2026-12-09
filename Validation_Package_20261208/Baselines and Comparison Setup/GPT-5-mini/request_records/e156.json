@@ -1,0 +1,16 @@
+{
+ "qid": "e156",
+ "question": "Why does distinguishing Nectria twig blight from fire blight matter for management?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "Why does distinguishing Nectria twig blight from fire blight matter for management?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}

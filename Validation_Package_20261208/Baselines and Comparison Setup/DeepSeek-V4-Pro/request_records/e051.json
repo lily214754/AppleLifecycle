@@ -1,0 +1,18 @@
+{
+ "qid": "e051",
+ "question": "How can maintaining an annual apple crop help control tree vigour?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "How can maintaining an annual apple crop help control tree vigour?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

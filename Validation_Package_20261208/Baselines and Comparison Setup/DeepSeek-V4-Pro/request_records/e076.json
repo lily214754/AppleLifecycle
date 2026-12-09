@@ -1,0 +1,18 @@
+{
+ "qid": "e076",
+ "question": "Why does mild water or nitrogen stress reduce apple shoot growth, and what is the management limitation?",
+ "arm": "deepseek",
+ "turn": "initial",
+ "model": "deepseek-v4-pro",
+ "body": {
+  "model": "deepseek-v4-pro",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Why does mild water or nitrogen stress reduce apple shoot growth, and what is the management limitation?"
+   }
+  ],
+  "max_tokens": 32000,
+  "stream": false
+ }
+}

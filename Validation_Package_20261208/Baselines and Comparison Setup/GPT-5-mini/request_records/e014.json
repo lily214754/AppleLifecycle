@@ -1,0 +1,16 @@
+{
+ "qid": "e014",
+ "question": "What are apple root suckers, and why should they be distinguished from water sprouts?",
+ "arm": "gpt",
+ "turn": "initial",
+ "model": "gpt-5-mini",
+ "reasoning_effort": "high",
+ "body": {
+  "model": "gpt-5-mini",
+  "input": "What are apple root suckers, and why should they be distinguished from water sprouts?",
+  "reasoning": {
+   "effort": "high"
+  },
+  "max_output_tokens": 32000
+ }
+}
