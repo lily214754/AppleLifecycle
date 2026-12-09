@@ -1,85 +1,84 @@
-# Apple KB answer server: run it on your own computer
+# Answer server
 
-The Apple Tree Life Cycle portal answers questions from the Apple knowledge base (KB). The answers are
-made by an **answer server**. This folder runs one on **your own computer**, with **your own API key**,
-and connects the portal to it.
+The answer server answers questions for the Apple Tree Life Cycle website. It runs on your own
+computer, uses your own API key, and the website connects to it.
 
-## What you need
+## You need
 
-1. **Docker Desktop**: https://www.docker.com/products/docker-desktop/ (start it once after installing,
-   and wait until it says *Engine running*).
-2. **About 15 GB free disk** (the KB is about 8 GB) and 8 GB RAM.
-3. **An API key for the model**: an OpenAI key (always needed, because it is how a question is matched
-   to the KB), plus an Anthropic key if you want Claude to write the answers. You can type these into
-   the portal's Settings, or put them in `.env`.
+- **Docker Desktop**: https://www.docker.com/products/docker-desktop/
+- **About 15 GB free disk** and 8 GB memory
+- **An OpenAI API key** (plus an Anthropic key if you want Claude to write the answers)
 
-The KB is downloaded automatically from the public Hugging Face dataset
-[`yacho28/appleKB`](https://huggingface.co/datasets/yacho28/appleKB). No Hugging Face account is needed.
+You do **not** need a Hugging Face account. The knowledge base downloads by itself.
 
-## Steps
+## Start it (4 steps)
 
-```sh
-# 1. Get this folder: either from the portal project (AppleLifecycle/answer_server/),
-#    or straight from Hugging Face (only the small Docker files, not the KB):
-pip install -U "huggingface_hub>=0.34"
+**1. Start Docker Desktop** and wait until it says *Engine running*.
+
+**2. Get this folder.** It is the `answer_server` folder of the website project. Or download only
+this folder from Hugging Face:
+
+```bash
+pip install -U huggingface_hub
 hf download yacho28/appleKB --repo-type dataset --include "deploy/answer_server/*" --local-dir appleKB
 cd appleKB/deploy/answer_server
+```
 
-# 2. Settings for this computer:
-cp .env.example .env          # optional: default API keys and model (see step 4)
+**3. In this folder, run:**
 
-# 3. Start. The first start downloads the KB from Hugging Face (about 8 GB, this takes a while):
+```bash
+cp .env.example .env
 docker compose up --build
 ```
 
-When it is ready it prints:
+The first start downloads the knowledge base (about 8 GB). This can take a while; later starts are quick.
 
-```
- YOUR ANSWER SERVER IS READY
- Easiest: open this link — the portal connects to this computer by itself:
-   https://applelifecycle-3094d65c1fea.herokuapp.com/tree_lifecycle?env=orchard&answer_server=https://something-random-words.trycloudflare.com
- Or by hand, in the portal (Heroku website):
-   1. Click "Ask a question"   2. Click "Settings"
-   3. Paste into "Answer server address": https://something-random-words.trycloudflare.com
-   4. Click Save — it should say "Connected to your server."
-```
+**4. When you see `YOUR ANSWER SERVER IS READY`, open the link it prints.** In the question window
+click **Settings**, then:
 
-4. **Open that link.** The *Ask a question* window opens and says *Connected to your own answer
-   server*. Click **Settings** (top right) and fill in:
-   - **Answer model**: OpenAI (GPT) or Anthropic (Claude), and a **model name**
-     (e.g. `gpt-5-mini`, `gpt-5`, `claude-opus-5-5`);
-   - **OpenAI API key**, and **Anthropic API key** if you chose Claude.
+- choose the **Answer model** (OpenAI or Anthropic) and type a **model name**
+  (e.g. `gpt-5-mini` or `claude-opus-5-5`)
+- paste your **OpenAI API key** (and your **Anthropic API key** if you chose Anthropic)
+- click **Save**
 
-   Click **Save**, then ask. The answer is made on your computer, with your key. Everything in
-   Settings is kept only in your browser and sent only with your own questions; **Forget my keys**
-   removes the keys. A key typed in Settings is used instead of the one in `.env`.
+Now ask a question. Your keys stay in your browser and are sent only with your own questions.
 
-## Day to day
+## Everyday use
 
-- Stop: `Ctrl+C` (or `docker compose down`). Start again: `docker compose up`.
-  The KB is not downloaded again, but **the address changes on every start**: open the new link it
-  prints (or paste the new address into Settings).
-- Server-wide defaults instead of Settings: in `.env`, `OPENAI_API_KEY`, `ANSWER_PROVIDER`
-  (`openai`/`anthropic`), `ANSWER_MODEL`, `ANTHROPIC_API_KEY`. Restart after changing `.env`.
-- New KB version: add `KB_UPDATE=1` to `.env`, start once, then remove the line.
-- The server listens only on this computer (`localhost:8781`); the portal reaches it through a
-  Cloudflare tunnel. Set `APPLE_KB_PUBLIC_PASSWORD` in `.env` to require a sign-in, or
-  `APPLE_KB_VISITOR_KEYS=0` to ignore keys typed in the portal.
+| To… | Do this |
+|---|---|
+| Stop | Press `Ctrl+C`, or run `docker compose down` |
+| Start again | `docker compose up`, then open the **new** link (the address changes every start) |
+| Connect by hand | Website → **Ask a question** → **Settings** → paste the `https://….trycloudflare.com` address → **Save** |
+| Get a new knowledge base version | Add `KB_UPDATE=1` to `.env`, start once, then remove that line |
 
-## Troubleshooting
+## Optional settings in `.env`
 
-- **"port is already allocated" / "address already in use" for 8781**: something else on this computer
-  uses port 8781. In `docker-compose.yml` change `127.0.0.1:8781:8781` to e.g. `127.0.0.1:8782:8781`.
-- **Download fails with `401` / `Repository not found`**: the dataset has been made private; put a
-  Hugging Face Read token in `HF_TOKEN` in `.env`.
-- **"Incorrect API key provided"** in an answer: the OpenAI/Anthropic key in Settings (or `.env`) is wrong.
-- **Settings says the server did not answer**: the container is not running, or it restarted and the
-  address changed.
-- **Docker: "Cannot connect to the Docker daemon"**: Docker Desktop is not running; open it and wait
-  until it says *Engine running*.
+You can leave `.env` empty. Fill these in only if you want defaults for everyone using your server:
+
+| Setting | Meaning |
+|---|---|
+| `OPENAI_API_KEY` | Used when a visitor has not entered their own key |
+| `ANSWER_PROVIDER` / `ANSWER_MODEL` | Default model, e.g. `openai` / `gpt-5-mini` |
+| `ANTHROPIC_API_KEY` | Needed if the default provider is `anthropic` |
+| `APPLE_KB_PUBLIC_PASSWORD` | Ask visitors for a password |
+| `APPLE_KB_VISITOR_KEYS=0` | Ignore keys typed on the website; use only the ones in `.env` |
+
+Restart after changing `.env`.
+
+## Problems
+
+| You see | Fix |
+|---|---|
+| `Cannot connect to the Docker daemon` | Docker Desktop is not running. Open it and wait for *Engine running*. |
+| `port is already allocated` / `address already in use` (8781) | Another program uses port 8781. In `docker-compose.yml` change `127.0.0.1:8781:8781` to `127.0.0.1:8782:8781`. |
+| `Incorrect API key provided` | The API key in Settings (or `.env`) is wrong. |
+| Settings says the server did not answer | The server is not running, or it restarted and has a new address. |
+| Download fails with `401` | The dataset has been made private. Put a Hugging Face token in `HF_TOKEN` in `.env`. |
 
 ## Good to know
 
-- Each answer makes a few model calls on **your** key (about 3 per question with gpt-5-mini).
-- Different models word their answers differently over the same KB.
-- Private farm records are not in this package.
+- Each question uses a few model calls on your key (about 3 with `gpt-5-mini`).
+- The server is only reachable from your computer (`localhost:8781`); the website reaches it through
+  a secure Cloudflare link.
+- Private farm records are not included.

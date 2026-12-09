@@ -1,89 +1,112 @@
 # Apple Tree Life Cycle Portal
 
-The **Apple Tree Life Cycle Portal** hosts the natural life cycle, the orchard life cycle and the annual reproductive cycle. Stage and sub-stage characteristics are structured according to four dimensions. For orchard management operations, the portal integrates links to a list of relevant third-party databases and guidelines. For apple tree research, all references used throughout the life cycle are cited and traceable within the portal for further exploration and validation.
+A website about the apple tree: its natural life cycle, the orchard life cycle and the yearly
+reproductive cycle. Each stage is described in four dimensions, orchard operations link to trusted
+third-party guides, and every reference is cited so you can check it.
 
-🔗 [https://applelifecycle-3094d65c1fea.herokuapp.com/](https://applelifecycle-3094d65c1fea.herokuapp.com/)
+**Open it:** https://applelifecycle-3094d65c1fea.herokuapp.com/
 
+---
 
+## Asking questions
 
-## Ask a question (answers from the Apple knowledge base)
+1. Open the **Orchard** or **Natural** page.
+2. Click **💬 Ask a question** in the left sidebar.
+3. Pick a question from the list, or type your own, and click **Ask**.
 
-On the Orchard and Natural pages, the left sidebar has an **💬 Ask a question** button. It opens a window
-where anyone can pick a question from the question set or type their own, and get an answer whose every
-sentence is linked to the source passage it came from (click a green **[n]**).
+Every sentence of the answer has a green **[n]**. Click it to see the passage the sentence came from.
 
-Answers come from an **answer server**: the knowledge base (KB) plus a language model. **Settings** (top
-right of the window) holds everything a visitor can change, kept only in their own browser:
+**Settings** (top right of the question window) lets you choose:
 
-- **Answer server address**: empty means the shared server; or the `https://….trycloudflare.com` address
-  printed by your own answer server (see below).
-- **Answer model** (OpenAI or Anthropic) and **model name** (e.g. `gpt-5-mini`, `claude-opus-5-5`).
-- **OpenAI API key** and **Anthropic API key**, used only for that visitor's own questions.
-  *Forget my keys* removes them.
+| Setting | What it does |
+|---|---|
+| Answer server address | Leave empty to use the shared server, or paste the address of your own server (below). |
+| Answer model + model name | OpenAI (e.g. `gpt-5-mini`) or Anthropic (e.g. `claude-opus-5-5`). |
+| OpenAI / Anthropic API key | Your own key, used only for your own questions. |
 
-### How the pieces connect
+Settings stay in your browser only. **Forget my keys** deletes them.
+
+---
+
+## Running your own answer server
+
+If the shared server is off, or you want to use your own API key and model, you can run the answer
+server on your own computer. It takes four steps.
+
+**You need:** [Docker Desktop](https://www.docker.com/products/docker-desktop/), about 15 GB of free disk,
+and an OpenAI API key.
+
+**1. Start Docker Desktop.** Wait until it says *Engine running*.
+
+**2. Open a terminal in this folder and run:**
+
+```bash
+cd answer_server
+cp .env.example .env
+docker compose up --build
+```
+
+The first start downloads the knowledge base (about 8 GB) from Hugging Face. This can take a while.
+Later starts are quick.
+
+**3. Wait for this message:**
 
 ```
-browser ──► Heroku portal (this app) ──/api/applemind/*──► answer server (KB + model)
-                                     forwards the question       runs on someone's own computer,
-                                     (and the visitor's keys)    reached through a Cloudflare tunnel
-                                                                   ▲
-                                                 KB downloaded once from Hugging Face
-                                                 (dataset yacho28/appleKB)
+ YOUR ANSWER SERVER IS READY
+ Easiest: open this link — the portal connects to this computer by itself:
+   https://applelifecycle-3094d65c1fea.herokuapp.com/tree_lifecycle?env=orchard&answer_server=https://....trycloudflare.com
 ```
 
-The KB is about 8 GB and cannot live on Heroku, so Heroku only forwards. `app/routes/applemindRoutes.js`
-sends a question to the address in the visitor's Settings, or to the Heroku config var `APPLEMIND_URL`
-(the shared server). Only `https://*.trycloudflare.com` addresses are accepted.
+**4. Open the link.** Click **Settings**, enter your API key and choose a model, click **Save**,
+and ask your question.
 
-## Run your own answer server (Docker + Hugging Face)
+To stop the server press `Ctrl+C`. To start it again, run `docker compose up`. The address changes
+each time, so open the new link it prints.
 
-Everything is in [`answer_server/`](answer_server/README.md). In short:
+More detail and troubleshooting: [answer_server/README.md](answer_server/README.md).
 
-1. Install and start **Docker Desktop**.
-2. From this folder:
-   ```bash
-   cd answer_server
-   cp .env.example .env        # optional: put default API keys here
-   docker compose up --build   # first start downloads the KB (~8 GB) from Hugging Face
-   ```
-3. When it prints **YOUR ANSWER SERVER IS READY**, open the link it prints. The portal connects to
-   your computer by itself. Enter your API key and model under **Settings** if they are not in `.env`.
+### How it fits together
 
-The KB is the Hugging Face dataset [`yacho28/appleKB`](https://huggingface.co/datasets/yacho28/appleKB).
-No Hugging Face account is needed to download it.
+```
+Your browser  →  Heroku website  →  Answer server (on your computer)
+                                     knowledge base + language model
+                                     knowledge base downloaded from Hugging Face
+```
 
-### For the maintainer
+The knowledge base is the public Hugging Face dataset
+[yacho28/appleKB](https://huggingface.co/datasets/yacho28/appleKB). No account is needed.
 
-- **Shared server:** the portal's default answer server is the Heroku config var `APPLEMIND_URL`
-  (`heroku config:get APPLEMIND_URL -a applelifecycle`).
-- **Publishing a new KB version:** in the KB repository, run `tools/build_answer_server_package.py`
-  (it removes private farm records and checks the result), then
-  `hf upload-large-folder yacho28/appleKB --repo-type dataset <package folder>`. Users pick it up with
-  `KB_UPDATE=1` in their `.env`.
-- **Question set:** `app/public/question-set.json`.
+---
 
 ## Validation
 
-[`Validation_Package_20261208/`](Validation_Package_20261208/README.md) holds the evaluation of the
-Lifecycle KB: the KB export the "+ Lifecycle KB" systems retrieved from, the eApples benchmark
-(questions, reference answers, ground-truth claims), each system's prompts and run records, the metrics
-(FC / SS / ACC) with scoring code, and per-question results for every system. Its README has the results
-table.
+[Validation_Package_20261208](Validation_Package_20261208/README.md) contains the evaluation of the
+knowledge base: the benchmark questions and reference answers, what each system was asked, how
+answers were scored, and the results for every system. The results table is in its README.
 
-## Run locally
+---
 
-Requires Node and Docker.
+## For developers
+
+**Run the website locally** (needs Node and Docker):
 
 ```bash
 npm install
-cp .env.example .env      # already points at the local container
-docker compose up -d db   # Postgres 15 on port 55432
-npm start                 # http://localhost:3000/tree_lifecycle?env=orchard
+cp .env.example .env      # already points at the local database
+docker compose up -d db   # database (Postgres 15, port 55432)
+npm start                 # open http://localhost:3000/tree_lifecycle?env=orchard
 ```
 
-Or `docker compose up` to run the app in a container too.
+**Deploy:** Heroku builds the `Dockerfile` (see `heroku.yml`) from the `main` branch. Set
+`DATABASE_URL`; leave `PGSSL` unset.
 
-## Deploy
+**Shared answer server:** the Heroku setting `APPLEMIND_URL` holds its address. The website only
+forwards questions (`app/routes/applemindRoutes.js`) and accepts only `https://….trycloudflare.com`
+addresses.
 
-Heroku container stack, built from `Dockerfile` via `heroku.yml`, deployed from `main`. Set `DATABASE_URL` and leave `PGSSL` unset. The server binds its port before running the SQL sequence, so a slow rebuild cannot cause a boot timeout.
+**New knowledge base version:** build it with `tools/build_answer_server_package.py` in the KB
+repository (this removes private farm records), upload it with
+`hf upload-large-folder yacho28/appleKB --repo-type dataset <folder>`. Users get it by adding
+`KB_UPDATE=1` to `answer_server/.env` and starting once.
+
+**Question list:** `app/public/question-set.json`.
