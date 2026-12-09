@@ -264,6 +264,18 @@ function renderTurn(tid, question, answer, claims, selected, state) {
     sourcesHTML(selected, num, tid);
 }
 
+// Plain words for the errors a visitor can fix themselves.
+function friendlyError(e) {
+  const t = String(e || '');
+  if (/OPENAI_API_KEY is not set/.test(t)) return 'No OpenAI API key. Open Settings (top right) and enter your OpenAI API key.';
+  if (/ANTHROPIC_API_KEY/.test(t)) return 'No Anthropic API key. Open Settings and enter your Anthropic API key, or choose OpenAI.';
+  if (/Incorrect API key|invalid_api_key|invalid x-api-key|authentication_error|HTTP 401/i.test(t)) return 'Your API key was not accepted. Check it in Settings (top right).';
+  if (/insufficient_quota|exceeded your current quota|credit balance/i.test(t)) return 'Your API account has no credit left. Add credit with your model provider, or use another key.';
+  if (/model_not_found|does not exist|not_found_error|HTTP 404/i.test(t)) return 'That model name was not found. Check the model name in Settings.';
+  if (/HTTP 429|rate.?limit/i.test(t)) return 'Too many requests to the model right now. Wait a minute and ask again.';
+  return t;
+}
+
 $('askForm').addEventListener('submit', async (ev) => {
   ev.preventDefault();
   if (busy) return;
@@ -286,7 +298,7 @@ $('askForm').addEventListener('submit', async (ev) => {
     // Phase 1: retrieval and an extractive draft (no model call), shown at once.
     const r1 = await call('ask', { question, conversation_id: CONV });
     if (r1.status === 401) { done(); sessionStorage.removeItem('applemindAuth'); turn.remove(); return showLogin('Please sign in again.'); }
-    if (r1.status !== 200) { turn.innerHTML += '<p class="err">' + esc(r1.x.error || ('Error ' + r1.status)) + '</p>'; return done(); }
+    if (r1.status !== 200) { turn.innerHTML += '<p class="err">' + esc(friendlyError(r1.x.error || ('Error ' + r1.status))) + '</p>'; return done(); }
     const x = r1.x, selected = (x.retrieval || {}).selected || [];
     if (x.conversation_id) { CONV = x.conversation_id; $('newBtn').classList.remove('hidden'); $('qLabel').textContent = 'Follow-up question'; }
     renderTurn(tid, question, x.answer, x.answer_claims, selected,
@@ -296,7 +308,7 @@ $('askForm').addEventListener('submit', async (ev) => {
     const r2 = await call('write', { write_token: x.write_token, conversation_id: x.conversation_id || null });
     if (r2.status !== 200 || !r2.x.answer) {
       renderTurn(tid, question, x.answer, x.answer_claims, selected,
-        '<span class="badge">Writing failed (' + esc(r2.x.error || r2.x.writer_error || r2.status) + '); the draft above stands</span>');
+        '<span class="badge">Writing failed (' + esc(friendlyError(r2.x.error || r2.x.writer_error || r2.status)) + '); the draft above stands</span>');
       return done();
     }
     const v = r2.x.verification || {};
