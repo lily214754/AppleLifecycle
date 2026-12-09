@@ -57,28 +57,25 @@
   <a href="#" id="logout" class="hidden">Sign out</a>
 </header>
 <main>
-  <p class="intro">Answers apple-orchard questions from our apple knowledge base. Every sentence of an answer
-    is linked to the source passage it was written from; click a green <sup class="cite">[n]</sup> to see it.</p>
 
   <div class="box hidden" id="settingsBox">
     <form id="settingsForm">
-      <label for="serverUrl">Answer server address (leave empty to use the shared server)</label>
+      <label for="serverUrl">Answer server (optional)</label>
       <input id="serverUrl" placeholder="https://xxxx.trycloudflare.com" autocomplete="off">
       <div class="row" style="margin-top:.7rem">
         <div><label for="provider">Answer model</label>
           <select id="provider" style="width:100%;font:inherit;font-size:15px;padding:.55rem;border:1px solid #ccc;border-radius:8px;background:#fff">
-            <option value="">Server default</option><option value="openai">OpenAI (GPT)</option><option value="anthropic">Anthropic (Claude)</option>
+            <option value="openai">OpenAI (GPT)</option><option value="anthropic">Anthropic (Claude)</option>
           </select></div>
-        <div><label for="modelName">Model name</label><input id="modelName" placeholder="e.g. gpt-5-mini or claude-opus-5-5" autocomplete="off"></div>
+        <div><label for="modelName">Model name</label><input id="modelName" placeholder="gpt-5-mini" autocomplete="off"></div>
       </div>
-      <label for="openaiKey" style="margin-top:.7rem">OpenAI API key (needed to search the knowledge base with your own key)</label>
+      <label for="openaiKey" style="margin-top:.7rem">OpenAI API key</label>
       <input id="openaiKey" type="password" placeholder="sk-…" autocomplete="off">
-      <label for="anthropicKey" style="margin-top:.7rem">Anthropic API key (only if the answer model is Claude)</label>
+      <label for="anthropicKey" style="margin-top:.7rem">Anthropic API key (for Claude only)</label>
       <input id="anthropicKey" type="password" placeholder="sk-ant-…" autocomplete="off">
       <div class="actions"><button type="submit">Save</button><button type="button" class="ghost" id="settingsClose">Close</button>
         <button type="button" class="ghost" id="clearKeys">Forget my keys</button>
         <span class="status" id="settingsStatus"></span></div>
-      <p class="status" style="margin:.5rem 0 0">Running your own answer server? Paste the address it prints. Keys and settings are kept only in this browser and sent only with your own questions, to the answer server you use.</p>
     </form>
   </div>
 
@@ -97,8 +94,8 @@
     <div class="box">
       <form id="askForm">
         <label for="question" id="qLabel">Your question</label>
-        <textarea id="question" placeholder="Type your question, or pick one below" required></textarea>
-        <label for="qset" style="margin-top:.6rem">Or pick one from our question set (answered instantly from saved answers)</label>
+        <textarea id="question" placeholder="Type your question" required></textarea>
+        <label for="qset" style="margin-top:.6rem">Or pick a question</label>
         <select id="qset" style="width:100%;font:inherit;font-size:15px;padding:.5rem;border:1px solid #ccc;border-radius:8px;background:#fff">
           <option value="">— choose a question —</option>
         </select>
@@ -285,7 +282,8 @@ $('askForm').addEventListener('submit', async (ev) => {
     const qid = SAVED[question];
     if (qid) { $('question').value = ''; return showSaved(qid, question); }
   }
-  if (!LIVE) { $('askStatus').innerHTML = '<span class="err">Live answers are not available right now (the answer computer is off). Questions from the question set still have saved answers.</span>'; return; }
+  if (needKey()) { openSettings('Enter your API key first.'); return; }
+  if (!LIVE) { $('askStatus').innerHTML = '<span class="err">The answer server is off right now.</span>'; return; }
   busy = true; $('askBtn').disabled = true; $('stopBtn').classList.remove('hidden');
   RID = (crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random()).slice(0, 64);
   const tid = ++turnNo, t0 = Date.now();
@@ -324,13 +322,24 @@ $('askForm').addEventListener('submit', async (ev) => {
   }
 });
 
-$('settingsLink').addEventListener('click', (ev) => { ev.preventDefault();
+function needKey() {
+  if (!localStorage.getItem('openaiKey')) return true;
+  return localStorage.getItem('answerProvider') === 'anthropic' && !localStorage.getItem('anthropicKey');
+}
+function openSettings(msg) {
+  fillSettings();
+  $('settingsBox').classList.remove('hidden');
+  if (msg) $('settingsStatus').innerHTML = '<span class="err">' + msg + '</span>';
+  $(localStorage.getItem('openaiKey') ? 'anthropicKey' : 'openaiKey').focus();
+}
+function fillSettings() {
   $('serverUrl').value = localStorage.getItem('answerServer') || ''; $('settingsStatus').textContent = '';
-  $('provider').value = localStorage.getItem('answerProvider') || '';
+  $('provider').value = localStorage.getItem('answerProvider') || 'openai';
   $('modelName').value = localStorage.getItem('answerModel') || '';
   $('openaiKey').value = localStorage.getItem('openaiKey') || '';
   $('anthropicKey').value = localStorage.getItem('anthropicKey') || '';
-  $('settingsBox').classList.toggle('hidden'); });
+}
+$('settingsLink').addEventListener('click', (ev) => { ev.preventDefault(); fillSettings(); $('settingsBox').classList.toggle('hidden'); });
 $('settingsClose').addEventListener('click', () => $('settingsBox').classList.add('hidden'));
 $('clearKeys').addEventListener('click', () => {
   ['openaiKey', 'anthropicKey', 'answerProvider', 'answerModel'].forEach(k => localStorage.removeItem(k));
@@ -353,7 +362,9 @@ $('settingsForm').addEventListener('submit', async (ev) => {
   try {
     const { status } = await call('health');
     LIVE = status === 200;
-    $('settingsStatus').innerHTML = LIVE ? 'Connected' + (v ? ' to your server.' : ' to the shared server.')
+    if (LIVE && needKey()) { $('settingsStatus').innerHTML = '<span class="err">Enter your API key.</span>'; return; }
+    if (LIVE) { $('settingsStatus').textContent = 'Saved.'; setTimeout(() => $('settingsBox').classList.add('hidden'), 700); return; }
+    $('settingsStatus').innerHTML = LIVE ? 'Saved.'
       : '<span class="err">Saved, but the server did not answer (' + status + '). Is it running?</span>';
     if (status === 401) showLogin();
   } catch (e) { LIVE = false; $('settingsStatus').innerHTML = '<span class="err">Saved, but the server could not be reached.</span>'; }
@@ -363,13 +374,13 @@ $('settingsForm').addEventListener('submit', async (ev) => {
   try {
     const { status } = await call('health');
     if (status === 200) { LIVE = true; showAsk(); if (!AUTH) $('logout').classList.add('hidden');
-      if (localStorage.getItem('answerServer')) $('askStatus').textContent = 'Connected to your own answer server.'; return; }
+      if (needKey()) openSettings('Enter your API key to start.'); return; }
     if (status === 401) { AUTH = ''; sessionStorage.removeItem('applemindAuth'); return showLogin(); }
     offline();
   } catch (e) { offline(); }
   function offline() {
     showAsk(); $('logout').classList.add('hidden');
-    $('askStatus').textContent = 'Live answers are off right now; questions from the question set show their saved answers.';
+    $('askStatus').textContent = 'The answer server is off right now.';
   }
 })();
 </script>

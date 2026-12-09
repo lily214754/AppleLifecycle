@@ -12,7 +12,8 @@ third-party guides, and every reference is cited so you can check it.
 
 1. Open the **Orchard** or **Natural** page.
 2. Click **💬 Ask a question** in the left sidebar.
-3. Pick a question from the list, or type your own, and click **Ask**.
+3. The first time, **Settings** opens: paste your **OpenAI API key** and click **Save**.
+4. Pick a question from the list, or type your own, and click **Ask**.
 
 Every sentence of the answer has a green **[n]**. Click it to see the passage the sentence came from.
 
