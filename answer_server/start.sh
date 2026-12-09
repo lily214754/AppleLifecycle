@@ -51,10 +51,21 @@ say "Answer server is up on this computer: http://localhost:$PORT"
 
 # 3. The tunnel, so the portal (Heroku) can reach this computer.
 if [ "${TUNNEL:-on}" != "off" ]; then
-  cloudflared tunnel --no-autoupdate --url "http://127.0.0.1:$PORT" > /tmp/tunnel.log 2>&1 &
-  URL=""; i=0
-  while [ -z "$URL" ] && [ $i -lt 60 ]; do
-    URL=$(grep -o 'https://[a-z0-9-]*\.trycloudflare\.com' /tmp/tunnel.log | head -1 || true); i=$((i+1)); sleep 1
+  # Cloudflare sometimes refuses a new free tunnel for a while (status 429); try again with a growing wait.
+  URL=""; try=1
+  while [ -z "$URL" ] && [ $try -le 6 ]; do
+    : > /tmp/tunnel.log
+    cloudflared tunnel --no-autoupdate --url "http://127.0.0.1:$PORT" > /tmp/tunnel.log 2>&1 &
+    TPID=$!; i=0
+    while [ -z "$URL" ] && [ $i -lt 45 ] && kill -0 $TPID 2>/dev/null; do
+      URL=$(grep -o 'https://[a-z0-9-]*\.trycloudflare\.com' /tmp/tunnel.log 2>/dev/null | head -1 || true); i=$((i+1)); sleep 1
+    done
+    if [ -z "$URL" ]; then
+      kill $TPID 2>/dev/null || true
+      wait_s=$((try * 30))
+      say "Cloudflare did not give a tunnel yet (attempt $try of 6); trying again in $wait_s s…"
+      sleep $wait_s; try=$((try+1))
+    fi
   done
   if [ -n "$URL" ]; then
     PORTAL="https://applelifecycle-3094d65c1fea.herokuapp.com/tree_lifecycle?env=orchard"
