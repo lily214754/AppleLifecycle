@@ -30,10 +30,16 @@ What each system was sent for each question. See its README.
 
 ## Dataset/
 
-- `eApples benchmark questions.csv`: 239 questions, each with its eApples source page and reference answer.
+- `eApples benchmark questions.csv`: 239 questions. For each: the eApples PDF it was written from, the reference
+  answer, and `source_passages`, the original PDF text the reference answer is based on.
+  - The reference answers were written from the PDF, not copied from it. They are what the systems were scored
+    against, so they are kept exactly as used.
+  - `source_passages` is the PDF text, unchanged. Some passages keep PDF text-extraction glitches: letter pairs
+    like "fi" shown as another character (`speciCc` = specific), bullet marks (►), or a figure caption inside a
+    sentence.
 - `ground-truth claims.csv`: the reference answers split into 1,357 single-fact claims (684 core, 673 detail).
   Core claims are the ones a correct answer must contain; detail claims are extra.
-- `eApples source pages/<qid>.txt`: the text of the page each reference answer came from.
+- `eApples source pages/<qid>.txt`: the full text of each question's PDF page.
 
 ## Results/
 

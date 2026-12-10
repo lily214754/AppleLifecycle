@@ -87,6 +87,24 @@ SOURCE_PDF = {q["qid"]: q["source"]["filename"]
               for q in json.loads((ROOT / "evaluation/eapple_pdf/bank" / f).read_text())}
 
 
+BANK = {q["qid"]: q for f in ("question200.json", "question_ext48_20261027.json")
+        for q in json.loads((ROOT / "evaluation/eapple_pdf/bank" / f).read_text())}
+
+
+def source_passages(q, g):
+    """The PDF text the reference answer was written from, copied unchanged from the question bank: the question's
+    source passages (e001-e200), or the source quote of each kept ground-truth claim (e201 onwards)."""
+    b = BANK[q]
+    if b.get("source_passages"):
+        return [p["text"] for p in b["source_passages"]]
+    keep = {a["id"] for a in g["atoms"]}
+    out = []
+    for a in b["gold_atoms"]:
+        if a["id"] in keep and a.get("source_quote") and a["source_quote"] not in out:
+            out.append(a["source_quote"])
+    return out
+
+
 def dataset(qids, gold):
     sys.path.insert(0, str(A / "eapple_embed_ab_20261026"))
     import judge_io                                                     # noqa: PLC0415  source page text
@@ -98,10 +116,12 @@ def dataset(qids, gold):
         name = SOURCE_PDF[q]          # from the question bank; reviewed page texts carry no "SOURCE:" header line
         (D_DATA / "eApples source pages" / f"{q}.txt").write_text(src)
         core = [a for a in g["atoms"] if a["role"] == "core"]
-        qrows.append([q, g["question"], name, g["gold_answer"], len(g["atoms"]), len(core)])
+        qrows.append([q, g["question"], name, g["gold_answer"], "\n\n".join(source_passages(q, g)), len(g["atoms"]),
+                      len(core)])
         arows += [[q, a["id"], a["role"], a["text"]] for a in g["atoms"]]
     write_csv(D_DATA / "eApples benchmark questions.csv",
-              ["qid", "question", "eapples_source_page", "reference_answer", "n_ground_truth_claims", "n_core"], qrows)
+              ["qid", "question", "eapples_source_page", "reference_answer", "source_passages", "n_ground_truth_claims",
+               "n_core"], qrows)
     write_csv(D_DATA / "ground-truth claims.csv", ["qid", "claim_id", "role", "claim"], arows)
     jdump(D_DATA / "ground-truth claims (judge copy).json", {q: gold[q] for q in qids})
     n, c = len(arows), sum(r[2] == "core" for r in arows)
@@ -496,10 +516,16 @@ What each system was sent for each question. See its README.
 
 ## Dataset/
 
-- `eApples benchmark questions.csv`: {questions} questions, each with its eApples source page and reference answer.
+- `eApples benchmark questions.csv`: {questions} questions. For each: the eApples PDF it was written from, the reference
+  answer, and `source_passages`, the original PDF text the reference answer is based on.
+  - The reference answers were written from the PDF, not copied from it. They are what the systems were scored
+    against, so they are kept exactly as used.
+  - `source_passages` is the PDF text, unchanged. Some passages keep PDF text-extraction glitches: letter pairs
+    like "fi" shown as another character (`speciCc` = specific), bullet marks (►), or a figure caption inside a
+    sentence.
 - `ground-truth claims.csv`: the reference answers split into {claims:,} single-fact claims ({core} core, {detail} detail).
   Core claims are the ones a correct answer must contain; detail claims are extra.
-- `eApples source pages/<qid>.txt`: the text of the page each reference answer came from.
+- `eApples source pages/<qid>.txt`: the full text of each question's PDF page.
 
 ## Results/
 
