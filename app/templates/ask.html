@@ -62,17 +62,24 @@
     <form id="settingsForm">
       <label for="serverUrl">Answer server (optional)</label>
       <input id="serverUrl" placeholder="https://xxxx.trycloudflare.com" autocomplete="off">
-      <label for="openaiKey" style="margin-top:.7rem">API key</label>
-      <input id="openaiKey" type="password" placeholder="sk-…" autocomplete="off">
       <div class="row" style="margin-top:.7rem">
         <div><label for="modelPick">Model</label>
           <select id="modelPick" style="width:100%;font:inherit;font-size:15px;padding:.55rem;border:1px solid #ccc;border-radius:8px;background:#fff">
-            <option value="gpt-5-mini">gpt-5-mini (default)</option><option value="gpt-5">gpt-5</option>
-            <option value="gpt-4.1-mini">gpt-4.1-mini</option><option value="gpt-4.1">gpt-4.1</option>
+            <optgroup label="GPT"><option value="gpt-5-mini">gpt-5-mini (default)</option>
+              <option value="gpt-4.1-mini">gpt-4.1-mini</option><option value="gpt-4o-mini">gpt-4o-mini</option></optgroup>
+            <optgroup label="DeepSeek"><option value="deepseek-chat">deepseek-chat</option>
+              <option value="deepseek-reasoner">deepseek-reasoner</option></optgroup>
+            <optgroup label="Opus"><option value="claude-opus-5-5">Opus 5.5</option></optgroup>
             <option value="other">Other…</option>
           </select></div>
         <div id="modelOtherBox" class="hidden"><label for="modelName">Model name</label><input id="modelName" placeholder="model name" autocomplete="off"></div>
       </div>
+      <label for="openaiKey" style="margin-top:.7rem">OpenAI API key <span style="font-weight:normal;color:#666">(always needed: it runs the search)</span></label>
+      <input id="openaiKey" type="password" placeholder="sk-…" autocomplete="off">
+      <div id="deepseekBox" class="hidden"><label for="deepseekKey" style="margin-top:.7rem">DeepSeek API key</label>
+        <input id="deepseekKey" type="password" placeholder="sk-…" autocomplete="off"></div>
+      <div id="anthropicBox" class="hidden"><label for="anthropicKey" style="margin-top:.7rem">Anthropic API key (for Opus)</label>
+        <input id="anthropicKey" type="password" placeholder="sk-ant-…" autocomplete="off"></div>
       <div class="actions"><button type="submit">Save</button><button type="button" class="ghost" id="settingsClose">Close</button>
         <button type="button" class="ghost" id="clearKeys">Forget my keys</button>
         <span class="status" id="settingsStatus"></span></div>
@@ -126,7 +133,7 @@ async function call(path, body) {
   const headers = { 'content-type': 'application/json', 'x-applemind-auth': AUTH };
   const own = localStorage.getItem('answerServer') || '';
   if (own) headers['x-answer-server'] = own;
-  for (const [k, h] of [['openaiKey', 'x-openai-key'],
+  for (const [k, h] of [['openaiKey', 'x-openai-key'], ['deepseekKey', 'x-deepseek-key'], ['anthropicKey', 'x-anthropic-key'],
                         ['answerProvider', 'x-answer-provider'], ['answerModel', 'x-answer-model']]) {
     const v = localStorage.getItem(k); if (v) headers[h] = v;
   }
@@ -264,7 +271,10 @@ function renderTurn(tid, question, answer, claims, selected, state) {
 // Plain words for the errors a visitor can fix themselves.
 function friendlyError(e) {
   const t = String(e || '');
-  if (/OPENAI_API_KEY is not set/.test(t)) return 'No API key. Open Settings (top right) and enter your API key.';
+  if (/OPENAI_API_KEY is not set/.test(t)) return 'No OpenAI API key. Open Settings (top right) and enter it: the search needs it.';
+  if (/DEEPSEEK_API_KEY/.test(t)) return 'No DeepSeek API key. Open Settings and enter it, or pick a GPT model.';
+  if (/ANTHROPIC_API_KEY/.test(t)) return 'No Anthropic API key. Open Settings and enter it, or pick a GPT model.';
+  if (/Insufficient Balance|insufficient_balance/i.test(t)) return 'Your model account has no credit left. Add credit, or pick another model.';
   if (/Incorrect API key|invalid_api_key|invalid x-api-key|authentication_error|HTTP 401/i.test(t)) return 'Your API key was not accepted. Check it in Settings (top right).';
   if (/insufficient_quota|exceeded your current quota|credit balance/i.test(t)) return 'Your API account has no credit left. Add credit with your model provider, or use another key.';
   if (/model_not_found|does not exist|not_found_error|HTTP 404/i.test(t)) return 'That model name was not found. Check the model name in Settings.';
@@ -321,12 +331,23 @@ $('askForm').addEventListener('submit', async (ev) => {
   }
 });
 
-// Older visits could pick another provider; this page now offers one key and a model list.
-if (localStorage.getItem('answerProvider') === 'anthropic') {
-  ['answerProvider', 'answerModel', 'anthropicKey'].forEach(k => localStorage.removeItem(k));
+// The company follows from the model name; the page sends both.
+function providerFor(model) {
+  const m = (model || '').toLowerCase();
+  if (m.startsWith('deepseek')) return 'deepseek';
+  if (m.startsWith('claude')) return 'anthropic';
+  return 'openai';
+}
+const PROVIDER_KEY = { deepseek: 'deepseekKey', anthropic: 'anthropicKey' };
+function showKeyBoxes() {
+  const m = $('modelPick').value === 'other' ? $('modelName').value : $('modelPick').value;
+  const p = providerFor(m);
+  $('deepseekBox').classList.toggle('hidden', p !== 'deepseek');
+  $('anthropicBox').classList.toggle('hidden', p !== 'anthropic');
 }
 function needKey() {
-  return !localStorage.getItem('openaiKey');
+  const need = PROVIDER_KEY[providerFor(localStorage.getItem('answerModel'))];
+  return !localStorage.getItem('openaiKey') || !!(need && !localStorage.getItem(need));
 }
 function openSettings(msg) {
   fillSettings();
@@ -340,17 +361,21 @@ function fillSettings() {
   const listed = [...$('modelPick').options].some(o => o.value === m && m !== 'other');
   $('modelPick').value = listed ? m : 'other'; $('modelName').value = listed ? '' : m;
   $('modelOtherBox').classList.toggle('hidden', listed);
-  $('openaiKey').value = localStorage.getItem('openaiKey') || '';
+  for (const k of ['openaiKey', 'deepseekKey', 'anthropicKey']) $(k).value = localStorage.getItem(k) || '';
+  showKeyBoxes();
 }
 $('modelPick').addEventListener('change', () => {
   const other = $('modelPick').value === 'other';
   $('modelOtherBox').classList.toggle('hidden', !other); if (other) $('modelName').focus();
+  showKeyBoxes();
 });
+$('modelName').addEventListener('input', showKeyBoxes);
 $('settingsLink').addEventListener('click', (ev) => { ev.preventDefault(); fillSettings(); $('settingsBox').classList.toggle('hidden'); });
 $('settingsClose').addEventListener('click', () => $('settingsBox').classList.add('hidden'));
 $('clearKeys').addEventListener('click', () => {
-  ['openaiKey', 'anthropicKey', 'answerProvider', 'answerModel'].forEach(k => localStorage.removeItem(k));
-  $('openaiKey').value = ''; $('modelName').value = ''; $('modelPick').value = 'gpt-5-mini'; $('modelOtherBox').classList.add('hidden');
+  ['openaiKey', 'deepseekKey', 'anthropicKey', 'answerProvider', 'answerModel'].forEach(k => localStorage.removeItem(k));
+  $('deepseekKey').value = ''; $('anthropicKey').value = '';
+  $('openaiKey').value = ''; $('modelName').value = ''; $('modelPick').value = 'gpt-5-mini'; $('modelOtherBox').classList.add('hidden'); showKeyBoxes();
   $('settingsStatus').textContent = 'Keys removed from this browser.';
 });
 $('settingsForm').addEventListener('submit', async (ev) => {
@@ -362,16 +387,16 @@ $('settingsForm').addEventListener('submit', async (ev) => {
   const model = $('modelPick').value === 'other' ? $('modelName').value.trim() : $('modelPick').value;
   if (!model) { $('settingsStatus').innerHTML = '<span class="err">Enter a model name.</span>'; return; }
   if (model && !/^[A-Za-z0-9._:-]{1,64}$/.test(model)) { $('settingsStatus').innerHTML = '<span class="err">Model name: letters, digits and . _ : - only</span>'; return; }
-  localStorage.removeItem('anthropicKey');
-  for (const [k, val] of [['answerProvider', 'openai'], ['answerModel', model],
-                          ['openaiKey', $('openaiKey').value.trim()]]) {
+  for (const [k, val] of [['answerProvider', providerFor(model)], ['answerModel', model],
+                          ['openaiKey', $('openaiKey').value.trim()], ['deepseekKey', $('deepseekKey').value.trim()],
+                          ['anthropicKey', $('anthropicKey').value.trim()]]) {
     if (val) localStorage.setItem(k, val); else localStorage.removeItem(k);
   }
   $('settingsStatus').textContent = 'Checking…';
   try {
     const { status } = await call('health');
     LIVE = status === 200;
-    if (LIVE && needKey()) { $('settingsStatus').innerHTML = '<span class="err">Enter your API key.</span>'; return; }
+    if (LIVE && needKey()) { $('settingsStatus').innerHTML = '<span class="err">Enter your API key' + (PROVIDER_KEY[providerFor(model)] ? 's (OpenAI for search, and one for the model).' : '.') + '</span>'; return; }
     if (LIVE) { $('settingsStatus').textContent = 'Saved.'; setTimeout(() => $('settingsBox').classList.add('hidden'), 700); return; }
     $('settingsStatus').innerHTML = LIVE ? 'Saved.'
       : '<span class="err">Saved, but the server did not answer (' + status + '). Is it running?</span>';

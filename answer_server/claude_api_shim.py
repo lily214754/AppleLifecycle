@@ -6,9 +6,9 @@ uses (rag/writer.py:command_writer parses the JSON out of stdout). No tools, no 
 other than --output-format and --model are ignored, so a tool grant a caller passes cannot do anything.
 
 Provider and model come from the environment (.env of the container):
-  ANSWER_PROVIDER = openai (default) | anthropic
-  ANSWER_MODEL    = model name (default gpt-5-mini for openai, claude-opus-5-5 for anthropic)
-  OPENAI_API_KEY / ANTHROPIC_API_KEY
+  ANSWER_PROVIDER = openai (default) | anthropic | deepseek  (a gpt-/deepseek-/claude- model name decides it)
+  ANSWER_MODEL    = model name (defaults: gpt-5-mini · deepseek-chat · claude-opus-5-5)
+  OPENAI_API_KEY / DEEPSEEK_API_KEY / ANTHROPIC_API_KEY
 """
 import json, os, sys, urllib.error, urllib.request
 
@@ -39,17 +39,40 @@ def anthropic(prompt: str, model: str) -> str:
     return "\n".join(b.get("text", "") for b in raw.get("content") or [] if b.get("type") == "text")
 
 
+def deepseek(prompt: str, model: str) -> str:
+    key = os.environ.get("DEEPSEEK_API_KEY") or sys.exit("DEEPSEEK_API_KEY is not set")
+    body = {"model": model, "messages": [{"role": "user", "content": prompt}], "stream": False}
+    req = urllib.request.Request("https://api.deepseek.com/chat/completions", data=json.dumps(body).encode(),
+                                 headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
+    raw = json.load(urllib.request.urlopen(req, timeout=TIMEOUT))
+    return ((raw.get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+
+
+CALL = {"openai": openai, "anthropic": anthropic, "deepseek": deepseek}
+DEFAULT = {"openai": "gpt-5-mini", "anthropic": "claude-opus-5-5", "deepseek": "deepseek-chat"}
+
+
+def provider_for(model: str, provider: str) -> str:
+    """The model name decides the company when it is unambiguous, so a page that sends only a model works."""
+    m = (model or "").lower()
+    if m.startswith("deepseek"): return "deepseek"
+    if m.startswith("claude"): return "anthropic"
+    if m.startswith(("gpt", "o1", "o3", "o4", "chatgpt")): return "openai"
+    return provider if provider in CALL else "openai"
+
+
 def main() -> int:
     args = sys.argv[1:]
     fmt = args[args.index("--output-format") + 1] if "--output-format" in args[:-1] else "text"
-    provider = os.environ.get("ANSWER_PROVIDER", "openai").lower()
-    model = os.environ.get("ANSWER_MODEL") or ("claude-opus-5-5" if provider == "anthropic" else "gpt-5-mini")
+    model = os.environ.get("ANSWER_MODEL") or ""
+    provider = provider_for(model, os.environ.get("ANSWER_PROVIDER", "openai").lower())
+    model = model or DEFAULT[provider]
     prompt = sys.stdin.read()
     if not prompt.strip() and "-p" in args:            # `claude -p "prompt"` form
         i = args.index("-p")
         if i + 1 < len(args) and not args[i + 1].startswith("-"): prompt = args[i + 1]
     try:
-        text = anthropic(prompt, model) if provider == "anthropic" else openai(prompt, model)
+        text = CALL[provider](prompt, model)
     except urllib.error.HTTPError as e:
         sys.stderr.write(f"{provider} HTTP {e.code}: {e.read().decode(errors='replace')[:800]}\n"); return 1
     except Exception as e:                              # network, timeout

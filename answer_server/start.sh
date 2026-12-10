@@ -21,6 +21,19 @@ if [ ! -f "$KB/.download_complete" ] || [ "${KB_UPDATE:-0}" = "1" ]; then
   rm -f "$KB/.kb_prepared.json"          # fresh files carry the placeholder again
   date > "$KB/.download_complete"
 fi
+# The answer-server code (small) is refreshed on every start, so a fix reaches computers that downloaded the
+# KB earlier without the 8 GB download again. A refreshed file may carry the placeholder again: fill it in.
+if [ "${CODE_UPDATE:-1}" = "1" ]; then
+  [ -n "${HF_TOKEN:-}" ] || unset HF_TOKEN
+  hf download "$HF_REPO" --repo-type dataset --local-dir "$KB" --include "apple_kb_structured_rag/rag/*.py" >/dev/null 2>&1 \
+    && python3 - "$KB" <<'EOF' || echo "Note: could not refresh the answer-server code; using the copy already here."
+import sys, pathlib
+root = pathlib.Path(sys.argv[1]).resolve()
+for p in (root / "apple_kb_structured_rag" / "rag").glob("*.py"):
+    b = p.read_bytes()
+    if b"__KB_ROOT__" in b: p.write_bytes(b.replace(b"__KB_ROOT__", str(root).encode()))
+EOF
+fi
 python3 /opt/answer/prepare_kb.py "$KB"
 
 # 2. The answer server.

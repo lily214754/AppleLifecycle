@@ -45,7 +45,7 @@ function forward(req, res, upstreamPath, method) {
     if (rid) headers['x-request-id'] = rid.slice(0, 64);
     // The asker's own model key and model choice (Settings in the Ask window). Passed straight through to
     // the answer server for this request only; never logged or stored here.
-    for (const h of ['x-openai-key', 'x-anthropic-key', 'x-answer-provider', 'x-answer-model']) {
+    for (const h of ['x-openai-key', 'x-anthropic-key', 'x-deepseek-key', 'x-answer-provider', 'x-answer-model']) {
         const v = (req.get(h) || '').trim();
         if (v && v.length <= 300) headers[h] = v;
     }

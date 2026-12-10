@@ -7,7 +7,7 @@ computer, uses your own API key, and the website connects to it.
 
 - **Docker Desktop**: https://www.docker.com/products/docker-desktop/
 - **About 15 GB free disk** and 8 GB memory
-- **An OpenAI API key** (plus an Anthropic key if you want Claude to write the answers)
+- **An OpenAI API key** (it runs the search). To have DeepSeek or Opus write the answers, also a DeepSeek or Anthropic key.
 
 You do **not** need a Hugging Face account. The knowledge base downloads by itself.
 
@@ -36,9 +36,9 @@ The first start downloads the knowledge base (about 8 GB). This can take a while
 **4. When you see `YOUR ANSWER SERVER IS READY`, open the link it prints.** In the question window
 click **Settings**, then:
 
-- choose the **Answer model** (OpenAI or Anthropic) and type a **model name**
+- choose a **Model**: GPT (gpt-5-mini, gpt-4.1-mini, gpt-4o-mini), DeepSeek (deepseek-chat, deepseek-reasoner) or Opus 5.5 — or "Other…" to type a name
   (e.g. `gpt-5-mini` or `claude-opus-5-5`)
-- paste your **OpenAI API key** (and your **Anthropic API key** if you chose Anthropic)
+- paste your **OpenAI API key**, and your **DeepSeek** or **Anthropic** key if you chose one of those
 - click **Save**
 
 Now ask a question. Your keys stay in your browser and are sent only with your own questions.
@@ -60,7 +60,7 @@ You can leave `.env` empty. Fill these in only if you want defaults for everyone
 |---|---|
 | `OPENAI_API_KEY` | Used when a visitor has not entered their own key |
 | `ANSWER_PROVIDER` / `ANSWER_MODEL` | Default model, e.g. `openai` / `gpt-5-mini` |
-| `ANTHROPIC_API_KEY` | Needed if the default provider is `anthropic` |
+| `ANTHROPIC_API_KEY` / `DEEPSEEK_API_KEY` | Needed if the default provider is `anthropic` / `deepseek` |
 | `APPLE_KB_PUBLIC_PASSWORD` | Ask visitors for a password |
 | `APPLE_KB_VISITOR_KEYS=0` | Ignore keys typed on the website; use only the ones in `.env` |
 
