@@ -10054,6 +10054,109 @@
   "question_flag": null,
   "gold_group": "audited_v2_proposed"
  },
+ "e201": {
+  "part": "ext40",
+  "question": "How are cider apple varieties classified, how do they differ from culinary apples, and what should a grower know about sourcing cider apple trees?",
+  "gold_answer": "Specialized cider apple varieties have flavours, acidity levels and tannin contents quite different from common culinary apples. The classification system most commonly used in North America is the Long Ashton (English) system, developed at the Long Ashton Research Station in Bristol, England (similar systems exist in France and Spain). It classes cider apples by percent tannin and percent malic acid (w/v): bittersweets have tannin > 0.2 and malic acid < 0.45; bittersharps tannin > 0.2 and malic acid > 0.45; sharps tannin < 0.2 and malic acid > 0.45; sweets tannin < 0.2 and malic acid < 0.45. European ciders are usually made from bittersweet and bittersharp varieties, which are high in tannin (polyphenolic) content; tannins contribute complex textures and enhanced flavours. Ciders can also be made from dessert varieties and/or crabapples. The chemical composition of apples may vary somewhat with region, horticultural practices and seasonal growing conditions, and there is limited research comparing the horticultural and enological properties of cider varieties grown in the U.S. Highly tannic varieties are not readily available in large quantities in the U.S. More nurseries now offer cider varieties, but trees must generally be ordered 18 months in advance and the rootstock usually has to be specified; cider budwood for grafting can be obtained from the USDA Apple (Malus) Germplasm Catalog.",
+  "atoms": [
+   {
+    "id": "e201.g01",
+    "role": "core",
+    "text": "Specialized cider apple varieties have flavours, acidity levels and tannin contents quite different from common culinary apples.",
+    "change": null
+   },
+   {
+    "id": "e201.g02",
+    "role": "core",
+    "text": "The Long Ashton (English) system, developed at the Long Ashton Research Station in Bristol, England, is the cider apple classification most commonly used in North America.",
+    "change": null
+   },
+   {
+    "id": "e201.g03",
+    "role": "core",
+    "text": "The Long Ashton system classifies cider apples by percent tannin and percent malic acid (w/v).",
+    "change": null
+   },
+   {
+    "id": "e201.g04",
+    "role": "detail",
+    "text": "Bittersweets: tannin > 0.2% and malic acid < 0.45%.",
+    "change": null
+   },
+   {
+    "id": "e201.g05",
+    "role": "detail",
+    "text": "Bittersharps: tannin > 0.2% and malic acid > 0.45%.",
+    "change": null
+   },
+   {
+    "id": "e201.g06",
+    "role": "detail",
+    "text": "Sharps: tannin < 0.2% and malic acid > 0.45%.",
+    "change": null
+   },
+   {
+    "id": "e201.g07",
+    "role": "detail",
+    "text": "Sweets: tannin < 0.2% and malic acid < 0.45%.",
+    "change": null
+   },
+   {
+    "id": "e201.g08",
+    "role": "detail",
+    "text": "European ciders are usually made with bittersweet and bittersharp varieties, which have high tannin or polyphenolic content.",
+    "change": null
+   },
+   {
+    "id": "e201.g09",
+    "role": "detail",
+    "text": "Tannins contribute complex textures and enhanced flavours to finished ciders.",
+    "change": null
+   },
+   {
+    "id": "e201.g10",
+    "role": "detail",
+    "text": "Ciders can be made from specialized cider varieties, dessert varieties and/or crabapples.",
+    "change": null
+   },
+   {
+    "id": "e201.g11",
+    "role": "detail",
+    "text": "Apple chemical composition may vary somewhat with region, horticultural practices and seasonal growing conditions.",
+    "change": null
+   },
+   {
+    "id": "e201.g12",
+    "role": "detail",
+    "text": "Highly tannic varieties are not readily available in large quantities in the U.S.",
+    "change": null
+   },
+   {
+    "id": "e201.g13",
+    "role": "core",
+    "text": "Cider apple trees must generally be ordered 18 months in advance and the rootstock usually has to be specified.",
+    "change": null
+   },
+   {
+    "id": "e201.g14",
+    "role": "detail",
+    "text": "Cider budwood for grafting can be obtained from the USDA Apple (Malus) Germplasm Catalog.",
+    "change": null
+   },
+   {
+    "id": "e201.m01",
+    "role": "detail",
+    "text": "More nurseries are now offering cider apple varieties for sale.",
+    "change": "NEW",
+    "quotes": [
+     "With more nurseries are offering cider varieties for sale."
+    ]
+   }
+  ],
+  "dropped": [],
+  "question_flag": null,
+  "gold_group": "audited_v2_proposed"
+ },
  "e204": {
   "part": "ext40",
   "question": "What are the origin, parentage and general orchard traits of B.10 apple rootstock?",
@@ -10360,6 +10463,40 @@
     "quotes": [
      "The exception to this procedure occurs in southern nurseries where the trees are budded in June and forced the same year for shipment the following spring."
     ]
+   }
+  ],
+  "dropped": [],
+  "question_flag": null,
+  "gold_group": "audited_v2_proposed"
+ },
+ "e210": {
+  "part": "ext40",
+  "question": "How should crop-load management goals differ in a cider apple orchard compared with dessert apples, and how do European cider cultivars respond to chemical thinning?",
+  "gold_answer": "For cider apples, fruit size is not typically important, nor necessarily is reducing fruit clustering. The cider grower usually seeks high total tonnage of smaller apples with a higher skin-to-flesh ratio, preferably every year. Therefore aggressive thinning, and especially thinners that promote cell division (e.g. benzyladenine-containing materials), are not generally recommended in cider orchards. Many European cider cultivars respond little to most chemical thinners and tend to become biennial bearing regardless of the crop-load management applied.",
+  "atoms": [
+   {
+    "id": "e210.g01",
+    "role": "core",
+    "text": "For cider apples, fruit size is not typically important, nor necessarily is reducing fruit clustering.",
+    "change": null
+   },
+   {
+    "id": "e210.g02",
+    "role": "core",
+    "text": "Cider growers usually seek high total tonnage of smaller apples with a higher skin-to-flesh ratio, preferably annually.",
+    "change": null
+   },
+   {
+    "id": "e210.g03",
+    "role": "core",
+    "text": "Aggressive thinning, and especially thinners that promote cell division such as benzyladenine-containing materials, are not generally recommended in cider orchards.",
+    "change": null
+   },
+   {
+    "id": "e210.g04",
+    "role": "core",
+    "text": "Many European cider cultivars respond little to most chemical thinners and tend toward biennial bearing regardless of crop-load management.",
+    "change": null
    }
   ],
   "dropped": [],
@@ -11675,6 +11812,52 @@
     "id": "e234.g05",
     "role": "core",
     "text": "Common semi-dwarf rootstocks include EMLA 7, EMLA 106 and EMLA 111.",
+    "change": null
+   }
+  ],
+  "dropped": [],
+  "question_flag": null,
+  "gold_group": "audited_v2_proposed"
+ },
+ "e235": {
+  "part": "ext40",
+  "question": "What are cider apples, and how does growing them differ from sending lower-grade dessert fruit to cider?",
+  "gold_answer": "Cider apples are apples intentionally grown for the purpose of making cider (here meaning fermented, alcoholic apple juice and products made from it). This differs from the tradition of diverting lower-grade fruit of dessert cultivars such as 'McIntosh', 'Empire' and 'Honeycrisp' from fresh markets to an on-farm or third-party cider mill. Although most juice made into cider in New England comes from culled dessert fruit, many growers and cideries want fruit of specific cultivars that contribute unique aromas and flavours to the finished cider, or fruit grown with reduced inputs to meet economic or marketing considerations.",
+  "atoms": [
+   {
+    "id": "e235.g01",
+    "role": "core",
+    "text": "Cider apples are apples intentionally grown for the purpose of making cider.",
+    "change": null
+   },
+   {
+    "id": "e235.g02",
+    "role": "core",
+    "text": "Intentional cider-apple production differs from diverting lower-grade fruit of dessert cultivars (e.g., McIntosh, Empire, Honeycrisp) from fresh markets to a cider mill.",
+    "change": null
+   },
+   {
+    "id": "e235.g03",
+    "role": "detail",
+    "text": "Here 'cider' means fermented, alcoholic apple juice and products made from it.",
+    "change": null
+   },
+   {
+    "id": "e235.g04",
+    "role": "detail",
+    "text": "Most juice made into cider in New England is sourced from culled dessert fruit.",
+    "change": null
+   },
+   {
+    "id": "e235.g05",
+    "role": "detail",
+    "text": "Many growers and cideries want fruit of specific cultivars that contribute unique aromas and flavours to finished cider.",
+    "change": null
+   },
+   {
+    "id": "e235.g06",
+    "role": "detail",
+    "text": "Others want fruit grown with reduced inputs to meet economic or marketing considerations.",
     "change": null
    }
   ],

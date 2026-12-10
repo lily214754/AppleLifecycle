@@ -198,10 +198,12 @@ a7b6b70dda2ed764aa0cae1d147cd5a15f5a9fabbd370df932b9e53df8011ff0  Baselines and 
 b27071960f9ce1d538a624128abc87254b0f7d6799ecccbb6953db29f96429f1  Baselines and Comparison Setup/AgriGPT/prompts/e198.txt
 de12abb7ee55677e864865666436757b54dd125ff930f4d6d40b6ac365646301  Baselines and Comparison Setup/AgriGPT/prompts/e199.txt
 8d21daa6e0a4f2bf8ee82702d37f6635df9cae043cd2c54a28831f974fd1038f  Baselines and Comparison Setup/AgriGPT/prompts/e200.txt
+c9ba60dc9f8a6cabc8abeeb33ddea5ab7658e9d70b0ea884e6f4b00ace592059  Baselines and Comparison Setup/AgriGPT/prompts/e201.txt
 c9fb36e14917054bb3590b085c7b5b4c5481838f6e175c0b0d3973bb6f7643ed  Baselines and Comparison Setup/AgriGPT/prompts/e204.txt
 751ae18fd318e0457d7a2d56d3ea3c3ae0796c381f836ec162c7b946cbd7ab86  Baselines and Comparison Setup/AgriGPT/prompts/e206.txt
 0225476ae956e06e4372af4a4bb10259240140c84a1eeac3cf1c416e6f6f5478  Baselines and Comparison Setup/AgriGPT/prompts/e207.txt
 917a495b44f7a590a40a7843d8a2b4b6706d587ebe76a6e302158db4d1d332ab  Baselines and Comparison Setup/AgriGPT/prompts/e209.txt
+108e4e1e71076b539749cd26f17a8a3b1c27cf13b65f3301bd16c736ab4ab207  Baselines and Comparison Setup/AgriGPT/prompts/e210.txt
 be9f04679b91ed7eee2f615ae85254831c4b356da1779701757cc6822c43f916  Baselines and Comparison Setup/AgriGPT/prompts/e212.txt
 9069c6300ebb0e6de8e74f834c42f77095b46fa755feec0d07a499114f901414  Baselines and Comparison Setup/AgriGPT/prompts/e214.txt
 bf62e3faaf1dbbe3e52bd12ae2d9a6198d23325030dbd32255d5dcdfcc56971c  Baselines and Comparison Setup/AgriGPT/prompts/e215.txt
@@ -223,6 +225,7 @@ afc1ae63c24514a3da5deff8a524d54e151302e3e0ed63582dd51feab7bdcf2c  Baselines and 
 2e59f758ba17d83b3d3495af3c74768685fbe40ab5fa2d73302f81d1ab4273bc  Baselines and Comparison Setup/AgriGPT/prompts/e232.txt
 65f8ec918f50eb455485fc32c19bc76413f45b6bd8cf305fb60957ffa87f102e  Baselines and Comparison Setup/AgriGPT/prompts/e233.txt
 9ef793a38ae5a78e8dd46fcdbd9fb6542a7b2194c5f4355acdc4685d979a8fcf  Baselines and Comparison Setup/AgriGPT/prompts/e234.txt
+283ed703a76a07b965fa2ffe60746c3196726816a8195048415f4e23cca3b2d9  Baselines and Comparison Setup/AgriGPT/prompts/e235.txt
 ac8cae6a3893e358a67967812e28c8ffee31e65c9eb095c086a58262afd0c4e2  Baselines and Comparison Setup/AgriGPT/prompts/e236.txt
 3d98b2b10c6ebe3c9b68acfd80f8b2b9e639f4d0d91bc285282ff3d03c6d41bc  Baselines and Comparison Setup/AgriGPT/prompts/e237.txt
 7fc6340a0ebb5f7dd4c95d2bc147e8fde6f94c96cef76869ce2faa48c7883347  Baselines and Comparison Setup/AgriGPT/prompts/e238.txt
@@ -434,10 +437,12 @@ b16604361d6f0c97fcd39b3bdf63e471982c5a2e2478fd8d184641e9d207dd10  Baselines and 
 9a631877d8f46630d4ae1cb4555f0ca3d112dff2a2b39b495e60164be85e8ea4  Baselines and Comparison Setup/AgriGPT/request_records/e198.json
 16b49485f539b3392f2009b3fbfd42fe9895544c172a792ffe0b08cb33889686  Baselines and Comparison Setup/AgriGPT/request_records/e199.json
 486d279d2edec1eecc325c53a04235da7f8e20bccfa3ff77ee4252d516cf21a0  Baselines and Comparison Setup/AgriGPT/request_records/e200.json
+15b4bf2083acb2d6bc28cde45d8bd946d5f1d7598701b816133233cc8f9bb605  Baselines and Comparison Setup/AgriGPT/request_records/e201.json
 b71dca0948eed69d0f3ead50bf4f36b07bbf8d57ba788ef865ee79b49e95d967  Baselines and Comparison Setup/AgriGPT/request_records/e204.json
 bae34aec0894aa0231316b97b048053073cafe5c80ca7c244c1354be3336fa56  Baselines and Comparison Setup/AgriGPT/request_records/e206.json
 81c7428a67a302ec8f7cb0d6a2e7e9b5c761c0e853a754ea709ee3a6509b89f1  Baselines and Comparison Setup/AgriGPT/request_records/e207.json
 200759839826906ec790240823d358a80af456540b2d25059fce3178c21429c8  Baselines and Comparison Setup/AgriGPT/request_records/e209.json
+1479c50178def942424fc54325fb6e419f7938edd088fde65797985a27f474fc  Baselines and Comparison Setup/AgriGPT/request_records/e210.json
 e852bc2fb947830dbdf6830debb244dd83da14e266246637a811977cdee437d8  Baselines and Comparison Setup/AgriGPT/request_records/e212.json
 dc31d9a2d97b15f90b5fa7ef783f8781df9744962d910eb470c4e3a7c55c75be  Baselines and Comparison Setup/AgriGPT/request_records/e214.json
 eb641169a073e77624258ab7739294f6b6df21a4c0d6b4a74849950c07697d11  Baselines and Comparison Setup/AgriGPT/request_records/e215.json
@@ -459,6 +464,7 @@ f520d2d689773b527aba3e01dd0f3db775b57d8feafd4b2efc92c508c7c0f657  Baselines and 
 21abbe2e12ea173a9562949df36bf2b0e5ef9774bd0b3aa74b8883e689d3caa4  Baselines and Comparison Setup/AgriGPT/request_records/e232.json
 b8d9897fe6e36ac9233ea15e8760deafe557a7c6844da32d725daddc1ec8262c  Baselines and Comparison Setup/AgriGPT/request_records/e233.json
 554403aca1cb0498ddecd0e3151303ec6ff8b0591766dc2e87f1092f166e5b95  Baselines and Comparison Setup/AgriGPT/request_records/e234.json
+7bf49e4e782318a13559b5617fa265e2e68f3a0d2ec054df1d2180fe390fd781  Baselines and Comparison Setup/AgriGPT/request_records/e235.json
 f68360056b6fa29646f0c68f8d2ec2f67ace23ff8b657209e069733c3f856af5  Baselines and Comparison Setup/AgriGPT/request_records/e236.json
 25f92c66b67de9d2cdbd6210ddaa34ba43dbe539c3681ab280fe0db39ef54509  Baselines and Comparison Setup/AgriGPT/request_records/e237.json
 37330598cf7fb58342946f736fe6b02936a777f6e7a0911cad9a77f6eb095fa5  Baselines and Comparison Setup/AgriGPT/request_records/e238.json
@@ -670,10 +676,12 @@ a7b6b70dda2ed764aa0cae1d147cd5a15f5a9fabbd370df932b9e53df8011ff0  Baselines and 
 b27071960f9ce1d538a624128abc87254b0f7d6799ecccbb6953db29f96429f1  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e198.txt
 de12abb7ee55677e864865666436757b54dd125ff930f4d6d40b6ac365646301  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e199.txt
 8d21daa6e0a4f2bf8ee82702d37f6635df9cae043cd2c54a28831f974fd1038f  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e200.txt
+c9ba60dc9f8a6cabc8abeeb33ddea5ab7658e9d70b0ea884e6f4b00ace592059  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e201.txt
 c9fb36e14917054bb3590b085c7b5b4c5481838f6e175c0b0d3973bb6f7643ed  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e204.txt
 751ae18fd318e0457d7a2d56d3ea3c3ae0796c381f836ec162c7b946cbd7ab86  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e206.txt
 0225476ae956e06e4372af4a4bb10259240140c84a1eeac3cf1c416e6f6f5478  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e207.txt
 917a495b44f7a590a40a7843d8a2b4b6706d587ebe76a6e302158db4d1d332ab  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e209.txt
+108e4e1e71076b539749cd26f17a8a3b1c27cf13b65f3301bd16c736ab4ab207  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e210.txt
 be9f04679b91ed7eee2f615ae85254831c4b356da1779701757cc6822c43f916  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e212.txt
 9069c6300ebb0e6de8e74f834c42f77095b46fa755feec0d07a499114f901414  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e214.txt
 bf62e3faaf1dbbe3e52bd12ae2d9a6198d23325030dbd32255d5dcdfcc56971c  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e215.txt
@@ -695,6 +703,7 @@ afc1ae63c24514a3da5deff8a524d54e151302e3e0ed63582dd51feab7bdcf2c  Baselines and 
 2e59f758ba17d83b3d3495af3c74768685fbe40ab5fa2d73302f81d1ab4273bc  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e232.txt
 65f8ec918f50eb455485fc32c19bc76413f45b6bd8cf305fb60957ffa87f102e  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e233.txt
 9ef793a38ae5a78e8dd46fcdbd9fb6542a7b2194c5f4355acdc4685d979a8fcf  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e234.txt
+283ed703a76a07b965fa2ffe60746c3196726816a8195048415f4e23cca3b2d9  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e235.txt
 ac8cae6a3893e358a67967812e28c8ffee31e65c9eb095c086a58262afd0c4e2  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e236.txt
 3d98b2b10c6ebe3c9b68acfd80f8b2b9e639f4d0d91bc285282ff3d03c6d41bc  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e237.txt
 7fc6340a0ebb5f7dd4c95d2bc147e8fde6f94c96cef76869ce2faa48c7883347  Baselines and Comparison Setup/Claude Opus 5.5/prompts/e238.txt
@@ -906,10 +915,12 @@ f416183deb109d33b33137dcc0ec448064322133158e843db60910f23ca4dca9  Baselines and 
 777cfd753564b7dcdc4ec810be778f804b96f6f33989bf0b3c427e00542c5ad0  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e198.json
 474928a0a3e317da72ae392d7ac5fa35fa9098133b85247c5fe97d10caf78371  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e199.json
 cb7d978fd7536ca2350d32bf6bfe0eb74f3372c54d0818303e4074f72bfdb187  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e200.json
+f152c4131b0e75ebb177691eaf9955d5ccac24946aa49db858d4619da286f7ce  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e201.json
 e98d4b760d4b0d9245f5a7a16c37153cf71dfc460548f8523ebfa51435ffb287  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e204.json
 802d99d9efdc9823a6aee4cc69d011390d12be6b8b998dd7abfbbf3a543b952f  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e206.json
 02499119f8fa3af2c12107a46a6505fec56abf6147484114d4a58566020799da  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e207.json
 6c243e414dd0fe8bae8f65e8bd1f3f97ecda051cf2fa0ccd339eda2f304453ec  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e209.json
+1d8be343f8c2a4b4eb3f2cdc9b685012e1551b36cce0d380fa8188186652d071  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e210.json
 b2ae42888ba1063b7b99448332f372969bb6aeb94ba6061ebd85a721d71e18c6  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e212.json
 e8da499f9d4a1942a6d7d0d7dc9981986e785342e72191f4d44608a39ecedb6f  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e214.json
 2921f656e8a08aff4a1ed2d155f4fd48298bb5adbd867817bdf22ca5bda54935  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e215.json
@@ -931,6 +942,7 @@ e53eb5dedbcc5dd2683663bb2a76f7e07c1273f2c3067e39db380fa05e8f3c93  Baselines and 
 379793bade88fae8c4ecd3163ff2fad7d50da893d2c89397bcbfef3330774282  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e232.json
 b61afef6301db8450312bb3bd50c59520b8629433e1d33f130d33793680482ee  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e233.json
 379d19f264d67373c4c86b706505056d5b3369e4d1b8086465ae0d3f12524b3f  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e234.json
+4871157ec2401706504a42cc51201fa93bd341103c0f0468b6a8f0d6228f3715  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e235.json
 385c60ddda7e785819c37a41271499ecb610b52196563cba61ce370591923fd5  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e236.json
 7fddf5d902a6018c4ec512593f8496b2a2393c0638f63a4f961c52f8a1f185bc  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e237.json
 8f86fed88a192301165f0fbe2bd3a2c3017ed4dbbfbab45c027aec7b0b6c5a2a  Baselines and Comparison Setup/Claude Opus 5.5/request_records/e238.json
@@ -1143,10 +1155,12 @@ c715f7e74079102e502b81e80be6e51cc1efb7fc2040e9f3911937d13c8feff6  Baselines and 
 3903240e2d8daeb3c9c9abe43efbf031a0a7d1d4e5d281be747ce52b6fbecb89  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e198.txt
 b47ce557f1f155314d8154a7a26d7dabe8b47b5d0e0371dd915eb3ac0ea5a305  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e199.txt
 e1f242e3cf39e40faf981490d8705a6019c2035f806fe1c97f0278e996a2e20b  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e200.txt
+a3b21d7a04c972b1268f34fc97771b07f614cba1631eb65fc7f5ff8c8c4b1aaf  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e201.txt
 700a224e889c1fc8d7a7be3e58dc6de325edb12585f4890cc649f44ea76ffc4e  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e204.txt
 8d6ef24f6f67506e8337728016f88aaba7b9fc166b13e52a69944b96ff1d40de  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e206.txt
 58fbd8bf68e6e9ea614507d479010b175e1dad8a64dd7c4c852c322eca04e6a1  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e207.txt
 b59557d2b6cffbfb9ca26a6df786fc52a9427f72b593cce53392936658eaf4e0  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e209.txt
+0dccdff8cd8c411cbae38c4b9cec569bc2db8f6dd401f15918ee220173121fa6  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e210.txt
 c8ac9b1f89a13859f2db661d8dd5cfc76a30e991b4d65466271ee1453ef7614d  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e212.txt
 cdfb2c39e75c08090e7ddd27f4b6a8c506fdc233bebb727b8a24c0a9a327d52e  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e214.txt
 99de45bd360f937ad37d7a570331f94ba29f681c34937163b4b21734614fa909  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e215.txt
@@ -1168,6 +1182,7 @@ b9eee6d2ebdde2bef2746effedf6a1779eafeeec0cd7127c7d8f73b071b3154e  Baselines and 
 21de987577053395cfb4b54d6734fcdfea02e2804ed32f4b53f5c714d4343e76  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e232.txt
 bd04b9b86ec0a2cf4133a395be9ecc82f211377c03c4290cdc4f3d570b42a9b9  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e233.txt
 691233db3c4a31e65e517c88e79157e6a545388f637a57004b823cd88f85c486  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e234.txt
+d2ff69b2437bfea925bd8387821c6d563b9830d9745b905cf7eb9e5fabfa915b  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e235.txt
 55e01c1164af8d3409add5bdab9c45d8200829a5f1acd2dfd1728375cc1c1ba1  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e236.txt
 f6d60716c4384b9701f0acd161215f55b161e82dd8b14f548fbd463fec2d7c23  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e237.txt
 576d7696ca2043d6b207ebaf59ab7a553db6560657c7dda9ff935544b936bb51  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/prompts/e238.txt
@@ -1379,10 +1394,12 @@ e5e0e660207d666292b9d9eb1020e07aed1caf5e8b57365126559faaf64c1468  Baselines and 
 f07db2db534cecf9add5ebc4f44377efab5eb77cf7b20b151214066e7fa6f57d  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e198.json
 1d01ae3f97740293aff61ad99c96c961e35d3a4826211a9de2458b7e51052349  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e199.json
 74c2d0016c27beb17f05cb0854b024bb3ca01b912c6cf553e2587b09dde627ff  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e200.json
+f188eba6c2dc62e1a147f18c54a20ed03f3614b62483ea2009bc60c0f2d186d4  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e201.json
 127db0d28641fa89117b1ea5960c34b0266a0c393674b9bc569073f140f8b2be  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e204.json
 89b0fa886ab88314fc4a2b23034a773c5fb62fd5029661e2006111f19d3fef4d  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e206.json
 da5b6e5ca8e411e9d5978ac02c2d6ef3931b4e7c006be9fba06d343d5af8fb6d  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e207.json
 e4097e81812af71dd85246d82422bfefe7b3ed1df6625bda5a590af99a78401d  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e209.json
+f2720d1870db74fdddcee4649d6b18b5120ab26742c41cde00a0dd8ee13ec6de  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e210.json
 0282702b46fada2e8c6aef0c2e96515e316066ca6049c9200c1d70c465925f67  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e212.json
 fe206ccefdb2ebd222214249c8e3b3393fc807d9b62151771ffdf1a4e2844565  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e214.json
 e62a1d99a9fe4760a0c59360ee994e37e225ac4cae018bac49f4e0e657ba0f6c  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e215.json
@@ -1404,6 +1421,7 @@ cdcff0c4e3b5d71db06de2aab17fe0b5d4ec9bebd43d0e4279f2971c6ef1b88f  Baselines and 
 255f2b3beb3c0e1ef5002e67593c8a3942b3485ac036cb72034a97af2aacbccc  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e232.json
 39635b40df38000f5a8966f2cc64dd46bd50c7c328f19ebc11d2f42567a65171  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e233.json
 95c4a1543b35cceaefeaff01cdc90abe263ec2f4291a943562e7bcaa56d388e2  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e234.json
+9cd93e3413bc45219202dbb4055704fb3c3e4e721410ab4a66bc71c056e24b8c  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e235.json
 cc8aeb2ca0a18fad0d63962a69588f61a65d028e1b967873a99012fae89dc7eb  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e236.json
 107b4aad93c1e1801cbde3664a23d6217fa92992d0eb4af8c79c8a0074b2ad27  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e237.json
 d6d5165cbe2fcd2af23be5df4739d4a3d7d99ed5cd148c86a26da9df7f9cec5d  Baselines and Comparison Setup/Claude Opus 5.5 + Lifecycle KB/request_records/e238.json
@@ -1616,10 +1634,12 @@ a7b6b70dda2ed764aa0cae1d147cd5a15f5a9fabbd370df932b9e53df8011ff0  Baselines and 
 b27071960f9ce1d538a624128abc87254b0f7d6799ecccbb6953db29f96429f1  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e198.txt
 de12abb7ee55677e864865666436757b54dd125ff930f4d6d40b6ac365646301  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e199.txt
 8d21daa6e0a4f2bf8ee82702d37f6635df9cae043cd2c54a28831f974fd1038f  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e200.txt
+c9ba60dc9f8a6cabc8abeeb33ddea5ab7658e9d70b0ea884e6f4b00ace592059  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e201.txt
 c9fb36e14917054bb3590b085c7b5b4c5481838f6e175c0b0d3973bb6f7643ed  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e204.txt
 751ae18fd318e0457d7a2d56d3ea3c3ae0796c381f836ec162c7b946cbd7ab86  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e206.txt
 0225476ae956e06e4372af4a4bb10259240140c84a1eeac3cf1c416e6f6f5478  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e207.txt
 917a495b44f7a590a40a7843d8a2b4b6706d587ebe76a6e302158db4d1d332ab  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e209.txt
+108e4e1e71076b539749cd26f17a8a3b1c27cf13b65f3301bd16c736ab4ab207  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e210.txt
 be9f04679b91ed7eee2f615ae85254831c4b356da1779701757cc6822c43f916  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e212.txt
 9069c6300ebb0e6de8e74f834c42f77095b46fa755feec0d07a499114f901414  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e214.txt
 bf62e3faaf1dbbe3e52bd12ae2d9a6198d23325030dbd32255d5dcdfcc56971c  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e215.txt
@@ -1641,6 +1661,7 @@ afc1ae63c24514a3da5deff8a524d54e151302e3e0ed63582dd51feab7bdcf2c  Baselines and 
 2e59f758ba17d83b3d3495af3c74768685fbe40ab5fa2d73302f81d1ab4273bc  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e232.txt
 65f8ec918f50eb455485fc32c19bc76413f45b6bd8cf305fb60957ffa87f102e  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e233.txt
 9ef793a38ae5a78e8dd46fcdbd9fb6542a7b2194c5f4355acdc4685d979a8fcf  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e234.txt
+283ed703a76a07b965fa2ffe60746c3196726816a8195048415f4e23cca3b2d9  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e235.txt
 ac8cae6a3893e358a67967812e28c8ffee31e65c9eb095c086a58262afd0c4e2  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e236.txt
 3d98b2b10c6ebe3c9b68acfd80f8b2b9e639f4d0d91bc285282ff3d03c6d41bc  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e237.txt
 7fc6340a0ebb5f7dd4c95d2bc147e8fde6f94c96cef76869ce2faa48c7883347  Baselines and Comparison Setup/DeepSeek-V4-Pro/prompts/e238.txt
@@ -1852,10 +1873,12 @@ ccd0b17745f96e3feca2c3307c1df5b8e126c1d1affd29cb887adcc0b281eaa7  Baselines and 
 aea71233c83987072554da7314693a1adb190647738d4c2ca82294268385f723  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e198.json
 53228ae5b2d6680c1927eab2142db284f5a9bc99ded2224451e993f79c8ae692  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e199.json
 8b978d0c4225821e7aacdfea85326f870c7868939b7440daca618b58d36fce4e  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e200.json
+c720a2cb77171fabff1d0635998ce62d936193367a87f00079a97f726da9bb97  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e201.json
 296c1fc48b4cec375deacb89d6611b84d8a1640d5982b7b0713bcc0e1fc4abb9  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e204.json
 f7007c2af8409f1f7fb23dbb933cfc2c619ce17877dde8ba8c5ac211474b4845  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e206.json
 4cb17010ac0c5985f5ee2421ad8baab2ffb85b28dce742a995c9ba534dd78ae1  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e207.json
 68f83539b9e720aad0eabbb4e52cc54fc93b8023182d003ba6743f76f041f23a  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e209.json
+c469f16d0fa28e551987cbdaad8331088d82b48ecb7a470b1860456188316262  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e210.json
 87ade11eaf392b552684f867d678ca7b445c41886be1af9261bbf4359b3da2df  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e212.json
 9c4f3143401e9c2b29a46930045cf45702dcd967161afda4f94252224ee900dc  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e214.json
 fbc0552746c250c043a20d6b7b5a78dbb6e778b5530a3606dedae099276c610d  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e215.json
@@ -1877,6 +1900,7 @@ e463e3c6bef5145e93717f0dd6c427989311b9849bc45aa21c0712fd84fa135a  Baselines and 
 a6a71c7f12c73ec95493761d869af0853c2ff751f6c7d3c84a7e1ed7b3a13818  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e232.json
 01c76d81cd68d7f81e7d8c144900d098a31f450ebe0e99bdae7edeb846480105  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e233.json
 a17800cef2de49b043773d4b97be61952d932389c4eea08a8c3e587d79a5d1ca  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e234.json
+6a72c88a07fda07790829a2ec3aa44ef7e1b6c11c847f5a5ac433ca61ae44ebd  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e235.json
 08ca652adf458fa41ca8aa3cf5867135a891f20101bc0cf127dbfe834ab4b0dd  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e236.json
 edc8ef0de91801ceeec70852db760b40d9f70b5c36f3e30768e6a211fe275af6  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e237.json
 5c386b49184105df03d5623da513f3d1a33ed119a1e15f1d60a2c9a170323d3c  Baselines and Comparison Setup/DeepSeek-V4-Pro/request_records/e238.json
@@ -2089,10 +2113,12 @@ b3e5af0ddab8c85ae9adc2ea39df282ed6a5f800274bc5a6e9a6591c0de4ed8d  Baselines and 
 5f6f95a7a8d49401aa5bcc87967eedd67e335eeb985382d72abd57841345f8b5  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e198.txt
 c4cacb8fd07243b336bd11c0a958a50300df8457f42378f3089d382f371aefb1  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e199.txt
 03079b6c2c8b94131039ebc2e955dc2308cb72801465a2cbac0d45f1af1deae8  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e200.txt
+d8d3f133f2383c077e9ee70ea6434fc68b26b1bcd70ebd82cc575e7c46274dab  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e201.txt
 12a63b7b57bc95d94e1281fb9dc23fd70e18b7e9800cf3a77a6f568c355481a8  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e204.txt
 929143ffb10265c96af21a2f7efeff774b5f8a838c793d44a1df6ba79676041a  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e206.txt
 747ec4973459725f116b23bf90fe01b3732bd246466c8e99dd27f9b91cf8a5b9  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e207.txt
 1918eb526ae492064a62f6209a26c9de9d361fb1a36f59b2fa8d83332d53ae8f  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e209.txt
+b5c0c8b680e7b5a1cf8c1897610b0c7bdb06017b80a8dbf908d4aecdf2a89499  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e210.txt
 483bd923bad94f6b06a3b1e47e9105dc6bddcb3a505d32b652905623cd92e2e9  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e212.txt
 d8f8c30af29abbea07e36223abb26665c463e6c2d6ee2692d29b59998690d0a6  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e214.txt
 399a49f3c4bbdd8f3218f084fee938da25c531dd80642a4fdb15d7b05fbef3f6  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e215.txt
@@ -2114,6 +2140,7 @@ c2204ee902f7a3feb7cdb6d59442304668b78f9c60656aade386237f9415df3e  Baselines and 
 cbf31fb893090f634d0e419df56169c7f820de1210fae12a9309b1a7b8a51390  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e232.txt
 06fc3798c5c7a136aa7889b0add6dabca24555a1df905907fd901e6c2c683f2a  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e233.txt
 2c0c9ed3d99c1428b2171f5a2a7fed986e49a4cd9f193f94dff8dcd546577b30  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e234.txt
+d0db2eaa8dbca0eb30b859829c7e9c05e2966fa29ad129d1c9996e73c4f0d01a  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e235.txt
 74560ddb23f8af9a1518dd7b03cda4eeccb7b455e5927ba0ea9676f51d132b16  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e236.txt
 7df995f3745d577ac5b37a00acbcd1e79b64cb135e57f8445757a4f8a3fee1b6  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e237.txt
 819772ff1264cedb13ebe0dd28bb15139f37338e436cb37e5c7f1f65bba52ff1  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/prompts/e238.txt
@@ -2325,10 +2352,12 @@ cd1b73b6373897dda73df6278cdea0d0b32cbb32ac8057cd8258620bb991c358  Baselines and 
 280211c4997fd7295ee37b104734a8660cbe241a792d6b2760828416f00c6860  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e198.json
 f528e8b8f5f5ae8c865806514968ef451a5b9d39d39c453fcd220e2d64cb9b26  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e199.json
 570dc5bee4903f785d5aff8bd20b624aeb3d0d02ebdf66a37c269c5c2d7cbaa9  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e200.json
+5b656415f89b6608f7503b6cce69d2a82e5aee997fcd03de1f1b8a7a3419d5fb  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e201.json
 12b4118c102a593f1244d2e0fab0bfd64378f7bcf749f6b31c5cc684b428dd9d  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e204.json
 adda3d89e6e7c946eb743cc1c2a453448e410ce47bb8acef18e114bc5bd6c627  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e206.json
 4e3bf4e41069c3b87af6f8fb789254f70bce8892e9102496dae66b482158a954  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e207.json
 3b8b8db85d135e6d700abb2ca871ff9ae4756fb96c36ce1dae973a0addaa96ce  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e209.json
+ba2964490b11336ff11057e483db56f9a64c43212730618c72e17f7b8d47ed19  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e210.json
 dee12b58fd962ee130030169b871cd042484581a39ef723f090c8a7e15a291aa  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e212.json
 1d32c86ec15a54b978b11892801cbf2123eb7542e781f8d7845722fbb2ce0b35  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e214.json
 ee9382513af2ce1fe58ebdfb632483401a8ded7300dbdde16e02e6e1843c1136  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e215.json
@@ -2350,6 +2379,7 @@ f9f5bcab6ee3e860d7236680c715e086aac6596acac888635db2b080068edf71  Baselines and 
 c3ec4b6b74cfeee1470d4dd5e18bbde9e0b259febac0e97993fcb904ab5d7ced  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e232.json
 f7182d00942099dfdae5b6b5fe5b53502b922640a340265c0749a1abb23cd0f3  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e233.json
 52adc3c2977b012f0b7724a3bc5ee73f7dbfbb56d0966285aa53441cdee50ace  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e234.json
+2dd37cd73848c0491f239f9eb95d48fc676dd7e511d793ff0229d4a682c790d4  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e235.json
 0ea443090483e9083216308b82a281f06ef42961d8e0a592e76c216acaf53d4f  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e236.json
 03d648d582f4e1e29d0f5e7804e2c8254ae76d1d18d18177be546685680a4904  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e237.json
 e7859d24e0228df7a44329c3cc92f79d5d8387c6ebd89e67ee9e4853845bf6fd  Baselines and Comparison Setup/DeepSeek-V4-Pro + Lifecycle KB/request_records/e238.json
@@ -2562,10 +2592,12 @@ a7b6b70dda2ed764aa0cae1d147cd5a15f5a9fabbd370df932b9e53df8011ff0  Baselines and 
 b27071960f9ce1d538a624128abc87254b0f7d6799ecccbb6953db29f96429f1  Baselines and Comparison Setup/GPT-5-mini/prompts/e198.txt
 de12abb7ee55677e864865666436757b54dd125ff930f4d6d40b6ac365646301  Baselines and Comparison Setup/GPT-5-mini/prompts/e199.txt
 8d21daa6e0a4f2bf8ee82702d37f6635df9cae043cd2c54a28831f974fd1038f  Baselines and Comparison Setup/GPT-5-mini/prompts/e200.txt
+c9ba60dc9f8a6cabc8abeeb33ddea5ab7658e9d70b0ea884e6f4b00ace592059  Baselines and Comparison Setup/GPT-5-mini/prompts/e201.txt
 c9fb36e14917054bb3590b085c7b5b4c5481838f6e175c0b0d3973bb6f7643ed  Baselines and Comparison Setup/GPT-5-mini/prompts/e204.txt
 751ae18fd318e0457d7a2d56d3ea3c3ae0796c381f836ec162c7b946cbd7ab86  Baselines and Comparison Setup/GPT-5-mini/prompts/e206.txt
 0225476ae956e06e4372af4a4bb10259240140c84a1eeac3cf1c416e6f6f5478  Baselines and Comparison Setup/GPT-5-mini/prompts/e207.txt
 917a495b44f7a590a40a7843d8a2b4b6706d587ebe76a6e302158db4d1d332ab  Baselines and Comparison Setup/GPT-5-mini/prompts/e209.txt
+108e4e1e71076b539749cd26f17a8a3b1c27cf13b65f3301bd16c736ab4ab207  Baselines and Comparison Setup/GPT-5-mini/prompts/e210.txt
 be9f04679b91ed7eee2f615ae85254831c4b356da1779701757cc6822c43f916  Baselines and Comparison Setup/GPT-5-mini/prompts/e212.txt
 9069c6300ebb0e6de8e74f834c42f77095b46fa755feec0d07a499114f901414  Baselines and Comparison Setup/GPT-5-mini/prompts/e214.txt
 bf62e3faaf1dbbe3e52bd12ae2d9a6198d23325030dbd32255d5dcdfcc56971c  Baselines and Comparison Setup/GPT-5-mini/prompts/e215.txt
@@ -2587,6 +2619,7 @@ afc1ae63c24514a3da5deff8a524d54e151302e3e0ed63582dd51feab7bdcf2c  Baselines and 
 2e59f758ba17d83b3d3495af3c74768685fbe40ab5fa2d73302f81d1ab4273bc  Baselines and Comparison Setup/GPT-5-mini/prompts/e232.txt
 65f8ec918f50eb455485fc32c19bc76413f45b6bd8cf305fb60957ffa87f102e  Baselines and Comparison Setup/GPT-5-mini/prompts/e233.txt
 9ef793a38ae5a78e8dd46fcdbd9fb6542a7b2194c5f4355acdc4685d979a8fcf  Baselines and Comparison Setup/GPT-5-mini/prompts/e234.txt
+283ed703a76a07b965fa2ffe60746c3196726816a8195048415f4e23cca3b2d9  Baselines and Comparison Setup/GPT-5-mini/prompts/e235.txt
 ac8cae6a3893e358a67967812e28c8ffee31e65c9eb095c086a58262afd0c4e2  Baselines and Comparison Setup/GPT-5-mini/prompts/e236.txt
 3d98b2b10c6ebe3c9b68acfd80f8b2b9e639f4d0d91bc285282ff3d03c6d41bc  Baselines and Comparison Setup/GPT-5-mini/prompts/e237.txt
 7fc6340a0ebb5f7dd4c95d2bc147e8fde6f94c96cef76869ce2faa48c7883347  Baselines and Comparison Setup/GPT-5-mini/prompts/e238.txt
@@ -2798,10 +2831,12 @@ e4b5636937d88d08d15e7b7de1400ce302b95c5cd925feb216dcdc2c27bee023  Baselines and 
 d708a6b38c7f9bd3c8aa361bc4525ed5246bbf0c81c1bdf2b2354dbe14083b48  Baselines and Comparison Setup/GPT-5-mini/request_records/e198.json
 1da210427512df15bc3d750e063b46dad461831803b18601be44337542fda258  Baselines and Comparison Setup/GPT-5-mini/request_records/e199.json
 2aaa41b92b18cfb30fa25ae1c59855c83528d9db4f154f257eaec538e1efac2f  Baselines and Comparison Setup/GPT-5-mini/request_records/e200.json
+9f70c087b90b737617857c6df0643666ae7d04c62ab6afce2c25901d230b0023  Baselines and Comparison Setup/GPT-5-mini/request_records/e201.json
 2edfe2dd3aa51979da102c557f0064e137f36025634711d1365059415e02fe5b  Baselines and Comparison Setup/GPT-5-mini/request_records/e204.json
 bbd29faf931e22886a3084d4d398ed9eb69b27adff154b37ca029233a443ba6c  Baselines and Comparison Setup/GPT-5-mini/request_records/e206.json
 23dd895fb909fdaf256f9b7116b7242cc5b5f52ecbf65d24f0b755897682bc15  Baselines and Comparison Setup/GPT-5-mini/request_records/e207.json
 6e2435dda9589a52b6edf48bea81c2b2573b9af7596c145126ebc547a4d2d361  Baselines and Comparison Setup/GPT-5-mini/request_records/e209.json
+2d5af4dcb7e7647fd65b09bf630020740a06fc24c6927c5b83a4a8181bdbe953  Baselines and Comparison Setup/GPT-5-mini/request_records/e210.json
 29d8af92a95e7c27caff22e0d2b573b87f4fd093c93862f5b62caf30c513ac56  Baselines and Comparison Setup/GPT-5-mini/request_records/e212.json
 bea4a32011c462dd7f88122554b66f704b9a436a3d9dd6a47c05ca1b9da1f521  Baselines and Comparison Setup/GPT-5-mini/request_records/e214.json
 033c131418539ac6ccef6cafff78df4f8695a136b16c856509b6aaea3a3e0981  Baselines and Comparison Setup/GPT-5-mini/request_records/e215.json
@@ -2823,6 +2858,7 @@ d4715fc70b63c8fbdeed5243231bb25a05fa355a4041c835df5189eb1c4e4813  Baselines and 
 6ce372b8fd76b14c45ea8e1f574434a1637d10718d17beacd76660795e55020b  Baselines and Comparison Setup/GPT-5-mini/request_records/e232.json
 2a89bac08287a670e21a68981f049a952546fa0da102a03e3cf17cbeed4e7728  Baselines and Comparison Setup/GPT-5-mini/request_records/e233.json
 5b1d1e4781260442f18029da800b125f1c6f64d079768710eee317113376c8b9  Baselines and Comparison Setup/GPT-5-mini/request_records/e234.json
+2570e083b7dbbd7053bc8da3b242cc695ad0131e46b86fef491a6d2278c16d6a  Baselines and Comparison Setup/GPT-5-mini/request_records/e235.json
 39ea332e9f2e5d61405167aad3b201b02f8f0fd3c50b83b9355e6e4631824977  Baselines and Comparison Setup/GPT-5-mini/request_records/e236.json
 9df7248a6f4f83bbfcbf277de86b9a0711959ec0fc65e791ec402e6850307575  Baselines and Comparison Setup/GPT-5-mini/request_records/e237.json
 55a3c5d0fe4ff38c9ba02cc59db8e4cdc43f017f3f9f1d5c1666002648a050b4  Baselines and Comparison Setup/GPT-5-mini/request_records/e238.json
@@ -3035,10 +3071,12 @@ c715f7e74079102e502b81e80be6e51cc1efb7fc2040e9f3911937d13c8feff6  Baselines and 
 3903240e2d8daeb3c9c9abe43efbf031a0a7d1d4e5d281be747ce52b6fbecb89  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e198.txt
 b47ce557f1f155314d8154a7a26d7dabe8b47b5d0e0371dd915eb3ac0ea5a305  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e199.txt
 e1f242e3cf39e40faf981490d8705a6019c2035f806fe1c97f0278e996a2e20b  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e200.txt
+a3b21d7a04c972b1268f34fc97771b07f614cba1631eb65fc7f5ff8c8c4b1aaf  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e201.txt
 700a224e889c1fc8d7a7be3e58dc6de325edb12585f4890cc649f44ea76ffc4e  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e204.txt
 8d6ef24f6f67506e8337728016f88aaba7b9fc166b13e52a69944b96ff1d40de  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e206.txt
 58fbd8bf68e6e9ea614507d479010b175e1dad8a64dd7c4c852c322eca04e6a1  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e207.txt
 b59557d2b6cffbfb9ca26a6df786fc52a9427f72b593cce53392936658eaf4e0  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e209.txt
+0dccdff8cd8c411cbae38c4b9cec569bc2db8f6dd401f15918ee220173121fa6  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e210.txt
 c8ac9b1f89a13859f2db661d8dd5cfc76a30e991b4d65466271ee1453ef7614d  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e212.txt
 cdfb2c39e75c08090e7ddd27f4b6a8c506fdc233bebb727b8a24c0a9a327d52e  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e214.txt
 99de45bd360f937ad37d7a570331f94ba29f681c34937163b4b21734614fa909  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e215.txt
@@ -3060,6 +3098,7 @@ b9eee6d2ebdde2bef2746effedf6a1779eafeeec0cd7127c7d8f73b071b3154e  Baselines and 
 21de987577053395cfb4b54d6734fcdfea02e2804ed32f4b53f5c714d4343e76  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e232.txt
 bd04b9b86ec0a2cf4133a395be9ecc82f211377c03c4290cdc4f3d570b42a9b9  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e233.txt
 691233db3c4a31e65e517c88e79157e6a545388f637a57004b823cd88f85c486  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e234.txt
+d2ff69b2437bfea925bd8387821c6d563b9830d9745b905cf7eb9e5fabfa915b  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e235.txt
 55e01c1164af8d3409add5bdab9c45d8200829a5f1acd2dfd1728375cc1c1ba1  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e236.txt
 f6d60716c4384b9701f0acd161215f55b161e82dd8b14f548fbd463fec2d7c23  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e237.txt
 576d7696ca2043d6b207ebaf59ab7a553db6560657c7dda9ff935544b936bb51  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/prompts/e238.txt
@@ -3271,10 +3310,12 @@ f9a2e193293309cd1a6b745d5208525719c04552499acafcdf2e40057c57d26d  Baselines and 
 23dccecc45a9a66c22b3fcd71cb13fe4a841904542f0d5d35245000cb0a97bef  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e198.json
 13c71d561b1f2e65d3fa4792c00aa6a639a60fdc6a3380f2ede1eb9d91099e67  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e199.json
 0e42d6d135a461b655b7cf51645538831bfe557a0047f9c9237bdbc9fbdb1f0c  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e200.json
+86d73cf50cc434726fd3e1ca11606f83d0a7905b875a28beaaa1e5b8028ad6b7  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e201.json
 a7430fb2d3697f7f6562e1f1cc0bed9524ed557571af37b121df20ebf7df5cab  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e204.json
 eae07cc1310ced24647dff0a25f594b902dd452f82a5604915f1aac8d5a101cf  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e206.json
 2c0967b075af0d93b30cf63928afa35cb007d4e2c9dfa688f07d8c3ee78e5e83  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e207.json
 f670a1fdefd9382215af8b700c9d4deaaa6ca97d555e02a86c7b15b10ead35d8  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e209.json
+4c4271c8d2fcea320cecab3d62188f430cd034667f4aae06a1089a14497db2ea  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e210.json
 3b8f84fe7526bee438c9cfd7fdf15a2ef80f6d7695a92657781b192de683fc3e  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e212.json
 5ae5134f2b847233455b2f2540ac189e0dd63f8204592d41d0bf70d7fdcb4a67  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e214.json
 9a3de927fc8ad1252b0528cbb852f68dd018a0d47a491d8eaeb6421fa704b7d6  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e215.json
@@ -3296,6 +3337,7 @@ ced12a968985b90216a16eb739ab57389f9e9f0edf381ad7ddc5d0321cea2652  Baselines and 
 b8322913f8ccf346c3a294abd28ead267778fd2d3d37949ecc4b3dae1954c054  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e232.json
 80c2fce97b872d3c5feca6e8d3fa1c7150a45a740ed26fc6c690d93cc50e58d5  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e233.json
 b2d6574323f9b8eed0119f1f317cd300a0c1cb5fba083bb5e1210e5f02238881  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e234.json
+14790f8d3f404e00d6f36e2487a0e03c92264647365f5d7300087c35c33b5669  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e235.json
 deb22d227f0097d4befcdd961e281feea8ba64bc4f963f5b9fc51f2f5b35b014  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e236.json
 c64f8ecd3558d756d80ab031cfb0c6d7b7e48e7b701f1f850f8256cdfca67b31  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e237.json
 53edc7b7a4c0e81fcc3dd8720f19be82ba39741a96f829222b9a6bde7542ccc5  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e238.json
@@ -3308,8 +3350,8 @@ c9afa0b01efafaf4c1ed0685596d9f9f5c95fc2c4e9d44b65c77f00d6effd672  Baselines and 
 18027af3d4276eb5ccf3f21699c25e3c886bfd6e445f38d509757978b7c155c0  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e246.json
 2086d151a43e14e5ddfa8385af77ee851bc0cd4d16cb43a768cc9de944a9a6e6  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/request_records/e247.json
 97cfb286bdd62634b770db6ad85b00c633bc5fafb6e9624189d041f03f1cc781  Baselines and Comparison Setup/GPT-5-mini + Lifecycle KB/run.py
-872850aa7f15e1eb5c938624994c7aaf7a70be46ab8f81a9c9335cc540b806bc  Baselines and Comparison Setup/README.md
-7465399b93ff38687b27d3b80e484b69f567d55a4d387b0c96cd94f33dcb6169  Dataset/eApples benchmark questions.csv
+c102c4c5621f95929e30558d57b132b67bd40118718f7751f864a8d37b82f0fb  Baselines and Comparison Setup/README.md
+ef3157d09d080e284914b67c5c428ea19f64680c4ba1748a70d5404b829e098d  Dataset/eApples benchmark questions.csv
 3b2bfea2b343552b43b22c565b83a908e76d2efb87e1687a252501c8028e8c87  Dataset/eApples source pages/e001.txt
 e46f9372a4662bd5fe1c20b796af77b87cdb4a978c3e9449d52bdf09797cfc26  Dataset/eApples source pages/e002.txt
 2a68b0dc49a8f2fcc5e24d0a94077ae605c3de06c2b2572c737fdbb489fe426b  Dataset/eApples source pages/e003.txt
@@ -3510,10 +3552,12 @@ ea2c2c5afd8f7fb5d1524c226f9e9b6c8868ed1f2376c2a7e4ca6add0584c486  Dataset/eApple
 2926a16ee0fd379562f5de71060629c312c3b6d175677554b8f65db5c7983c1d  Dataset/eApples source pages/e198.txt
 316af320026035bfd85fa03f6146fd1381990ae053c5cfd49fe6967dee5cd310  Dataset/eApples source pages/e199.txt
 ed310bf62045a5ef9b488737fa20bc7822238932886daa600cedae9df475cec7  Dataset/eApples source pages/e200.txt
+9249894cfccc516e6e5a00800731a5db13127fb869ce43db40f54d129bd98f5d  Dataset/eApples source pages/e201.txt
 19fef72296b6bf29ce6763fe356719c8c8f47e44cb80dfb881d37837ba8e58b9  Dataset/eApples source pages/e204.txt
 4299945ad498a1bcecac968f6250d1a0e935d09f1ac904924fb1ef327c81d418  Dataset/eApples source pages/e206.txt
 246470d6870c0a1df111ae89dcd6c262d48f1a5d674ed31479a2c0cd725a6576  Dataset/eApples source pages/e207.txt
 4f6ebc398925d5d828b37b4af4781b488350e85715fde618be46659f765c39f9  Dataset/eApples source pages/e209.txt
+4bb97f5334006a5c4be6030a35e6498753617b03597dacf252c42207150ffa76  Dataset/eApples source pages/e210.txt
 d1ba43b9858fb361ef105f7c5f6b06efc683aef4bd0e06aebc81b9b19004b9a1  Dataset/eApples source pages/e212.txt
 5c0a23d69558d0431d0edc5f8f1614be117515c13122419059a29de9eed89f79  Dataset/eApples source pages/e214.txt
 1f41c3a4a988720824b61cf3ca53155ef8ee9b05dc8b53754ccfbb8a193a9be2  Dataset/eApples source pages/e215.txt
@@ -3535,6 +3579,7 @@ f7b6691afff4dbe3057c79d3a7d7107739fe0f5fc71beeac83c94d105b4bffd9  Dataset/eApple
 9229f1ee3302a6aa737b498ab99c373f35a62df1ca47abd58359e1541a2fdf6a  Dataset/eApples source pages/e232.txt
 64db616d9eb7fffad9120e9c5915cd0363ea8e0e4fa8d39ed8efdbcd921a1bbf  Dataset/eApples source pages/e233.txt
 303f57030030f128629751e2117d5ad7f99dea79b2bedd6262008cb5be198d26  Dataset/eApples source pages/e234.txt
+f160b49bb9c481355ba236ca3219b7e492889ba0ce1b0f2ea9148ccc9e9cf996  Dataset/eApples source pages/e235.txt
 2cf696bed27ca07f7f6e12d7889f1bfd0e5aa1570a2da33d624876527bc8b4e6  Dataset/eApples source pages/e236.txt
 eca46f12a5dd6bec30d26cf387d5c5cdb0b1e4e311cceba6cca64d6dd8103b8a  Dataset/eApples source pages/e237.txt
 81c1d907250f72aef066377c083de7220b540360f555bdf541b96e8c080110e5  Dataset/eApples source pages/e238.txt
@@ -3546,8 +3591,8 @@ e34bfea073c3eec4ba98b3889ea707f27142b18d55be6c0f8cd9a487c07a39c7  Dataset/eApple
 f720424969121a7a9063275b0a945e43f25326ae6fe7699a49e3c3b3f0aebf6c  Dataset/eApples source pages/e244.txt
 a332e58e9d2af0d318fd396d69e482831f495ee266912c6927b359ed0546d7e5  Dataset/eApples source pages/e246.txt
 6ad1863ecda77c4677a46d3f241f2e2ac23f538bcd0156ff5876730b4cd17d0b  Dataset/eApples source pages/e247.txt
-993b014b6db563996afa925fd81d1eec8c328226acc3bcd4ec2fc9434e06b355  Dataset/ground-truth claims (judge copy).json
-a470ef5f44b46a4640a211fd0fe41f3376bcbcff9295ce684b3f665105e174b7  Dataset/ground-truth claims.csv
+d92cb0bd6e87b2a1119b952f989290170a9b1af3442caa6218bc0b0e290a941b  Dataset/ground-truth claims (judge copy).json
+d7ed585924c1d4332e50a80961917595739a1f827f32a0586ad863fd273d0f3d  Dataset/ground-truth claims.csv
 9eba0bf4ce589b27518e53caca773c3d03c2ca2ccfb3c996de7aad1f3bfd0b29  Lifecycle KB/CLAIM_SCHEMA.md
 d0f926bc2873d2018db3ae4a41fbc5384c9e9a0bfd030cc7148e908fc473a92d  Lifecycle KB/FRAGMENT_SCHEMA.md
 42e1b26bf1dc0ff173b53fe966f69c43a8854d220f9e121fd79783946976397a  Lifecycle KB/KB_STATS.json
@@ -3557,26 +3602,26 @@ d9374d993d15e62d5c38ae55df5b3d01d5db5281e2c6d21c6432402f77387ddb  Lifecycle KB/S
 147e4b29964197565bcb2614f501721cf7aaa73b4ce21b3c927e68d29d2a00b5  Lifecycle KB/sources.csv
 51296d5feea4d96b1a851b936a314866dc81213cb54c3294afb280a1c9ccca89  Metrics/JUDGE_BRIEF.md
 3f73f43b422a43da2149bd2299a64cfe0e462c68a93ac5f16df071239d8066cc  Metrics/RAG_ANSWER_EVALUATION.md
-26c7d71400ae725b7cba2e4e7c25f6a89bf375b97b212443e43a48a439fb9236  Metrics/README.md
+70d07e7f60636d2bd8094c7176c7de8a2d71b8edfa40479e65cee857863509b4  Metrics/README.md
 4bd09d4eec16a4bc8e7b5cfe04aebb97855a7f430012325483b3ef5e4ffdcf58  Metrics/WEB_REVIEW_BRIEF.md
 d87e4820d3d2ecfaa5f59f52b7c2f1208720053999a31da1c6fd4dd07729d9ba  Metrics/judge_and_score.py
-fb05e131394450296a3174546de767eb5bd4c556045ac2954691dba341abaddb  README.md
-019fedfa4575afc8456ae80667b8a0316bf4553ef0184548df79eb3c34277e57  Results/ACC per question.csv
-70efb1599792bd108a36fc88c4fa346b56897893c638fdce862790e5f5d24632  Results/AgriGPT.csv
-a86234c5175f1fec8c2b4f6d73c75cc9d62a197ccee698df3cfbbb563046b926  Results/Claude Opus 5.5 + Lifecycle KB.csv
-123cab1051b59760316bf98bbe2e06885c8a9471d59dc58d502b8960929d517f  Results/Claude Opus 5.5.csv
-4e897d9ff86021f50b9c78ac92e5a36d3dffc5f53e778c6a38ce4c8c0ac24bd0  Results/DeepSeek-V4-Pro + Lifecycle KB.csv
-87b52d69921f9b43bdf7fa11c728281700cf39d148129974a0f1f23404ec774c  Results/DeepSeek-V4-Pro.csv
-95ca202f563a0b3f52b2d0d3cf5d98ae7890365c8f48f80d00dd9a4e905109ac  Results/GPT-5-mini + Lifecycle KB.csv
-81bede12ab37bcbc7439dd9a0394371e813a20cb312dd9d3894da904e4b86c61  Results/GPT-5-mini.csv
-1d6df422dec3a18f5e48ec845fedea6f03446a4ad229317160ea3dc7978c97fc  Results/all systems.csv
-9b87783f312418fd755a637db763c7964628f4ffeb9e9e2f4003d45bfc432168  Results/judgments/AgriGPT - judgments.jsonl
-0464082e853912f09d873c65a1e3b77c9af1fb9cceeb6f2e7743b8e60fd5cc44  Results/judgments/Claude Opus 5.5 + Lifecycle KB - judgments.jsonl
-a1db47597ee1b9ecd2f44ffacb7afb0d8119177edccb5b683e2760c7add27a29  Results/judgments/Claude Opus 5.5 - judgments.jsonl
-599ecbab69ae16346d56aae1a1e7fdb09a830def49cbe3eeeaca6796fc855813  Results/judgments/DeepSeek-V4-Pro + Lifecycle KB - judgments.jsonl
-0db27409f5dc020a41058aa902b745d45ce4404936ec1b1d8a2704e27b0ce6a2  Results/judgments/DeepSeek-V4-Pro - judgments.jsonl
-551e29f62a8d8349e94561b4a3a236edf2f9c688b5340c57451ef7713d3e9c68  Results/judgments/GPT-5-mini + Lifecycle KB - judgments.jsonl
-29348a8093e821ff73167e6f233f0bde2f58a84d6b74bc5bec226d970831f92c  Results/judgments/GPT-5-mini - judgments.jsonl
-7f43c7b031b7b103466814dacf0a01bdb9094fed3afff6d177e02b19a8a5d552  Results/results summary.json
-bf77268e7c8935c4185319526283f0d6f1b39a0e7499ab56a9a73852521034ca  Results/results table.md
-1ff3f9bdc85d4cd80df0b4fe4e09f22093898b80c2db99c7441e8b1eb8c55acf  build_package.py
+be75e67a1f5e9653ad10e0f004c28c5527877cf4a13ddda7f00ab925e5af8964  README.md
+444e12c5599971844dc8169f25f5d1247fe654f95d6ad66190c9c6de4f624a99  Results/ACC per question.csv
+52816c533ca8cd41daab7a503f8395067c18992c959ec1836846509541133c91  Results/AgriGPT.csv
+2dbe04dc22128c49f807a71ba4fe71ea1bd6e4c5ba7b6c7d6ade15371f36ec88  Results/Claude Opus 5.5 + Lifecycle KB.csv
+fc1bb955bb95497433ed40ba0838b66749751e91801a23bb6e1e61f9b0ef998c  Results/Claude Opus 5.5.csv
+e1e5482da5d15f1559c7ad40ff276c5530875a73cfdf83cf0f1e0ccc9c4e4517  Results/DeepSeek-V4-Pro + Lifecycle KB.csv
+f675f7372d9fa4b0fd6f5224ae29fd07cebe742d9a929df974d2388b80835fbd  Results/DeepSeek-V4-Pro.csv
+f2314fcf06ffc0a9a7218df97d23a84b2ae92f237d9abdace9d578d418f7d378  Results/GPT-5-mini + Lifecycle KB.csv
+152c9fda6e187435920bbf6ee02ae521d805ad1520db7b1ac3cff70c531448f2  Results/GPT-5-mini.csv
+48e87fdcd90aa98e714c66675b871613199c7046d07afb5b011671f3f0bdf77a  Results/all systems.csv
+ba9599e7d0874080c08c7ebedf70c2cf6583c45d2a53899ba72f403770c02fd9  Results/judgments/AgriGPT - judgments.jsonl
+3f2477a00c50250bc48c9a908d1b5bae51de8b1fd3670b5196efd7336d88b116  Results/judgments/Claude Opus 5.5 + Lifecycle KB - judgments.jsonl
+3708567bd40fa9a7550711474376f90883b3fdca9913f2385e770b5fa29d048c  Results/judgments/Claude Opus 5.5 - judgments.jsonl
+cc65aff7df293e2640ffd7442dc255f00ea603a549df37511ca1c962a0495bbe  Results/judgments/DeepSeek-V4-Pro + Lifecycle KB - judgments.jsonl
+04fdd49ba36a6e6b1f12a38df5729d3a25f9bb385bdc29f43fa8db078cc8d7a7  Results/judgments/DeepSeek-V4-Pro - judgments.jsonl
+539e1f9cb39f9d1455a6ce4dc269623860767a4b55da0665a765181bc1bcad1e  Results/judgments/GPT-5-mini + Lifecycle KB - judgments.jsonl
+58fee22a89a84ba5d76f46727c69a5bcc3d7d69e30ed98c20ad7f0c1397be257  Results/judgments/GPT-5-mini - judgments.jsonl
+2914da8fc2ca09146bd89ca518af9031caf001c2c1489495fcc7f2d6ba87c04e  Results/results summary.json
+3f0df68d4f30bd0cd19b9ce3af9b5cd2c4836925722f7a8594d2ddd24483c6fc  Results/results table.md
+833a140ec3b0a05e08b822b82b640840a23b90ea5bfd0f9bb49628c993907a7a  build_package.py

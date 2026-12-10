@@ -6042,6 +6042,84 @@ e200.g02: The disease cycle remains unresolved.
 e200.m01: X-spot is likely a fungal disease, although the pathogen is undetermined.",3,0,,"e200.g01: A fungus has been associated with lesions, but typical symptoms have not been reproduced by controlled inoculation in the source.
 e200.g02: The disease cycle remains unresolved.
 e200.m01: X-spot is likely a fungal disease, although the pathogen is undetermined.",no,no,,0,0,1,5,3,0.2,0.393,0.2579,
+Claude Opus 5.5,claude-opus-5-5,e201,"How are cider apple varieties classified, how do they differ from culinary apples, and what should a grower know about sourcing cider apple trees?","# Cider Apple Varieties: Classification, Differences, and Sourcing
+
+## 1. How cider apples are classified
+
+The standard system is the **Long Ashton classification**, developed at the Long Ashton Research Station near Bristol, UK, in the early 20th century. It sorts fruit by two measurements of the juice: **acidity** (mainly malic acid) and **tannin** (polyphenols).
+
+| Class | Acid (malic) | Tannin | Character | Classic examples |
+|---|---|---|---|---|
+| **Sweet** | < 0.45% | < 0.2% | Sugar and body, bland alone | Sweet Coppin, Sweet Alford, Northwood |
+| **Sharp** | > 0.45% | < 0.2% | Bright, fresh acidity | Brown's Apple, Frederick, Crimson King, Bramley |
+| **Bittersweet** | < 0.45% | > 0.2% | Body, astringency, ""farmhouse"" depth | Dabinett, Yarlington Mill, Harry Masters Jersey, Michelin, Chisel Jersey, Tremlett's Bitter |
+| **Bittersharp** | > 0.45% | > 0.2% | Acid and tannin together, often good single-varietal | Kingston Black, Foxwhelp, Stoke Red, Porter's Perfection |
+
+The thresholds are guides, not absolutes. Values vary with season, site and ripeness.
+
+**Useful refinements:**
+- **Tannin quality.** Tannins are described as *hard* (bitter, astringent) or *soft* (smoother, mouth-coating). Tremlett's Bitter is notoriously hard. Dabinett is relatively soft.
+- **Vintage quality.** English cidermakers informally rate varieties as ""vintage"" when they make excellent cider alone. Kingston Black, Yarlington Mill, Dabinett and Stoke Red are commonly rated this way.
+- **French system.** French makers use similar categories: *douce* (sweet), *douce-amère* (bittersweet), *amère* (bitter), and *acidulée/acide* (sharp). Normandy and Brittany varieties include Bedan, Binet Rouge, Kermerrien and Frequin Rouge.
+- **North American heritage and crab apples.** These are often classed functionally rather than by the Long Ashton system. Examples include Harrison, Hewe's Virginia Crab, Golden Russet, Wickson and Dolgo. Many are high in sugar and acid, and some crabs are very tannic.
+
+Blending is the point of the categories. A typical English-style blend uses bittersweets for body, sharps for balance, and sweets for fermentable sugar.
+
+## 2. How cider apples differ from culinary and dessert apples
+
+| Trait | Cider apples | Dessert/culinary apples |
+|---|---|---|
+| **Tannin** | Often high (0.2–0.5%+); astringent, ""spitters"" | Very low; bred out for eating quality |
+| **Sugar** | Often high (SG 1.050–1.065+), so more alcohol | Moderate |
+| **Acid** | Ranges from very low to very high | Balanced for fresh eating (Granny Smith and Bramley are high) |
+| **Texture** | Often fibrous or soft; juice yields well when milled | Crisp, juicy flesh valued |
+| **Appearance** | Small, russeted or blemished fruit is fine | Cosmetic perfection drives price |
+| **Harvest** | Often shaken or swept from the ground when fully ripe, then ""sweated"" for a few weeks | Hand-picked, stored cold |
+| **Ripening** | Many are mid–late season; some drop fruit late | Wide range |
+
+**Why this matters:** cider made only from dessert apples (Gala, Fuji, Granny Smith) tends to be thin, acidic or neutral, and lacking structure. That is why commercial ""apple wine"" or modern cider often adds tannin or acid. Bramley and Granny Smith can serve as sharps in a blend.
+
+## 3. What a grower should know about sourcing cider apple trees
+
+### Choosing varieties
+- **Match the cider style.** For a West Country style, lean on bittersweets. For a New England or Normandy style, adjust to suit. Plan blend proportions before planting, for example roughly 50% bittersweet, 30% sharp and 20% sweet.
+- **Climate fit.** Many English bittersweets need a long, mild season. In hot climates they can ripen too fast and lose acid. In short seasons, very late varieties may not ripen. Look for local trial data from extension services, cider associations or nearby orchards.
+- **Disease susceptibility.** This often decides commercial viability.
+  - Fire blight: Kingston Black, Ashmead's Kernel and Golden Russet are susceptible to varying degrees. Dabinett is moderately resistant.
+  - Scab, canker, powdery mildew, and bitter pit in some areas.
+- **Biennial bearing.** Many cider varieties crop heavily every other year, for example Yarlington Mill and Brown Snout. Thinning and variety mix help.
+- **Pollination.** Most apples need a compatible pollinator in an overlapping flowering group. Some cider apples are **triploid**, such as Bramley, Jonagold and some Jerseys. Triploids are poor pollen donors, so they need two diploid partners. Crab apples such as Dolgo, Manchurian or Golden Hornet make excellent orchard pollinators.
+
+### Rootstocks
+- **Vigorous** (M25, MM111, seedling): traditional standard orchards with grazing underneath. They are long-lived and drought-tolerant but slow to bear, often 5–8 years.
+- **Semi-vigorous** (MM106, M7, G.890, G.969): a common modern cider choice for bush orchards that are mechanically harvested.
+- **Dwarfing** (M9, M26, G.41, G.935, G.214): intensive, trellised, and early bearing, but they need support and irrigation.
+- **Geneva (G-series)** stocks add fire blight and woolly apple aphid resistance. They are worth prioritising where those pests are a problem. Some cider scions are sensitive or incompatible on certain stocks, so check with the nursery.
+
+### Sourcing in practice
+- **Lead times are long.** Specialist cider varieties are often grafted to order. Commercial quantities may need ordering **1–2 years ahead**, with contract grafting the season before planting.
+- **Specialist nurseries vs. general nurseries.** Garden centres rarely stock true cider varieties. Look for heritage fruit nurseries, cider-focused nurseries, and national or regional cider associations, which often keep supplier lists.
+- **Scion wood and self-grafting.** Many growers buy dormant scion wood in winter, often from collections, apple societies or scion exchanges. They bench-graft it onto purchased rootstocks. This is cheaper and gives access to rare varieties, but it adds a year or more.
+- **True-to-type and virus status.** Mislabelled cider varieties are common, especially in old collections. Ask whether stock comes from **virus-tested or certified mother trees**. Apple mosaic virus, apple chlorotic leaf spot and stem pitting can cut vigour and yield.
+- **Biosecurity and import rules.** These can be the biggest constraint. Many countries strictly control imports of *Malus* budwood and trees because of fire blight and other pathogens. Australia and New Zealand are examples, where imported material goes through post-entry quarantine that can take years. Varieties available abroad may be unavailable locally or obtainable only through official importation programs. Check your national plant biosecurity agency before planning around an overseas variety.
+- **Tree form at delivery.** Options include maiden whips, feathered maidens and 2-year trees. Feathered trees on dwarfing stocks establish fastest in intensive systems.
+- **Trial before scaling.** If you plan a commercial orchard, plant a small trial block of several varieties first, or press fruit from nearby orchards. Varietal performance is very site-specific.
+
+### Quick checklist
+1. Define your cider style and target blend ratios.
+2. Shortlist varieties proven in your climate.
+3. Check disease pressure (fire blight, scab) and choose resistant scion/rootstock combinations.
+4. Plan pollination groups and triploid needs.
+5. Pick rootstock to suit orchard system, soil and irrigation.
+6. Confirm local availability and import/quarantine rules.
+7. Order early, from virus-tested, true-to-type sources.
+
+If you tell me your region and the cider style you're aiming for, I can suggest a more specific variety and rootstock shortlist.","e201.g01: Specialized cider apple varieties have flavours, acidity levels and tannin contents quite different from common culinary apples.
+e201.g02: The Long Ashton (English) system, developed at the Long Ashton Research Station in Bristol, England, is the cider apple classification most commonly used in North America.
+e201.g03: The Long Ashton system classifies cider apples by percent tannin and percent malic acid (w/v).
+e201.g13: Cider apple trees must generally be ordered 18 months in advance and the rootstock usually has to be specified.",4,1,e201.g03: The Long Ashton system classifies cider apples by percent tannin and percent malic acid (w/v).,"e201.g01: Specialized cider apple varieties have flavours, acidity levels and tannin contents quite different from common culinary apples.
+e201.g02: The Long Ashton (English) system, developed at the Long Ashton Research Station in Bristol, England, is the cider apple classification most commonly used in North America.
+e201.g13: Cider apple trees must generally be ordered 18 months in advance and the rootstock usually has to be specified.",no,no,,4,11,21,45,10,0.433,0.8188,0.5487,
 Claude Opus 5.5,claude-opus-5-5,e204,"What are the origin, parentage and general orchard traits of B.10 apple rootstock?","# B.10 (Budagovsky 10) Apple Rootstock
 
 ## Origin
@@ -6224,6 +6302,100 @@ If you tell me your region, planned planting density and training system, I can 
 e209.g06: For a high-density planting, paying extra for feathered trees is beneficial because they are larger and bear earlier if handled properly.
 e209.g10: The ideal whip is 1/2 to 5/8 inch in diameter, usually 4 to 6 feet tall.",3,1,"e209.g06: For a high-density planting, paying extra for feathered trees is beneficial because they are larger and bear earlier if handled properly.","e209.g01: Order trees as far in advance as possible and research choices before ordering.
 e209.g10: The ideal whip is 1/2 to 5/8 inch in diameter, usually 4 to 6 feet tall.",no,no,,2,15,18,24,15,0.48,0.6852,0.5415,
+Claude Opus 5.5,claude-opus-5-5,e210,"How should crop-load management goals differ in a cider apple orchard compared with dessert apples, and how do European cider cultivars respond to chemical thinning?","# Crop-Load Management in Cider vs. Dessert Apple Orchards
+
+## 1. How the goals differ
+
+| | **Dessert apples** | **Cider apples** |
+|---|---|---|
+| **Market value** | Price per fruit or per packed box. Grade, size and appearance drive returns. | Price per tonne, sometimes adjusted for juice quality (sugar, acidity, tannin). |
+| **Fruit size** | The main thinning objective. Small fruit is culled or sold at a discount. | Largely irrelevant. Small fruit is often *preferred*: it has a higher skin-to-flesh ratio, and the skin carries much of the phenolic content. |
+| **Appearance** | Color, finish and freedom from blemishes are critical. | Minor concern. Fruit is milled, often after mechanical shake-and-sweep harvest. |
+| **Primary thinning target** | Size and quality this year, plus return bloom. | **Return bloom and annual bearing.** The goal is consistent tonnage year to year. |
+| **Juice chemistry** | Secondary (eating quality, storage). | Central. Soluble solids, titratable acidity, polyphenols and yeast-assimilable nitrogen all matter to the cidermaker. |
+| **Economics of thinning** | Hand follow-up thinning is usually justified. | Low value per kg makes hand thinning rarely economic. Thinning must be cheap and mostly chemical, or skipped. |
+
+### Practical implications
+
+**Biennial bearing is the core problem.** Many traditional European cultivars are strongly alternate-bearing. Commonly cited examples include:
+- Kingston Black
+- Yarlington Mill
+- Ellis Bitter
+- Brown Snout
+- Many French bittersweets and bittersharps
+
+An ""on"" year with a huge crop is followed by little or nothing. That wrecks orchard and cidery planning. In cider orchards, thinning exists mainly to break this cycle.
+
+**Target crop loads can be higher than for dessert fruit.** Some size reduction is acceptable, so the optimum crop load (e.g., fruit per cm² of trunk cross-sectional area) can sit above dessert standards. The limit is set by:
+- What still allows adequate flower-bud initiation for next year.
+- Any loss of juice quality.
+
+Research from groups at Virginia Tech/Cornell (Peck and colleagues) and Washington State has generally found:
+- Very heavy crops can lower soluble solids and some phenolic concentrations.
+- These quality effects are often modest compared with the large effects on return bloom and yield stability.
+
+**Timing matters more than degree.** Flower-bud initiation for next season begins in roughly the first 4–6 weeks after bloom, and seeds in developing fruit suppress it through gibberellins. So early crop reduction counts most:
+- Bloom thinning
+- Petal-fall to early-fruitlet thinning
+
+Late thinning can still affect fruit size but does little for return bloom. Dessert growers face the same physiology, but cider growers have no size-based reason to accept a late, rescue-type thinning.
+
+**System design also differs.** Traditional European bush or standard orchards often simply accepted biennial cropping. Modern intensive cider plantings on dwarfing rootstocks have a high cost per hectare, so annual cropping is worth managing actively.
+
+## 2. How European cider cultivars respond to chemical thinning
+
+The evidence is thinner and more cultivar-specific than for major dessert cultivars. Treat any generalization as a starting hypothesis for local trials.
+
+**Response is highly cultivar-dependent.** Cider cultivars vary widely in:
+- Bloom density
+- Natural fruit set
+- Sensitivity to thinners
+
+Some set heavily and thin readily. Others are hard to thin, or naturally set lightly in the ""off"" year so thinning is unnecessary. Results from one cultivar (e.g., Dabinett, which is relatively regular-bearing) do not transfer reliably to strongly biennial ones like Yarlington Mill or Kingston Black.
+
+**Bloom thinners are attractive.** These include ammonium thiosulfate, lime sulfur plus fish or vegetable oil, and similar caustics. Because return bloom is the goal, very early crop reduction is especially valuable, and the frost risk to cropping is weighed differently when size isn't the priority. In North American work on cider cultivars, bloom-time caustics have been tested with variable but sometimes useful results. Efficacy depends on:
+- Weather
+- Bloom stage
+- Pollination conditions
+
+**Post-bloom fruitlet thinners.** These are NAA, 6-BA (benzyladenine), metamitron in Europe, and carbaryl where still registered (it is not in the EU).
+- They have generally reduced crop load in trials.
+- Response magnitude varies by cultivar and season, as in dessert apples.
+- 6-BA's fruit-size benefit is of little value in cider, so its cost-effectiveness is lower. Its thinning effect is still useful.
+- Temperature and carbohydrate status at application strongly influence outcomes, as with any fruitlet thinning.
+
+**Summer ""return-bloom"" sprays.** These are low-rate NAA and/or ethephon, applied roughly 4–10 weeks after bloom. They:
+- Have long been used in UK cider orchards to promote flower-bud formation in ""on"" years.
+- Do not thin the current crop significantly.
+- Target next year's bloom directly.
+
+They are a useful complement to thinning, though responses vary by cultivar and year. Check local registrations and rates.
+
+**Combined programs work best for strongly biennial cultivars.** A typical sequence is:
+1. Bloom or early post-bloom thinning in the ""on"" year.
+2. Summer return-bloom sprays.
+3. In ""off"" years, light or no thinning.
+
+**Watch for side effects.**
+- Over-thinning in a light year loses tonnage you can't recover.
+- Ethephon can advance ripening and pre-harvest drop. That may be tolerable or even helpful for shake-and-sweep harvest, but it affects harvest timing.
+- Phytotoxicity from caustic bloom thinners varies by cultivar.
+
+## 3. Practical recommendations
+
+1. **Set targets by yield stability and juice specification, not fruit size.** Track return bloom, yield per tree over several years, and juice Brix, acidity and phenolics alongside crop load.
+2. **Manage cultivars individually.** Rank them by biennial tendency and prioritize thinning on the strongly alternate-bearing ones.
+3. **Thin early.** Prefer bloom and petal-fall timings in ""on"" years, and add summer NAA/ethephon return-bloom sprays where registered.
+4. **Run small on-farm comparisons.** Leave untreated check trees and record crop load per cm² of trunk area. Published data for many cider cultivars are limited.
+5. **Check local registrations.** Labels for NAA, 6-BA, ethephon, metamitron and carbaryl differ widely between the EU/UK, the US, Australia and elsewhere. Many labels are written for dessert cultivars.
+
+If you tell me your region and the cultivars involved, I can help narrow this toward the most relevant published trials and registered products to look into.","e210.g01: For cider apples, fruit size is not typically important, nor necessarily is reducing fruit clustering.
+e210.g02: Cider growers usually seek high total tonnage of smaller apples with a higher skin-to-flesh ratio, preferably annually.
+e210.g03: Aggressive thinning, and especially thinners that promote cell division such as benzyladenine-containing materials, are not generally recommended in cider orchards.
+e210.g04: Many European cider cultivars respond little to most chemical thinners and tend toward biennial bearing regardless of crop-load management.",4,1,"e210.g02: Cider growers usually seek high total tonnage of smaller apples with a higher skin-to-flesh ratio, preferably annually.","e210.g01: For cider apples, fruit size is not typically important, nor necessarily is reducing fruit clustering.
+e210.g03: Aggressive thinning, and especially thinners that promote cell division such as benzyladenine-containing materials, are not generally recommended in cider orchards.
+e210.g04: Many European cider cultivars respond little to most chemical thinners and tend toward biennial bearing regardless of crop-load management.",no,yes,"e210.g03: Aggressive thinning, and especially thinners that promote cell division such as benzyladenine-containing materials, are not generally recommended in cider orchards.
+e210.g04: Many European cider cultivars respond little to most chemical thinners and tend toward biennial bearing regardless of crop-load management.",0,0,23,35,3,0.5476,0.7241,0.6005,
 Claude Opus 5.5,claude-opus-5-5,e212,"What traits are breeders aiming for in new Cornell-Geneva apple rootstocks, and how are candidate rootstocks selected and tested before growers adopt them?","# Cornell-Geneva (CG / ""G."") Apple Rootstocks: Breeding Goals and Testing
 
 The Geneva rootstock program began in 1968 at Cornell's New York State Agricultural Experiment Station in Geneva, NY. James Cummins and Herb Aldwinckle founded it. It now runs as a joint Cornell / USDA-ARS effort, long led on the USDA side by Gennaro Fazio. Its core idea was to match the size control of the Malling series (M.9, M.26) while adding the disease and pest resistance those older stocks lack.
@@ -7142,6 +7314,57 @@ e234.g04: Bud 9 and EMLA 26 are also among the most common dwarfing rootstocks o
 e234.g05: Common semi-dwarf rootstocks include EMLA 7, EMLA 106 and EMLA 111.",4,1,"e234.g03: The most common dwarfing rootstocks offered include several clones of M.9 (T-337, NIC 29, Pajam 2 and M-9 EMLA).","e234.g01: At least 23 different apple rootstocks are available from rootstock nurseries.
 e234.g04: Bud 9 and EMLA 26 are also among the most common dwarfing rootstocks offered.
 e234.g05: Common semi-dwarf rootstocks include EMLA 7, EMLA 106 and EMLA 111.",no,no,,0,1,16,12,4,0.6667,0.3819,0.5812,
+Claude Opus 5.5,claude-opus-5-5,e235,"What are cider apples, and how does growing them differ from sending lower-grade dessert fruit to cider?","## What cider apples are
+
+Cider apples are varieties grown for fermenting, not for eating. Many are unpleasant raw: hard, dry-mouthed, or very sour. That makes them valuable in the press. They're usually classified by acid and tannin content, using the Long Ashton (UK) system:
+
+| Class | Tannin | Acid | Role | Examples |
+|---|---|---|---|---|
+| **Bittersweet** | High (>0.2%) | Low (<0.45%) | Body, astringency, mouthfeel | Dabinett, Yarlington Mill, Michelin, Harry Masters Jersey |
+| **Bittersharp** | High | High | Structure plus brightness | Kingston Black, Foxwhelp, Stoke Red |
+| **Sharp** | Low | High | Freshness, acidity | Brown's Apple, Frederick |
+| **Sweet** | Low | Low | Sugar, blending base | Sweet Coppin, Sweet Alford |
+
+French cidre and calvados regions use a similar system (*douce*, *douce-amère*, *amère*, *acidulée*). The key trait is **tannin (polyphenols)**. Dessert apples have almost none, so cider made only from them tends to taste thin, like a white wine with an apple flavour.
+
+Cider fruit also usually has:
+- **Higher sugar**, so more potential alcohol
+- **More fibrous, less watery flesh**, which presses well after milling
+- **Better aromatic precursors** that develop during fermentation
+
+## Growing for cider vs. diverting dessert seconds
+
+### 1. Orchard purpose and economics
+- **Dessert orchards** are run for packout: size, colour, shape, skin finish, and storage life. Fruit that misses grade, such as undersized, blemished, hail-marked, or misshapen fruit, goes to juice or cider at a much lower price. For the grower, cider is a way to recover some value from fruit that would otherwise be a loss.
+- **Cider orchards** are run for juice quality and yield per hectare at a low cost per tonne. Appearance is mostly irrelevant, so the whole crop is the product.
+
+### 2. Spray and pest management
+- Dessert fruit needs a strict spray program to control cosmetic problems like scab, russet, sooty blotch, and flyspeck, because any mark lowers the grade.
+- Cider growers can tolerate a lot of cosmetic damage. Only problems that affect yield, tree health, or juice (rots, severe pests, canker) need controlling. This means fewer sprays and lower cost, and makes organic or low-input growing much easier.
+
+### 3. Thinning and crop load
+- Dessert growers thin hard, by chemical or hand thinning, to get large fruit and avoid biennial bearing.
+- Cider growers want many small to medium apples, since small fruit often has more concentrated sugar and flavour. Many traditional cider varieties are strongly biennial, and growers either manage that or accept it.
+
+### 4. Harvest
+- Dessert fruit is hand-picked at a precise maturity for storage, handled gently to avoid bruising, and cooled quickly.
+- Cider fruit is often left to ripen fully or even fall, then **machine-harvested from the ground** with sweepers or shaker-and-harvester systems, especially in the UK and France. Fruit is often ""sweated"" (stored a few weeks) so starches convert to sugar before milling. Bruising doesn't matter much, though rot does.
+
+### 5. Tree form and rootstock
+- Modern dessert orchards are high-density trellised systems on dwarfing rootstocks like M9, designed for hand picking and light interception.
+- Cider orchards range from traditional standard trees on vigorous rootstocks, often grazed underneath, to modern bush orchards on semi-dwarfing stock like MM106, built for mechanical harvest. The aim is a long-lived, low-maintenance tree, not maximum quality per fruit.
+
+### 6. Variety selection and blending
+- Dessert varieties are chosen for consumer appeal and storage life.
+- Cider growers plant to supply a blend, balancing bittersweets, sharps, and so on. Harvest windows are often staggered across early, mid, and late varieties to keep the press busy.
+
+### 7. The resulting cider
+- **Dessert seconds** give a low-tannin, fairly high-acid, lighter juice. That suits clean, crisp, commercial-style ciders, which are often back-sweetened or flavoured. It is also cheaper and more consistently available, which is why most mass-market cider in Australia, North America, and much of the world is made this way, often partly from concentrate.
+- **True cider fruit** gives fuller body, tannic grip, and more complex fermentation character. This is the traditional West Country, Normandy, Brittany, and Asturian style, and the basis of most craft and ""heritage"" cider.
+
+Many producers blend the two: dessert or culinary juice as a base, with a portion of bittersweets added for structure. This is common in regions without a large cider-apple acreage, including much of Australia, where specialist cider orchards are relatively small and concentrated in places like Tasmania, the Adelaide Hills, and parts of Victoria.","e235.g01: Cider apples are apples intentionally grown for the purpose of making cider.
+e235.g02: Intentional cider-apple production differs from diverting lower-grade fruit of dessert cultivars (e.g., McIntosh, Empire, Honeycrisp) from fresh markets to a cider mill.",2,2,"e235.g01: Cider apples are apples intentionally grown for the purpose of making cider.
+e235.g02: Intentional cider-apple production differs from diverting lower-grade fruit of dessert cultivars (e.g., McIntosh, Empire, Honeycrisp) from fresh markets to a cider mill.",,yes,no,,0,4,17,24,4,0.5484,0.8382,0.6353,
 Claude Opus 5.5,claude-opus-5-5,e236,What are the disease-resistant apple cultivars recommended for Wisconsin?,"# Disease-Resistant Apple Cultivars for Wisconsin
 
 University of Wisconsin–Madison Extension and other Upper Midwest programs mostly recommend cultivars that resist **apple scab**, the most damaging apple disease in Wisconsin. Many of these also tolerate **cedar-apple rust**, **fire blight**, and **powdery mildew**.

@@ -3592,6 +3592,126 @@ e200.m01: X-spot is likely a fungal disease, although the pathogen is undetermin
 e200.g02: The disease cycle remains unresolved.
 e200.m01: X-spot is likely a fungal disease, although the pathogen is undetermined.",no,yes,"e200.g01: A fungus has been associated with lesions, but typical symptoms have not been reproduced by controlled inoculation in the source.
 e200.m01: X-spot is likely a fungal disease, although the pathogen is undetermined.",0,0,2,5,3,0.3333,0.2214,0.2997,
+DeepSeek-V4-Pro,deepseek-v4-pro,e201,"How are cider apple varieties classified, how do they differ from culinary apples, and what should a grower know about sourcing cider apple trees?","Cider apple varieties are classified primarily by the levels of **tannin** and **acid** in their juice. This is a different set of selection criteria from culinary apples, which are bred for fresh eating, texture, sweetness, and low astringency.
+
+## Classification of cider apple varieties
+
+The most widely used system is the English **Long Ashton** cider apple classification, based on two juice characteristics:
+
+- **Tannin** — phenolic compounds that give astringency, bitterness, body, and mouthfeel
+- **Acid** — mainly malic acid, which gives brightness, tartness, and microbial stability
+
+The four traditional categories are:
+
+| Category | Tannin | Acid | Typical examples |
+|----------|--------|------|------------------|
+| **Sweet** | Low | Low | Sweet Coppin, Sweet Alford |
+| **Sharp** | Low | High | Brown’s Apple, Foxwhelp |
+| **Bittersweet** | High | Low | Dabinett, Yarlington Mill, Michelin, Chisel Jersey |
+| **Bittersharp** | High | High | Kingston Black, Stoke Red, Porter’s Perfection |
+
+Roughly speaking, “high” tannin is often considered above about **0.2% w/v** tannin, and “high” acid is above about **0.45% w/v** malic acid, though thresholds vary by source.
+
+The French cider tradition uses a similar system with categories such as **doux**, **doux-amer**, **amer**, and **acide**.
+
+---
+
+## How cider apples differ from culinary apples
+
+Culinary or dessert apples are selected for:
+
+- Low tannin
+- Moderate to high sugar
+- Balanced acidity
+- Crisp, juicy texture
+- Pleasant fresh-eating flavor
+
+Cider apples are selected for:
+
+- High sugar content to produce alcohol
+- Significant tannin in many traditional varieties
+- High or low acid depending on the blending role
+- Strong aromatics and phenolic character
+- Often small, dense, late-ripening fruit
+- Frequently astringent, bitter, or excessively sharp if eaten fresh
+
+Many true bittersweet and bittersharp cider apples are almost inedible fresh because of their tannins and acidity. However, in fermentation they provide structure, astringency, bitterness, color stability, and complexity. Culinary apples can make good cider, but they often lack tannin, so modern ciders frequently blend dessert apples with bittersweet or bittersharp varieties.
+
+There are also **dual-purpose apples**, such as Golden Russet, Newtown Pippin, or Wickson, which are good both fresh and in cider.
+
+---
+
+## What a grower should know about sourcing cider apple trees
+
+### 1. Choose regionally adapted varieties
+
+Many traditional cider varieties come from England, France, or Spain and may have different disease pressures in North America or other regions. Look for varieties with acceptable resistance to:
+
+- Fire blight
+- Apple scab
+- Cedar apple rust
+- Powdery mildew
+
+Local extension services and regional cider apple trials are valuable for identifying adapted varieties.
+
+### 2. Pay attention to bloom time and pollination
+
+Most apples need cross-pollination. Cider apple bloom groups vary, so you need overlapping flowering times. Some cider apples are **triploid**, meaning they are pollen-sterile and cannot pollinate other trees. If you plant triploids, you must also plant at least two other compatible pollination partners.
+
+### 3. Rootstock matters as much as scion cultivar
+
+The rootstock determines:
+
+- Tree size and spacing
+- Precocity, yield, and longevity
+- Soil adaptation
+- Anchorage
+- Disease resistance
+
+Common rootstocks include Malling series such as M.9, M.26, and MM.106, and Geneva series rootstocks such as G.11, G.41, G.890, and G.935, which often have better fire blight and replant disease resistance.
+
+Match rootstock to your desired orchard system: high-density hand-harvest, medium-density, or standard-size trees for mechanical harvesting.
+
+### 4. Buy from reputable specialty nurseries
+
+Not all nurseries understand true cider apples. Some may sell “cider apple” trees that are actually culinary or dual-purpose varieties. Seek nurseries that specialize in cider fruit and can tell you:
+
+- Exact cultivar name
+- Classification group, e.g., bittersweet, sharp
+- Rootstock
+- Virus status
+- Bloom group and ploidy
+
+### 5. Order early or arrange custom grafting
+
+Many cider-specific varieties are not kept in regular nursery inventory. You may need to order trees **one to two years in advance** or arrange custom grafting. Budwood can sometimes be sourced from clean plant repositories or germplasm collections, but imported scionwood may require permits, phytosanitary certificates, or post-entry quarantine.
+
+### 6. Use certified or virus-indexed trees
+
+Apple trees can carry viruses such as apple chlorotic leaf spot virus, apple stem grooving virus, or apple mosaic virus. Some old cider varieties may be infected. Certified virus-indexed trees establish better, grow more uniformly, and produce higher yields.
+
+### 7. Check propagation rights
+
+Most heritage cider varieties are public domain, but some newer cider apple cultivars may be patented or trademarked. If you intend to propagate trees yourself, confirm that you have the legal right to do so.
+
+### 8. Plant small trials before large-scale planting
+
+Because cider apple performance, flavor, and disease resistance vary by site, it is wise to plant small trial blocks of several promising varieties first. Evaluate:
+
+- Tree health and vigor
+- Cropping consistency
+- Juice yield and quality
+- Disease pressure
+- Harvest timing
+
+This is especially important if you are planting traditional European varieties in a new region.
+
+In short, cider apple varieties are classified by tannin and acid balance, differ from culinary apples mainly in their high tannin and phenolic content, and should be sourced with careful attention to cultivar authenticity, regional adaptation, pollination, rootstock, virus status, and nursery reputation.","e201.g01: Specialized cider apple varieties have flavours, acidity levels and tannin contents quite different from common culinary apples.
+e201.g02: The Long Ashton (English) system, developed at the Long Ashton Research Station in Bristol, England, is the cider apple classification most commonly used in North America.
+e201.g03: The Long Ashton system classifies cider apples by percent tannin and percent malic acid (w/v).
+e201.g13: Cider apple trees must generally be ordered 18 months in advance and the rootstock usually has to be specified.",4,2,"e201.g01: Specialized cider apple varieties have flavours, acidity levels and tannin contents quite different from common culinary apples.
+e201.g03: The Long Ashton system classifies cider apples by percent tannin and percent malic acid (w/v).","e201.g02: The Long Ashton (English) system, developed at the Long Ashton Research Station in Bristol, England, is the cider apple classification most commonly used in North America.
+e201.g13: Cider apple trees must generally be ordered 18 months in advance and the rootstock usually has to be specified.",no,no,,4,11,27,19,9,0.6585,0.9213,0.7374,
 DeepSeek-V4-Pro,deepseek-v4-pro,e204,"What are the origin, parentage and general orchard traits of B.10 apple rootstock?","**B.10** (Budagovsky 10) is a Russian apple rootstock developed at the I.V. Michurin Research Institute in Michurinsk, Russia, by V.I. Budagovsky.
 
 **Parentage:**  
@@ -3797,6 +3917,37 @@ At delivery, inspect that the trees are dormant, roots are moist and not shrivel
 e209.g06: For a high-density planting, paying extra for feathered trees is beneficial because they are larger and bear earlier if handled properly.
 e209.g10: The ideal whip is 1/2 to 5/8 inch in diameter, usually 4 to 6 feet tall.",3,1,"e209.g06: For a high-density planting, paying extra for feathered trees is beneficial because they are larger and bear earlier if handled properly.","e209.g01: Order trees as far in advance as possible and research choices before ordering.
 e209.g10: The ideal whip is 1/2 to 5/8 inch in diameter, usually 4 to 6 feet tall.",no,no,,0,15,8,28,17,0.2623,0.6402,0.3757,
+DeepSeek-V4-Pro,deepseek-v4-pro,e210,"How should crop-load management goals differ in a cider apple orchard compared with dessert apples, and how do European cider cultivars respond to chemical thinning?","Crop-load management in a cider orchard should focus less on fruit size and more on sustained annual bearing and juice quality than in a dessert apple orchard.
+
+### Dessert vs. cider goals
+
+| Issue | Dessert apples | Cider apples |
+|---|---|---|
+| Main goal | Large fruit size, color, finish, packout, storage quality | Juice yield per acre, sugar, acid, tannin/phenolic content |
+| Target crop load | Often about 4–6 fruit/cm² trunk cross-sectional area, depending on cultivar | Often higher, roughly 6–10 fruit/cm² TCSA; small fruit is acceptable |
+| Thinning priority | Improve fruit size and avoid biennial bearing | Avoid biennial bearing, maintain return bloom, avoid overcropping that reduces juice quality |
+
+For cider apples, small fruit is usually acceptable, so growers can carry more fruit per tree. However, excessive crop load can still be a problem: it may reduce Brix and phenolic concentration, lower juice quality, and trigger strong alternate bearing, especially in many traditional European cider cultivars.
+
+### European cider cultivars and chemical thinning
+
+Many European cider cultivars—especially bittersweet and bittersharp types such as Dabinett, Kingston Black, Harry Masters Jersey, and similar varieties—are strongly biennial and can set very heavy crops. Their response to chemical thinning is generally more variable and less predictable than standard dessert cultivars.
+
+Key points:
+
+- Standard post-bloom thinners such as NAA, carbaryl, and 6-BA can work, but response varies widely by cultivar, bloom density, and weather.
+- Some European cider cultivars are easily over-thinned, while others may show poor thinning at standard dessert rates.
+- Ethephon is often useful because it can thin and help promote return bloom, which is critical in biennial cider cultivars.
+- Blossom thinners or hand thinning may be needed in heavy-bloom years or in strongly biennial blocks.
+
+Because response is inconsistent, chemical thinning in cider orchards should be done conservatively, with small test blocks and cultivar-specific adjustments. The main goal is not large fruit, but a consistent, moderate crop that maintains juice quality and reliable bloom the following year.","e210.g01: For cider apples, fruit size is not typically important, nor necessarily is reducing fruit clustering.
+e210.g02: Cider growers usually seek high total tonnage of smaller apples with a higher skin-to-flesh ratio, preferably annually.
+e210.g03: Aggressive thinning, and especially thinners that promote cell division such as benzyladenine-containing materials, are not generally recommended in cider orchards.
+e210.g04: Many European cider cultivars respond little to most chemical thinners and tend toward biennial bearing regardless of crop-load management.",4,0,,"e210.g01: For cider apples, fruit size is not typically important, nor necessarily is reducing fruit clustering.
+e210.g02: Cider growers usually seek high total tonnage of smaller apples with a higher skin-to-flesh ratio, preferably annually.
+e210.g03: Aggressive thinning, and especially thinners that promote cell division such as benzyladenine-containing materials, are not generally recommended in cider orchards.
+e210.g04: Many European cider cultivars respond little to most chemical thinners and tend toward biennial bearing regardless of crop-load management.",no,yes,"e210.g02: Cider growers usually seek high total tonnage of smaller apples with a higher skin-to-flesh ratio, preferably annually.
+e210.g04: Many European cider cultivars respond little to most chemical thinners and tend toward biennial bearing regardless of crop-load management.",0,0,5,9,4,0.4348,0.8185,0.5499,
 DeepSeek-V4-Pro,deepseek-v4-pro,e212,"What traits are breeders aiming for in new Cornell-Geneva apple rootstocks, and how are candidate rootstocks selected and tested before growers adopt them?","Breeders developing new Cornell-Geneva apple rootstocks are aiming for several key traits:
 
 - **Disease resistance**, especially resistance to **fire blight**, **Phytophthora crown/root rot**, and sometimes **replant disease**.
@@ -4385,6 +4536,71 @@ e234.g04: Bud 9 and EMLA 26 are also among the most common dwarfing rootstocks o
 e234.g05: Common semi-dwarf rootstocks include EMLA 7, EMLA 106 and EMLA 111.",4,2,"e234.g03: The most common dwarfing rootstocks offered include several clones of M.9 (T-337, NIC 29, Pajam 2 and M-9 EMLA).
 e234.g04: Bud 9 and EMLA 26 are also among the most common dwarfing rootstocks offered.","e234.g01: At least 23 different apple rootstocks are available from rootstock nurseries.
 e234.g05: Common semi-dwarf rootstocks include EMLA 7, EMLA 106 and EMLA 111.",no,no,,0,1,14,7,3,0.7368,0.8338,0.7659,
+DeepSeek-V4-Pro,deepseek-v4-pro,e235,"What are cider apples, and how does growing them differ from sending lower-grade dessert fruit to cider?","Cider apples are apple cultivars grown specifically for making fermented cider. They are not usually good to eat fresh: many are bitter, astringent, or very sharp. What makes them valuable for cider is their balance of sugar, acid, and especially **tannins**, which give cider body, structure, bitterness, mouthfeel, and aging potential.
+
+Cider apples are traditionally grouped into four classes:
+
+- **Sweet** – low tannin, low acid
+- **Sharp** – low tannin, high acid
+- **Bittersweet** – high tannin, low acid
+- **Bittersharp** – high tannin, high acid
+
+Examples include Dabinett, Kingston Black, Yarlington Mill, Michelin, Harry Masters Jersey, Chisel Jersey, and many old English, French, and Spanish cider varieties.
+
+By contrast, lower-grade dessert fruit is simply fresh-eating apples that fail fresh-market grade standards—too small, misshapen, russeted, poor color, or minor blemishes. Those apples are still essentially low-tannin dessert apples. They can make pleasant, light, often acid-forward cider, but they rarely provide the tannic structure and depth of true cider apples.
+
+---
+
+## How growing cider apples differs from using dessert culls for cider
+
+### 1. Purpose of the orchard
+
+**Cider apples** are planted and managed deliberately for juice and fermentation quality. Appearance is largely irrelevant. The grower cares about sugar, acidity, tannin, pH, and juice yield.
+
+**Lower-grade dessert fruit** is not usually grown for cider at all. It is a byproduct of fresh-market production. The orchard was designed to produce attractive, storable eating apples, and cider is a salvage market for fruit that doesn’t make the grade.
+
+### 2. Variety selection
+
+Cider orchards use varieties selected for tannin, acid, sugar, and disease resistance under local conditions.
+
+Dessert orchards use varieties like Gala, Honeycrisp, Braeburn, or Golden Delicious, selected primarily for appearance, crunch, sweetness, and storage life. These have low tannin and were not bred for fermentation.
+
+### 3. Orchard design and management
+
+Cider orchards often use wider spacing, larger freestanding trees, and less intensive pruning/training than modern dessert orchards. Many traditional cider orchards are grazed or managed extensively. Modern cider orchards may be high-density and mechanically harvested, but the goal is still juice quality, not cosmetic perfection.
+
+Dessert orchards are usually high-density, trellised, and heavily managed: precise thinning, color management, irrigation, and hand-picking to maximize packout of perfect-looking fruit.
+
+### 4. Pest and disease tolerance
+
+Cider fruit can tolerate superficial blemishes, scab, or russet that would make a dessert apple unsellable. However, cider apples still need sound fruit: rot and mold are serious problems because they can produce patulin and off-flavors.
+
+Dessert production requires much stricter cosmetic control and more spraying or other interventions to produce unmarked fruit.
+
+### 5. Harvest timing
+
+Cider apples are often harvested at full maturity, sometimes after fruit drop or by mechanical shaking and sweeping. The grower targets optimum sugar, acid, and tannin levels rather than crunch or storage life.
+
+Dessert culls are picked according to fresh-market demands, often slightly underripe for storage and shipping. By the time they are culled and sent to cider, they may be stored, bruised, or past their ideal fermentation quality.
+
+### 6. Quality measurements
+
+For cider apples, the key metrics are:
+
+- Sugar content, usually measured in Brix or specific gravity
+- Malic acid
+- Tannin/polyphenol content
+- pH
+- Juice yield
+- Nitrogen/YAN for fermentation
+
+For dessert culls, quality is mostly graded by size, color, shape, firmness, and blemishes. Juice quality is incidental.
+
+---
+
+In short, growing cider apples is a deliberate agricultural system aimed at producing fruit for fermentation. Sending lower-grade dessert fruit to cider is a salvage channel for fresh-market rejects. Some good ciders do use dessert or heirloom eating apples, especially varieties with more acid or tannin, but ordinary low-grade dessert fruit is not a direct substitute for true cider apples.","e235.g01: Cider apples are apples intentionally grown for the purpose of making cider.
+e235.g02: Intentional cider-apple production differs from diverting lower-grade fruit of dessert cultivars (e.g., McIntosh, Empire, Honeycrisp) from fresh markets to a cider mill.",2,2,"e235.g01: Cider apples are apples intentionally grown for the purpose of making cider.
+e235.g02: Intentional cider-apple production differs from diverting lower-grade fruit of dessert cultivars (e.g., McIntosh, Empire, Honeycrisp) from fresh markets to a cider mill.",,yes,no,,1,4,14,19,3,0.56,0.8331,0.6419,
 DeepSeek-V4-Pro,deepseek-v4-pro,e236,What are the disease-resistant apple cultivars recommended for Wisconsin?,"Disease-resistant apple cultivars recommended for Wisconsin include:
 
 - **Pristine** (early season, yellow)

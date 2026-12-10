@@ -1046,6 +1046,21 @@ e199,e199.m02,detail,Mature trees are affected by root injury to a lesser degree
 e200,e200.g01,core,"A fungus has been associated with lesions, but typical symptoms have not been reproduced by controlled inoculation in the source."
 e200,e200.g02,core,The disease cycle remains unresolved.
 e200,e200.m01,core,"X-spot is likely a fungal disease, although the pathogen is undetermined."
+e201,e201.g01,core,"Specialized cider apple varieties have flavours, acidity levels and tannin contents quite different from common culinary apples."
+e201,e201.g02,core,"The Long Ashton (English) system, developed at the Long Ashton Research Station in Bristol, England, is the cider apple classification most commonly used in North America."
+e201,e201.g03,core,The Long Ashton system classifies cider apples by percent tannin and percent malic acid (w/v).
+e201,e201.g04,detail,Bittersweets: tannin > 0.2% and malic acid < 0.45%.
+e201,e201.g05,detail,Bittersharps: tannin > 0.2% and malic acid > 0.45%.
+e201,e201.g06,detail,Sharps: tannin < 0.2% and malic acid > 0.45%.
+e201,e201.g07,detail,Sweets: tannin < 0.2% and malic acid < 0.45%.
+e201,e201.g08,detail,"European ciders are usually made with bittersweet and bittersharp varieties, which have high tannin or polyphenolic content."
+e201,e201.g09,detail,Tannins contribute complex textures and enhanced flavours to finished ciders.
+e201,e201.g10,detail,"Ciders can be made from specialized cider varieties, dessert varieties and/or crabapples."
+e201,e201.g11,detail,"Apple chemical composition may vary somewhat with region, horticultural practices and seasonal growing conditions."
+e201,e201.g12,detail,Highly tannic varieties are not readily available in large quantities in the U.S.
+e201,e201.g13,core,Cider apple trees must generally be ordered 18 months in advance and the rootstock usually has to be specified.
+e201,e201.g14,detail,Cider budwood for grafting can be obtained from the USDA Apple (Malus) Germplasm Catalog.
+e201,e201.m01,detail,More nurseries are now offering cider apple varieties for sale.
 e204,e204.g01,core,B.10 was formerly Bud. 62-396 and is a release from the Michurinsk University of Agriculture (Russia).
 e204,e204.g02,detail,Synonyms are Bud 10 / Budagovsky 10; the breeding program is selecting for improved winter hardiness.
 e204,e204.g03,core,Parentage is Malling 27 x Robusta 5.
@@ -1090,6 +1105,10 @@ e209,e209.g15,detail,Budded interstem trees require an extra nursery year; bench
 e209,e209.g16,detail,Interstem trees cost more because they require additional handling.
 e209,e209.g17,detail,"'Sleeping eye' trees have the rootstock cut off above the bud before shipping, which saves the nursery growing and shipping costs."
 e209,e209.m01,detail,An exception: in southern nurseries trees are budded in June and forced the same year for shipment the following spring.
+e210,e210.g01,core,"For cider apples, fruit size is not typically important, nor necessarily is reducing fruit clustering."
+e210,e210.g02,core,"Cider growers usually seek high total tonnage of smaller apples with a higher skin-to-flesh ratio, preferably annually."
+e210,e210.g03,core,"Aggressive thinning, and especially thinners that promote cell division such as benzyladenine-containing materials, are not generally recommended in cider orchards."
+e210,e210.g04,core,Many European cider cultivars respond little to most chemical thinners and tend toward biennial bearing regardless of crop-load management.
 e212,e212.g01,core,The program aims for rootstocks resistant to fire blight (Erwinia amylovora) and crown rot (Phytophthora cactorum).
 e212,e212.g02,core,They should tolerate a wide range of soils and provide a wide range of vigour classes for all orchard situations.
 e212,e212.g03,core,"New rootstocks must be precocious, productive and easy to propagate, yet free of burr knots."
@@ -1263,6 +1282,12 @@ e234,e234.g02,detail,Most fruit tree nurseries propagate apple cultivars on abou
 e234,e234.g03,core,"The most common dwarfing rootstocks offered include several clones of M.9 (T-337, NIC 29, Pajam 2 and M-9 EMLA)."
 e234,e234.g04,core,Bud 9 and EMLA 26 are also among the most common dwarfing rootstocks offered.
 e234,e234.g05,core,"Common semi-dwarf rootstocks include EMLA 7, EMLA 106 and EMLA 111."
+e235,e235.g01,core,Cider apples are apples intentionally grown for the purpose of making cider.
+e235,e235.g02,core,"Intentional cider-apple production differs from diverting lower-grade fruit of dessert cultivars (e.g., McIntosh, Empire, Honeycrisp) from fresh markets to a cider mill."
+e235,e235.g03,detail,"Here 'cider' means fermented, alcoholic apple juice and products made from it."
+e235,e235.g04,detail,Most juice made into cider in New England is sourced from culled dessert fruit.
+e235,e235.g05,detail,Many growers and cideries want fruit of specific cultivars that contribute unique aromas and flavours to finished cider.
+e235,e235.g06,detail,Others want fruit grown with reduced inputs to meet economic or marketing considerations.
 e236,e236.g01,core,"Redfree is recommended: an early-season, medium-sized, attractive red apple."
 e236,e236.g02,detail,Redfree apples can be stored up to 30 days.
 e236,e236.g03,core,"Prima is recommended: medium to large fruit, red blushed on yellow skin."
