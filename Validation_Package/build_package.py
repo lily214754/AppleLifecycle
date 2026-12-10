@@ -84,6 +84,12 @@ def model_of(req, call):
 
 
 # ---------------------------------------------------------------------------------------------- Dataset
+# The eApples PDF each question was written from, as recorded in the two question banks.
+SOURCE_PDF = {q["qid"]: q["source"]["filename"]
+              for f in ("question200.json", "question_ext48_20261027.json")
+              for q in json.loads((ROOT / "evaluation/eapple_pdf/bank" / f).read_text())}
+
+
 def dataset(qids, gold):
     sys.path.insert(0, str(A / "eapple_embed_ab_20261026"))
     import judge_io                                                     # noqa: PLC0415  source page text
@@ -92,8 +98,7 @@ def dataset(qids, gold):
     for q in qids:
         g = gold[q]
         src = judge_io.source_text(q)
-        first = src.splitlines()[0] if src.startswith("SOURCE:") else ""
-        name = first[len("SOURCE: "):].rsplit(" sha256 ", 1)[0] if first else ""
+        name = SOURCE_PDF[q]          # from the question bank; reviewed page texts carry no "SOURCE:" header line
         (D_DATA / "eApples source pages" / f"{q}.txt").write_text(src)
         core = [a for a in g["atoms"] if a["role"] == "core"]
         qrows.append([q, g["question"], name, g["gold_answer"], len(g["atoms"]), len(core)])
