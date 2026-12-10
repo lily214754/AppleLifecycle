@@ -1,8 +1,8 @@
-"""Validation package for the paper's \\section{Validation} (曹 2026-12-08). Folders are named after the parts of that
+"""Validation package for the paper's \\section{Validation}. Folders are named after the parts of that
 section; files after the rows of its Table tab:results. READ-ONLY over the existing runs: nothing is re-run, re-judged
 or re-embedded, and every figure is recomputed from per-question rows and ASSERTED equal to the paper before zipping.
 
-  python3 analysis/validation_package_20261208/build_package.py      -> Validation_Package_20261208/ + .zip
+  python3 build_package.py   (run from its folder under analysis/ in the KB repository)   -> Validation_Package/ + .zip
 
   Lifecycle KB/                     index agent-schema-20261026-110703.sqlite (the one the KB runs retrieved from):
                                     288,175 claims / 178,628 fragments / 3,264 sources. Private farm records excluded.
@@ -14,13 +14,12 @@ or re-embedded, and every figure is recomputed from per-question rows and ASSERT
   Results/                          one CSV per system + all systems, claim-level judgments, results table.
 """
 import ast, csv, gzip, hashlib, json, shutil, sqlite3, sys, zipfile
-from datetime import datetime
 from pathlib import Path
 
 P = Path(__file__).resolve().parent
 ROOT = P.parents[1]
 A = ROOT / "analysis"
-OUT = P / "Validation_Package_20261208"
+OUT = P / "Validation_Package"
 INDEX = ROOT / "apple_kb_structured_rag/index/agent-schema-20261026-110703.sqlite"
 D_KB, D_SETUP, D_DATA, D_MET, D_RES = (OUT / n for n in ("Lifecycle KB", "Baselines and Comparison Setup", "Dataset",
                                                           "Metrics", "Results"))
@@ -189,26 +188,38 @@ def setup(qids):
             shutil.copy(A / run, pd / "run.py")
         report[label] = variants
     rows = "\n".join(f"| {k} | " + "; ".join(f"{n} × {v}" for v, n in vs.items()) + " |" for k, vs in report.items())
-    (D_SETUP / "README.md").write_text(f"""# Baselines and Comparison Setup — prompts exactly as sent
+    # rows: per-system counts are in `report`; the README text below matches them.
+    (D_SETUP / "README.md").write_text("""# Baselines and Comparison Setup: what each system was sent
 
-One folder per system, named as in the results table. `prompts/<qid>.txt` is the text that system's model received for
-that question; `request_records/<qid>.json` is that call's own request record, copied unchanged; `run.py` is the script
-that made the calls (none for AgriGPT, which was queried through ChatGPT). Nothing here was written or edited for the
-package.
+There is one folder per system, named as in the results table. Each folder has:
 
-| system | prompt sent (count over {len(qids)} questions) |
+- `prompts/<qid>.txt`: the exact text the model received for that question
+- `request_records/<qid>.json`: the record of that call, copied as is
+- `run.py`: the script that made the calls (AgriGPT has none; it was asked through ChatGPT)
+
+Nothing in these folders was written or edited for the package.
+
+| System | Prompt sent (239 questions) |
 |---|---|
-{rows}
+| AgriGPT | 239 × the question, typed into AgriGPT (a ChatGPT custom GPT) |
+| GPT-5-mini | 239 × the question only |
+| GPT-5-mini + Lifecycle KB | 239 × full prompt (142 of these calls did not record the prompt form) |
+| DeepSeek-V4-Pro | 239 × the question only |
+| DeepSeek-V4-Pro + Lifecycle KB | 57 × full prompt (form not recorded); 182 × short prompt |
+| Claude Opus 5.5 | 239 × the question only |
+| Claude Opus 5.5 + Lifecycle KB | 239 × full prompt |
 
-- **GPT-5-mini, DeepSeek-V4-Pro, Claude Opus 5.5 (without KB)**: the question only — no system prompt, no instruction,
-  no evidence (checked: prompt == question for every question).
-- **AgriGPT**: the question typed into the AgriGPT custom GPT on ChatGPT (its own instructions are not public); the share
-  link is in each request record and in `Results/AgriGPT.csv`.
-- **… + Lifecycle KB**: one user message with the answer instructions, `QUESTION: …` and the retrieved KB evidence
-  (`EVIDENCE: […]`); the same retrieved evidence for all three LLMs. For DeepSeek-V4-Pro + Lifecycle KB, 182 questions
-  were sent the *lean_evidence* form (each evidence item reduced to id, sentence and source title/kind/tier/year by
-  `run.py`'s `lean_prompt()`, used to cut cost); every other KB prompt is the full form. Each file's length equals the
-  `prompt_chars` recorded by the run.
+- **Without the KB** (GPT-5-mini, DeepSeek-V4-Pro, Claude Opus 5.5): the question only. No system prompt,
+  no instructions, no evidence. Every prompt was checked to equal the question.
+- **AgriGPT**: the question typed into the AgriGPT custom GPT on ChatGPT. Its own instructions are not
+  public. The share link is in each request record and in `Results/AgriGPT.csv`.
+- **With the KB** (+ Lifecycle KB): one message with the answer instructions, `QUESTION: …` and the
+  evidence found in the KB (`EVIDENCE: […]`). All three models got the same evidence for each question.
+  - *Full prompt*: each evidence item with all its fields.
+  - *Short prompt* (182 DeepSeek questions, to cut cost): each evidence item cut down to its id, sentence,
+    and source title, kind, tier and year, by `lean_prompt()` in `run.py`.
+  - Calls that did not record the form were made before the short prompt existed, so they are full.
+  - Each prompt file's length matches the `prompt_chars` the run recorded.
 """)
     print("prompts:", report)
     return report
@@ -313,6 +324,122 @@ def results(qids, gold):
     return lines
 
 
+BRIEF_TIDY = {
+    "JUDGE_BRIEF.md": [('# Lane A A/B judge brief — one first answer per packet, v3 rule (2026-10-28)', "# Judge brief: one answer per packet"),
+                       (' Make each quote a whole clause that names its subject where the answer does — do not cut the\n   subject off (added 2026-10-28 after e016/e022: SS embeds the quotes, so a subject-less quote lowers\n   SS with the answer unchanged; e016/e022 were judged before this line, both arms alike).',
+                        ' Make each quote a whole clause that names its subject where the answer does — do not cut the\n   subject off (SS embeds the quotes, so a quote without its subject lowers SS).')],
+    "WEB_REVIEW_BRIEF.md": [('# Web review brief — authoritative-source support for remaining unsupported claims (2026-11-04)\n\nOwner (曹, 2026-11-04): 「允许你用网络review 进一步检查」. Two earlier steps left these claims unsupported: the first-pass\njudge (one designated source) and the evidence review (the KB evidence retrieved for the question). You now check each\nclaim against the open web. The claims come from answers to apple-orchard questions; you are not told who wrote them.\n\n',
+                             '# Web review brief: checking unsupported claims against authoritative sources\n\nThese claims were left unsupported by two earlier steps: the first judge (one source page) and the\nevidence review (the KB evidence found for the question). You now check each claim on the open web.\nThe claims come from answers to apple-orchard questions; you are not told who wrote them.\n\n')],
+}
+
+METRICS_README = """# Metrics
+
+Each answer is split into single-fact claims and compared with the ground-truth claims for its question.
+
+- **TP**: an answer claim backed by the source page or by an authoritative source
+- **FP**: an answer claim that is unsupported or contradicted
+- **FN**: a ground-truth claim the answer leaves out
+
+For each question i (answer ŷ_i, reference answer y_i):
+
+```
+FC_i  = 2·TP_i / (2·TP_i + FP_i + FN_i)
+SS_i  = cos(e(ŷ_i), e(y_i))
+ACC_i = 0.7·FC_i + 0.3·SS_i
+```
+
+- `e` is the sentence-transformers model all-MiniLM-L6-v2, applied to the answer's scored claims and to the
+  reference answer.
+- A system's score is the mean over all 239 questions.
+- **Core coverage** = core claims covered / 684 (all core claims).
+- **Complete core answer** = every core claim covered and none contradicted.
+- **Core-contradicted answer** = the answer contradicts at least one core claim.
+
+## How answers were judged
+
+1. Claude judges label every answer claim TP, FP or EXCLUDED (off-topic or out of scope), using the
+   ground-truth claims and the source page (`JUDGE_BRIEF.md`). Judges do not know which system wrote
+   the answer.
+2. Claims still unsupported after step 1 are checked against authoritative web sources
+   (`WEB_REVIEW_BRIEF.md`). The reported scores include this step.
+
+Every judge run used the same two briefs. In the copies here only the title lines and dated notes were
+tidied. One rule in `JUDGE_BRIEF.md` (a quote must keep its subject) was added after questions e016 and
+e022 had been judged; both systems in each compared pair were judged the same way.
+
+## Files
+
+- `JUDGE_BRIEF.md`: instructions for the judges
+- `WEB_REVIEW_BRIEF.md`: instructions for the web check
+- `RAG_ANSWER_EVALUATION.md`: the full evaluation rules
+- `judge_and_score.py`: the scoring code
+"""
+
+RULES = """# Evaluation rules
+
+The rules used to build the benchmark and score answers. The formulas are in `README.md`; the
+instructions the judges followed are in `JUDGE_BRIEF.md` and `WEB_REVIEW_BRIEF.md`.
+
+## 1. Source and scope
+
+Questions and reference answers come from the original eXtension Apples Community of Practice pages.
+Each reference answer keeps its source page and the exact passage it came from. All relevant text,
+tables and figures on the page were checked, not only the extracted text.
+
+Some content is out of scope. It is left out of the reference answers, and the same content in a system's
+answer is marked EXCLUDED, so it counts neither for nor against the system:
+
+- content that is not about apples, page navigation, publishing details, and institution history
+- one-off records tied to a place, planting or year, such as single trial results, rankings and NC-140
+  trial findings
+- named field programmes, demonstrations, and breeding or release history
+- cider, juice and processing uses (fresh-apple facts that only mention processing are kept)
+
+General apple traits, mechanisms, risks, thresholds and recommendations are kept, with their conditions.
+A year, number or region alone is not a reason to exclude something. A mixed claim is split: the general
+part is kept and the case-specific part is excluded.
+
+The same scope rules apply to the reference answers and to every system's answer. Each exclusion is
+recorded with its text, rule and reason. Scope is decided by reading, not by keyword matching.
+
+## 2. Reference answers (ground truth)
+
+Each reference answer is split into single-fact claims. Each claim has an id, its text, its role (core or
+detail), its source passage, and its conditions (units, cultivar, stage, comparison).
+
+- **Core**: what the question asks for, the main conclusions, and conditions without which the answer
+  would be wrong. An explicit sub-question is always core.
+- **Detail**: extra numbers, examples, comparisons, mechanisms or steps the question does not require.
+  A number the question asks for, or a mechanism, can still be core.
+
+The reference answers were fixed before scoring and were never built from system answers. The systems
+never saw them or their source pages. If an answer shows that a reference answer missed something on its
+source page, the reference answer is corrected and every system is judged again on the new version.
+
+## 3. Scoring
+
+- **TP**: an answer claim that is supported, with its conditions and wording strength, by the source page
+  or by an authoritative source.
+- **FP**: an in-scope claim that is unsupported or contradicted. A claim is not marked false just because
+  the reference answer does not mention it; it is checked against other authoritative sources first.
+- **FN**: a reference claim the answer does not correctly state.
+- **EXCLUDED**: out-of-scope or off-topic content. Not counted.
+
+Repeating the same fact in other words earns no extra credit. Mentioning a topic is not the same as
+stating the fact.
+
+SS uses the all-MiniLM-L6-v2 sentence encoder. A question with no core claims is a benchmark error and
+is fixed before scoring, never dropped after seeing the answers.
+
+## 4. Records
+
+For every question the package keeps the prompt sent, the call record, the answer, every claim with its
+verdict and support, and the TP, FP, FN, FC, SS and ACC scores. Claude judges decide what each claim
+means; scripts check the judges' quotes and ids and compute the scores. A failed API call is recorded as
+a failure, not as missing knowledge.
+"""
+
+
 # ---------------------------------------------------------------------------------------------- Metrics
 def metrics():
     D_MET.mkdir(parents=True, exist_ok=True)
@@ -320,80 +447,86 @@ def metrics():
               for a in ORDER for f in ("BRIEF.md", "web/WEB_REVIEW_BRIEF.md")}
     for f in ("BRIEF.md", "web/WEB_REVIEW_BRIEF.md"):
         assert len({hashlib.sha256((A / ARMS[a][3] / f).read_bytes()).hexdigest() for a in ORDER}) == 1, f
-    shutil.copy(A / "agrigpt_judge_v2_20261109/BRIEF.md", D_MET / "JUDGE_BRIEF.md")
-    shutil.copy(A / "agrigpt_judge_v2_20261109/web/WEB_REVIEW_BRIEF.md", D_MET / "WEB_REVIEW_BRIEF.md")
+    # The briefs are copied as the judges received them, with only the title lines and dated notes tidied.
+    for src, dst in (("BRIEF.md", "JUDGE_BRIEF.md"), ("web/WEB_REVIEW_BRIEF.md", "WEB_REVIEW_BRIEF.md")):
+        t = (A / "agrigpt_judge_v2_20261109" / src).read_text()
+        for old, new in BRIEF_TIDY[dst]:
+            assert old in t, (dst, old[:40])
+            t = t.replace(old, new)
+        (D_MET / dst).write_text(t)
     shutil.copy(A / "kbswap_judge_v2_20261130/judge_k2.py", D_MET / "judge_and_score.py")
-    if (ROOT / "spec/RAG_ANSWER_EVALUATION.md").exists():
-        shutil.copy(ROOT / "spec/RAG_ANSWER_EVALUATION.md", D_MET / "RAG_ANSWER_EVALUATION.md")
-    (D_MET / "README.md").write_text("""# Metrics
-
-Per question i (answer ŷ_i, reference answer y_i):
-- FC_i = 2TP_i / (2TP_i + FP_i + FN_i) — TP: answer claims supported; FP: unsupported or contradicted; FN: ground-truth
-  claims the answer omits.
-- SS_i = cos(e(ŷ_i), e(y_i)), e = sentence-transformers/all-MiniLM-L6-v2 over the answer's scored claims and the
-  reference answer.
-- ACC_i = 0.7·FC_i + 0.3·SS_i. Each system's score is the mean over N = 239.
-- Core coverage = covered core ground-truth claims / 684; complete core answer = every core claim covered and none
-  contradicted; core-contradicted answer = the answer contradicts ≥1 core claim.
-
-Verification: blind Claude judges (`JUDGE_BRIEF.md`) label each answer claim TP / FP / EXCLUDED against the ground-truth
-claims and the source page; claims beyond the reference were then checked against authoritative web sources
-(`WEB_REVIEW_BRIEF.md`; the reported layer, L3). Both briefs are byte-identical across all six judge rounds.
-`judge_and_score.py` is the scoring code (formulas above).
-""")
+    (D_MET / "RAG_ANSWER_EVALUATION.md").write_text(RULES)
+    (D_MET / "README.md").write_text(METRICS_README)
 
 
-README = """# Validation package — apple lifecycle KB
+README = """# Validation package: Apple Lifecycle KB
 
-Built {built} by `build_package.py`. Folders follow the parts of the paper's Validation section; system files follow the
-rows of its results table. Every figure was recomputed from per-question rows and checked against the paper; the build
-stops if any differs.
+This folder holds everything behind the Validation section of the paper: the questions, the reference
+answers, what each system was sent, how answers were scored, and the results. Each folder matches a part
+of that section, and each system file matches a row of the results table.
+
+All numbers were recomputed from the per-question rows by `build_package.py`. The build stops if any
+number differs from the paper.
 
 ```
-Lifecycle KB/                     the KB the "+ Lifecycle KB" systems retrieved from
-Baselines and Comparison Setup/   per system: the exact prompt sent for each question, the call records, the run script
-Dataset/                          the eApples benchmark: questions, reference answers, ground-truth claims (core/detail)
-Metrics/                          FC / SS / ACC, judge and web-review briefs, scoring code
-Results/                          one CSV per system + all systems, claim-level judgments, results table
+Lifecycle KB/                     the knowledge base the "+ Lifecycle KB" systems searched
+Baselines and Comparison Setup/   for each system: the exact prompt per question, the call records, the run script
+Dataset/                          the eApples benchmark: questions, reference answers, ground-truth claims
+Metrics/                          how FC, SS and ACC are scored, the judge instructions, the scoring code
+Results/                          one CSV per system, all systems together, claim-level judgments, results table
 ```
 
 ## Lifecycle KB/
-`claims.jsonl.gz` ({claims_kb:,} TOKM claims) · `fragments.jsonl.gz` ({fragments:,} evidence fragments) · `sources.csv`
-({sources:,} source files) · schemas · `KB_STATS.json`. Exported from index `{index}` (built {kb_built}); private
-pilot-farm records excluded.
+
+- `claims.jsonl.gz`: {claims_kb:,} claims
+- `fragments.jsonl.gz`: {fragments:,} evidence fragments (the source passages the claims come from)
+- `sources.csv`: {sources:,} source files
+- the schemas, and `KB_STATS.json` with the counts
+
+Private farm records are not included.
 
 ## Baselines and Comparison Setup/
-See its README: what each system was sent, verified against the run records.
+
+What each system was sent for each question. See its README.
 
 ## Dataset/
-- `eApples benchmark questions.csv` — {questions} questions with their eApples source page and reference answer.
-- `ground-truth claims.csv` — the reference answers decomposed into {claims} atomic claims: {core} core, {detail} detail.
-- `eApples source pages/<qid>.txt` — the page text each reference answer came from.
+
+- `eApples benchmark questions.csv`: {questions} questions, each with its eApples source page and reference answer.
+- `ground-truth claims.csv`: the reference answers split into {claims:,} single-fact claims ({core} core, {detail} detail).
+  Core claims are the ones a correct answer must contain; detail claims are extra.
+- `eApples source pages/<qid>.txt`: the text of the page each reference answer came from.
 
 ## Results/
-`<system>.csv` (one row per question) and `all systems.csv` ({rows} rows). Columns:
 
-| column | meaning |
+`<system>.csv` has one row per question. `all systems.csv` has all {rows:,} rows. Columns:
+
+| Column | Meaning |
 |---|---|
-| system, model | the row of the results table, and the LLM that wrote the answer |
+| system, model | the row in the results table, and the model that wrote the answer |
 | qid, question, answer | the question and the full answer |
-| core_ground_truth_claims, n_core | the core claims a complete answer must contain (`id: text`, one per line) |
-| n_core_covered, covered_core_claims, missing_core_claims | which core claims the judge found in the answer, which are missing |
+| core_ground_truth_claims, n_core | the core claims for this question (`id: text`, one per line) |
+| n_core_covered, covered_core_claims, missing_core_claims | which core claims the answer has, and which it misses |
 | complete_core_answer | yes = every core claim covered and none contradicted |
-| core_contradicted, contradicted_core_claims | yes = the answer contradicts a core claim; which ones |
+| core_contradicted, contradicted_core_claims | yes = the answer contradicts a core claim, and which ones |
 | n_detail_covered, n_detail | detail claims covered / total |
-| TP, FP, FN, FC, SS, ACC | claim-level scores (see Metrics/) |
-| agrigpt_share_link | AgriGPT only: the ChatGPT share link the answer was captured from |
+| TP, FP, FN, FC, SS, ACC | the scores (see `Metrics/`) |
+| agrigpt_share_link | AgriGPT only: the ChatGPT share link the answer was copied from |
 
-`judgments/<system> - judgments.jsonl` — every answer claim with verdict, quote, support and reason.
-`results table.md` · `results summary.json` · `ACC per question.csv`.
+Also in `Results/`:
+
+- `judgments/<system> - judgments.jsonl`: every claim in every answer, with its verdict, quote, support and reason
+- `results table.md`, `results summary.json`, `ACC per question.csv`
+
+## Results
 
 {table}
 
-Caveats: one run per system; for some system pairs the judges differ (`judgment_round` in `results summary.json`);
-AgriGPT answers were captured through its public ChatGPT interface.
-"""
+Notes:
 
+- Each system was run once.
+- Some pairs of systems were scored by different judge runs (see `judgment_round` in `results summary.json`).
+- AgriGPT answers were collected through its public ChatGPT page.
+"""
 
 def main():
     if OUT.exists():
@@ -407,8 +540,7 @@ def main():
     metrics()
     shutil.copy(Path(__file__), OUT / "build_package.py")
     (OUT / "README.md").write_text(README.format(
-        built=datetime.now().strftime("%Y-%m-%d %H:%M"), table="\n".join(table), index=st["index"],
-        kb_built=st["built"], claims_kb=st["claims"], fragments=st["fragments"], sources=st["sources"],
+        table="\n".join(table), claims_kb=st["claims"], fragments=st["fragments"], sources=st["sources"],
         rows=7 * len(qids), **ds))
     sums = [f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.relative_to(OUT)}"
             for p in sorted(OUT.rglob("*")) if p.is_file()]

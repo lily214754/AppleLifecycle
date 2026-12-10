@@ -1,8 +1,8 @@
-# Web review brief — authoritative-source support for remaining unsupported claims (2026-11-04)
+# Web review brief: checking unsupported claims against authoritative sources
 
-Owner (曹, 2026-11-04): 「允许你用网络review 进一步检查」. Two earlier steps left these claims unsupported: the first-pass
-judge (one designated source) and the evidence review (the KB evidence retrieved for the question). You now check each
-claim against the open web. The claims come from answers to apple-orchard questions; you are not told who wrote them.
+These claims were left unsupported by two earlier steps: the first judge (one source page) and the
+evidence review (the KB evidence found for the question). You now check each claim on the open web.
+The claims come from answers to apple-orchard questions; you are not told who wrote them.
 
 ## Input
 `packets/batch_NN.json`: a list of questions, each with `claims` = [{claim_id, claim, sentence}]. `claim` is the exact

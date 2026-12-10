@@ -81,9 +81,9 @@ The knowledge base is the public Hugging Face dataset
 
 ## Validation
 
-[Validation_Package_20261208](Validation_Package_20261208/README.md) contains the evaluation of the
-knowledge base: the benchmark questions and reference answers, what each system was asked, how
-answers were scored, and the results for every system. The results table is in its README.
+[Validation_Package](Validation_Package/README.md) has everything used to test the knowledge base:
+the benchmark questions and reference answers, what each system was asked, how answers were scored,
+and every system's results. The results table is in its README.
 
 ---
 

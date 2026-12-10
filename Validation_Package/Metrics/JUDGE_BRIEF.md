@@ -1,4 +1,4 @@
-# Lane A A/B judge brief — one first answer per packet, v3 rule (2026-10-28)
+# Judge brief: one answer per packet
 
 You judge ONE answer to ONE eApple question. Packets are blind: you are not told which system wrote the
 answer, and you must not try to guess. Judge every packet by the same standard.
@@ -12,8 +12,7 @@ Packet fields: `blind_id`, `original_question`, `gold_atoms` (id, role core|deta
 1. Split the answer into atomic claims. `quote` = an EXACT substring of `answer` (copy it, do not
    retype). One claim per distinct proposition; a key may not be reused for a different proposition.
    Make each quote a whole clause that names its subject where the answer does — do not cut the
-   subject off (added 2026-10-28 after e016/e022: SS embeds the quotes, so a subject-less quote lowers
-   SS with the answer unchanged; e016/e022 were judged before this line, both arms alike).
+   subject off (SS embeds the quotes, so a quote without its subject lowers SS).
 2. Verdict for each claim:
    - `EXCLUDED` — outside the apple-knowledge denominator (non-apple facts, catalogue/database
      listings, institution history, other crops, human health; records tied to a place or date;
