@@ -310,6 +310,8 @@ function showOperationReferences(refs, summary, items) {
   const pageNumbers = page => page.replace(/^p\.\s*/, '');
   const firstNumber = page => parseFloat((pageNumbers(page).match(/\d+/) || ['1e9'])[0]);
   const coverNote = (ref, item) => {
+      // A note the 2026-12-10 citation check found the page does not support is not shown.
+      if (ref.hide_cover_note) return '';
       const note = String(ref.note || '').split(' — ').slice(1).join(' — ').trim();
       const page = cleanPage(ref);
       const descriptive = /[a-z]{4,}/i.test(page.replace(/^(p\.|pp\.|page)\s*/i, ''));

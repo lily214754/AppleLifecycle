@@ -26,11 +26,27 @@ function correctItem(stage, item) {
     return out;
 }
 
+// "What this page covers" notes the page does not support: hidden for that one source page.
+const badNotes = new Set(data.bad_notes || []);
+const coverText = (ref, item) => {
+    const note = String(ref.note || '').split(' — ').slice(1).join(' — ').trim();
+    const page = String(ref.page_number || '').trim();
+    const descriptive = /[a-z]{4,}/i.test(page.replace(/^(p\.|pp\.|page)\s*/i, ''));
+    return note || (descriptive ? '' : (item.page_summary || ''));
+};
+const markNotes = item => ({ ...item, references: (item.references || []).map(ref => {
+    const t = coverText(ref, item);
+    return t && badNotes.has(`${norm(ref.link)}|${norm(ref.page_number)}|${norm(t)}`) ? { ...ref, hide_cover_note: true } : ref;
+}) });
+// Card headlines the cited pages do not support: replaced by a checked rewrite.
+const headlines = new Map(Object.entries(data.headlines || {}));
+const headKey = (stage, op) => [stage, op.section, op.subsection, op.summary].map(norm).join('|');
+
 function applyCitationCorrections(stage, ops) {
     const out = [];
     for (const op of ops || []) {
         if (!Array.isArray(op.items)) { out.push(op); continue; }
-        const items = op.items.map(item => correctItem(stage, item)).filter(Boolean);
+        const items = op.items.map(item => correctItem(stage, item)).filter(Boolean).map(markNotes);
         if (!items.length) continue;
         const seen = new Set();
         const references = [];
@@ -38,7 +54,8 @@ function applyCitationCorrections(stage, ops) {
             const id = JSON.stringify(ref);
             if (!seen.has(id)) { seen.add(id); references.push(ref); }
         }
-        out.push({ ...op, items, references });
+        const head = headlines.get(headKey(stage, op));
+        out.push({ ...op, ...(head !== undefined ? { summary: head } : {}), items, references });
     }
     return out;
 }
