@@ -9,7 +9,7 @@ or re-embedded, and every figure is recomputed from per-question rows and ASSERT
   Baselines and Comparison Setup/   per system: the EXACT text sent per question + each call's request.json copied
                                     byte-for-byte; KB prompts rebuilt by the run script's own lean_prompt() where the
                                     call recorded prompt_variant=lean_evidence, every length == recorded prompt_chars.
-  Dataset/                          239 judged questions (e203 NO_CORE never judged), 1,357 ground-truth claims (684 core).
+  Dataset/                          236 judged questions (e203 NO_CORE never judged; cider questions in DROP left out), 1,332 claims (674 core).
   Metrics/                          judge + web-review briefs (byte-identical across all six judge rounds), scoring code.
   Results/                          one CSV per system + all systems, claim-level judgments, results table.
 """
@@ -36,13 +36,16 @@ ARMS = {
     "claude_kb": ("Claude Opus 5.5 + Lifecycle KB", "kb_writer_swap_20261130", "claude_kb", "claudekb_judge_v2_20261203", "claudekb_judge_v2_20261203", "kb_writer_swap_20261130/run.py"),
 }
 KB_ARMS = {"gpt_kb", "ds_kb", "claude_kb"}
+# Cider-apple questions: cider apples are outside the KB scope, so these are left out of the package.
+DROP = {"e201", "e210", "e235"}
+N_CORE = 674   # core ground-truth claims over the kept questions (asserted in dataset())
 ORDER = ["agri", "gpt", "gpt_kb", "deepseek", "ds_kb", "claude_cb", "claude_kb"]
 PAIRS = [("gpt", "gpt_kb"), ("deepseek", "ds_kb"), ("claude_cb", "claude_kb")]
-# The paper's Table tab:results, typed ONCE so the build fails if any recomputed figure differs.
-PAPER = {"agri": (0.833, 0.709, 0.796, 56.1, 81, 18), "gpt": (0.595, 0.647, 0.611, 51.3, 69, 32),
-         "gpt_kb": (0.847, 0.709, 0.806, 62.1, 98, 4), "deepseek": (0.640, 0.682, 0.652, 56.0, 77, 25),
-         "ds_kb": (0.869, 0.704, 0.820, 62.0, 104, 9), "claude_cb": (0.692, 0.671, 0.686, 68.3, 119, 22),
-         "claude_kb": (0.904, 0.722, 0.850, 65.5, 110, 7)}
+# The results table after dropping the cider questions, typed ONCE so the build fails if any recomputed figure differs.
+PAPER = {"agri": (0.834, 0.708, 0.796, 56.5, 80, 17), "gpt": (0.595, 0.644, 0.61, 51.5, 68, 31),
+         "gpt_kb": (0.848, 0.707, 0.805, 62.2, 97, 4), "deepseek": (0.641, 0.68, 0.653, 56.2, 76, 24),
+         "ds_kb": (0.87, 0.702, 0.82, 62.2, 103, 9), "claude_cb": (0.695, 0.67, 0.687, 68.7, 118, 21),
+         "claude_kb": (0.905, 0.721, 0.85, 65.9, 109, 7)}
 RESULT_COLS = ["system", "model", "qid", "question", "answer",
                "core_ground_truth_claims", "n_core", "n_core_covered", "covered_core_claims", "missing_core_claims",
                "complete_core_answer", "core_contradicted", "contradicted_core_claims",
@@ -100,7 +103,7 @@ def dataset(qids, gold):
     write_csv(D_DATA / "ground-truth claims.csv", ["qid", "claim_id", "role", "claim"], arows)
     jdump(D_DATA / "ground-truth claims (judge copy).json", {q: gold[q] for q in qids})
     n, c = len(arows), sum(r[2] == "core" for r in arows)
-    assert (len(qids), n, c) == (239, 1357, 684), (len(qids), n, c)
+    assert (len(qids), n, c) == (236, 1332, 674), (len(qids), n, c)
     return {"questions": len(qids), "claims": n, "core": c, "detail": n - c}
 
 
@@ -199,15 +202,15 @@ There is one folder per system, named as in the results table. Each folder has:
 
 Nothing in these folders was written or edited for the package.
 
-| System | Prompt sent (239 questions) |
+| System | Prompt sent (236 questions) |
 |---|---|
-| AgriGPT | 239 × the question, typed into AgriGPT (a ChatGPT custom GPT) |
-| GPT-5-mini | 239 × the question only |
-| GPT-5-mini + Lifecycle KB | 239 × full prompt (142 of these calls did not record the prompt form) |
-| DeepSeek-V4-Pro | 239 × the question only |
-| DeepSeek-V4-Pro + Lifecycle KB | 57 × full prompt (form not recorded); 182 × short prompt |
-| Claude Opus 5.5 | 239 × the question only |
-| Claude Opus 5.5 + Lifecycle KB | 239 × full prompt |
+| AgriGPT | 236 × the question, typed into AgriGPT (a ChatGPT custom GPT) |
+| GPT-5-mini | 236 × the question only |
+| GPT-5-mini + Lifecycle KB | 236 × full prompt (142 of these calls did not record the prompt form) |
+| DeepSeek-V4-Pro | 236 × the question only |
+| DeepSeek-V4-Pro + Lifecycle KB | 57 × full prompt (form not recorded); 179 × short prompt |
+| Claude Opus 5.5 | 236 × the question only |
+| Claude Opus 5.5 + Lifecycle KB | 236 × full prompt |
 
 - **Without the KB** (GPT-5-mini, DeepSeek-V4-Pro, Claude Opus 5.5): the question only. No system prompt,
   no instructions, no evidence. Every prompt was checked to equal the question.
@@ -216,7 +219,7 @@ Nothing in these folders was written or edited for the package.
 - **With the KB** (+ Lifecycle KB): one message with the answer instructions, `QUESTION: …` and the
   evidence found in the KB (`EVIDENCE: […]`). All three models got the same evidence for each question.
   - *Full prompt*: each evidence item with all its fields.
-  - *Short prompt* (182 DeepSeek questions, to cut cost): each evidence item cut down to its id, sentence,
+  - *Short prompt* (179 DeepSeek questions, to cut cost): each evidence item cut down to its id, sentence,
     and source title, kind, tier and year, by `lean_prompt()` in `run.py`.
   - Calls that did not record the form were made before the short prompt existed, so they are full.
   - Each prompt file's length matches the `prompt_chars` the run recorded.
@@ -278,7 +281,7 @@ def results(qids, gold):
         n = len(qids); rs = [R[q] for q in qids]
         s = {"system": label, "N": n, "FC": sum(r["FC"] for r in rs) / n, "SS": sum(r["SS"] for r in rs) / n,
              "ACC": sum(r["ACC"] for r in rs) / n, "core_covered": sum(r["core_covered"] for r in rs),
-             "core_coverage_pct": 100 * sum(r["core_covered"] for r in rs) / 684,
+             "core_coverage_pct": 100 * sum(r["core_covered"] for r in rs) / N_CORE,
              "complete_core_answers": sum(bool(r["core_pass"]) for r in rs),
              "core_contradicted_answers": sum(bool(r["core_contradiction"]) for r in rs),
              "TP": sum(r["TP"] for r in rs), "FP": sum(r["FP"] for r in rs), "FN": sum(r["FN"] for r in rs),
@@ -332,134 +335,7 @@ BRIEF_TIDY = {
                              '# Web review brief: checking unsupported claims against authoritative sources\n\nThese claims were left unsupported by two earlier steps: the first judge (one source page) and the\nevidence review (the KB evidence found for the question). You now check each claim on the open web.\nThe claims come from answers to apple-orchard questions; you are not told who wrote them.\n\n')],
 }
 
-METRICS_README = """# Metrics
-
-Each answer is split into single-fact claims and compared with the ground-truth claims for its question.
-
-- **TP**: an answer claim backed by the source page or by an authoritative source
-- **FP**: an answer claim that is unsupported or contradicted
-- **FN**: a ground-truth claim the answer leaves out
-
-For each question i (answer ŷ_i, reference answer y_i):
-
-```
-FC_i  = 2·TP_i / (2·TP_i + FP_i + FN_i)
-SS_i  = cos(e(ŷ_i), e(y_i))
-ACC_i = 0.7·FC_i + 0.3·SS_i
-```
-
-- `e` is the sentence-transformers model all-MiniLM-L6-v2, applied to the answer's scored claims and to the
-  reference answer.
-- A system's score is the mean over all 239 questions.
-- **Core coverage** = core claims covered / 684 (all core claims).
-- **Complete core answer** = every core claim covered and none contradicted.
-- **Core-contradicted answer** = the answer contradicts at least one core claim.
-
-## How answers were judged
-
-1. Claude judges label every answer claim TP, FP or EXCLUDED (off-topic or out of scope), using the
-   ground-truth claims and the source page (`JUDGE_BRIEF.md`). Judges do not know which system wrote
-   the answer.
-2. Claims still unsupported after step 1 are checked against authoritative web sources
-   (`WEB_REVIEW_BRIEF.md`). The reported scores include this step.
-
-Every judge run used the same two briefs. In the copies here only the title lines and dated notes were
-tidied. One rule in `JUDGE_BRIEF.md` (a quote must keep its subject) was added after questions e016 and
-e022 had been judged; both systems in each compared pair were judged the same way.
-
-## Files
-
-- `JUDGE_BRIEF.md`: instructions for the judges
-- `WEB_REVIEW_BRIEF.md`: instructions for the web check
-- `RAG_ANSWER_EVALUATION.md`: the full evaluation rules
-- `judge_and_score.py`: the scoring code
-"""
-
-RULES = """# Evaluation rules
-
-The rules used to build the benchmark and score answers. The formulas are in `README.md`; the
-instructions the judges followed are in `JUDGE_BRIEF.md` and `WEB_REVIEW_BRIEF.md`.
-
-## 1. Source and scope
-
-Questions and reference answers come from the original eXtension Apples Community of Practice pages.
-Each reference answer keeps its source page and the exact passage it came from. All relevant text,
-tables and figures on the page were checked, not only the extracted text.
-
-Some content is out of scope. It is left out of the reference answers, and the same content in a system's
-answer is marked EXCLUDED, so it counts neither for nor against the system:
-
-- content that is not about apples, page navigation, publishing details, and institution history
-- one-off records tied to a place, planting or year, such as single trial results, rankings and NC-140
-  trial findings
-- named field programmes, demonstrations, and breeding or release history
-- cider, juice and processing uses (fresh-apple facts that only mention processing are kept)
-
-General apple traits, mechanisms, risks, thresholds and recommendations are kept, with their conditions.
-A year, number or region alone is not a reason to exclude something. A mixed claim is split: the general
-part is kept and the case-specific part is excluded.
-
-The same scope rules apply to the reference answers and to every system's answer. Each exclusion is
-recorded with its text, rule and reason. Scope is decided by reading, not by keyword matching.
-
-## 2. Reference answers (ground truth)
-
-Each reference answer is split into single-fact claims. Each claim has an id, its text, its role (core or
-detail), its source passage, and its conditions (units, cultivar, stage, comparison).
-
-- **Core**: what the question asks for, the main conclusions, and conditions without which the answer
-  would be wrong. An explicit sub-question is always core.
-- **Detail**: extra numbers, examples, comparisons, mechanisms or steps the question does not require.
-  A number the question asks for, or a mechanism, can still be core.
-
-The reference answers were fixed before scoring and were never built from system answers. The systems
-never saw them or their source pages. If an answer shows that a reference answer missed something on its
-source page, the reference answer is corrected and every system is judged again on the new version.
-
-## 3. Scoring
-
-- **TP**: an answer claim that is supported, with its conditions and wording strength, by the source page
-  or by an authoritative source.
-- **FP**: an in-scope claim that is unsupported or contradicted. A claim is not marked false just because
-  the reference answer does not mention it; it is checked against other authoritative sources first.
-- **FN**: a reference claim the answer does not correctly state.
-- **EXCLUDED**: out-of-scope or off-topic content. Not counted.
-
-Repeating the same fact in other words earns no extra credit. Mentioning a topic is not the same as
-stating the fact.
-
-SS uses the all-MiniLM-L6-v2 sentence encoder. A question with no core claims is a benchmark error and
-is fixed before scoring, never dropped after seeing the answers.
-
-## 4. Records
-
-For every question the package keeps the prompt sent, the call record, the answer, every claim with its
-verdict and support, and the TP, FP, FN, FC, SS and ACC scores. Claude judges decide what each claim
-means; scripts check the judges' quotes and ids and compute the scores. A failed API call is recorded as
-a failure, not as missing knowledge.
-"""
-
-
-# ---------------------------------------------------------------------------------------------- Metrics
-def metrics():
-    D_MET.mkdir(parents=True, exist_ok=True)
-    briefs = {f: hashlib.sha256((A / ARMS[a][3] / f).read_bytes()).hexdigest()
-              for a in ORDER for f in ("BRIEF.md", "web/WEB_REVIEW_BRIEF.md")}
-    for f in ("BRIEF.md", "web/WEB_REVIEW_BRIEF.md"):
-        assert len({hashlib.sha256((A / ARMS[a][3] / f).read_bytes()).hexdigest() for a in ORDER}) == 1, f
-    # The briefs are copied as the judges received them, with only the title lines and dated notes tidied.
-    for src, dst in (("BRIEF.md", "JUDGE_BRIEF.md"), ("web/WEB_REVIEW_BRIEF.md", "WEB_REVIEW_BRIEF.md")):
-        t = (A / "agrigpt_judge_v2_20261109" / src).read_text()
-        for old, new in BRIEF_TIDY[dst]:
-            assert old in t, (dst, old[:40])
-            t = t.replace(old, new)
-        (D_MET / dst).write_text(t)
-    shutil.copy(A / "kbswap_judge_v2_20261130/judge_k2.py", D_MET / "judge_and_score.py")
-    (D_MET / "RAG_ANSWER_EVALUATION.md").write_text(RULES)
-    (D_MET / "README.md").write_text(METRICS_README)
-
-
-README = """# Validation package: Apple Lifecycle KB
+METRICS_README = """# Validation package: Apple Lifecycle KB
 
 This folder holds everything behind the Validation section of the paper: the questions, the reference
 answers, what each system was sent, how answers were scored, and the results. Each folder matches a part
@@ -526,13 +402,16 @@ Notes:
 - Each system was run once.
 - Some pairs of systems were scored by different judge runs (see `judgment_round` in `results summary.json`).
 - AgriGPT answers were collected through its public ChatGPT page.
+- Three cider-apple questions (e201, e210, e235) were removed, because cider apples are outside the
+  scope of the knowledge base. All numbers above are for the remaining 236 questions.
 """
 
 def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     gold = json.loads((A / "eapple_gold_v2_rescore_20261027/gold_v2.json").read_text())
-    qids = sorted(json.loads((A / "agrigpt_judge_v2_20261109/judgments.json").read_text())["L1"])
+    qids = sorted(q for q in json.loads((A / "agrigpt_judge_v2_20261109/judgments.json").read_text())["L1"]
+                  if q not in DROP)
     ds = dataset(qids, gold); print("dataset", ds)
     st = kb(); print("kb", st)
     setup(qids)

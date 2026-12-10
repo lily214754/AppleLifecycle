@@ -16,8 +16,8 @@ ACC_i = 0.7·FC_i + 0.3·SS_i
 
 - `e` is the sentence-transformers model all-MiniLM-L6-v2, applied to the answer's scored claims and to the
   reference answer.
-- A system's score is the mean over all 239 questions.
-- **Core coverage** = core claims covered / 684 (all core claims).
+- A system's score is the mean over all 236 questions.
+- **Core coverage** = core claims covered / 674 (all core claims).
 - **Complete core answer** = every core claim covered and none contradicted.
 - **Core-contradicted answer** = the answer contradicts at least one core claim.
 
