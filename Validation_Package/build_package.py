@@ -81,10 +81,27 @@ def model_of(req, call):
 
 
 # ---------------------------------------------------------------------------------------------- Dataset
-# The eApples PDF each question was written from, as recorded in the two question banks.
-SOURCE_PDF = {q["qid"]: q["source"]["filename"]
-              for f in ("question200.json", "question_ext48_20261027.json")
-              for q in json.loads((ROOT / "evaluation/eapple_pdf/bank" / f).read_text())}
+def page_url(q):
+    """The eApples web page a question was written from: the link in its saved copy whose address matches the
+    page title (the saved copies also link to other pages, authors and share buttons)."""
+    import difflib, re, unicodedata                                     # noqa: PLC0415
+    from urllib.parse import parse_qs, urlparse                         # noqa: PLC0415
+    import fitz                                                          # noqa: PLC0415  PyMuPDF
+    src = BANK[q]["source"]
+    slug = lambda t: re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode()
+                            .lower().replace("&", "").replace("'", "").replace("\u2019", "")).strip("-")
+    cands = []
+    for page in fitz.open(src["source_path"]):
+        for link in page.get_links():
+            u = link.get("uri") or ""
+            for v in [u] + [x for k in ("u", "url") for x in parse_qs(urlparse(u).query).get(k, [])]:
+                path = urlparse(v).path.strip("/")
+                if "apples.extension.org" in urlparse(v).netloc and path and "/" not in path \
+                        and not path.startswith(("author", "category", "tag", "wp-")):
+                    cands.append(v.split("#")[0].split("?")[0])
+    want = slug(src["filename"][:-4])
+    return max(dict.fromkeys(cands),
+               key=lambda u: difflib.SequenceMatcher(None, want, urlparse(u).path.strip("/")).ratio())
 
 
 BANK = {q["qid"]: q for f in ("question200.json", "question_ext48_20261027.json")
@@ -106,21 +123,16 @@ def source_passages(q, g):
 
 
 def dataset(qids, gold):
-    sys.path.insert(0, str(A / "eapple_embed_ab_20261026"))
-    import judge_io                                                     # noqa: PLC0415  source page text
     qrows, arows = [], []
-    (D_DATA / "eApples source pages").mkdir(parents=True, exist_ok=True)
     for q in qids:
         g = gold[q]
-        src = judge_io.source_text(q)
-        name = SOURCE_PDF[q]          # from the question bank; reviewed page texts carry no "SOURCE:" header line
-        (D_DATA / "eApples source pages" / f"{q}.txt").write_text(src)
+        name = page_url(q)
         core = [a for a in g["atoms"] if a["role"] == "core"]
         qrows.append([q, g["question"], name, g["gold_answer"], "\n\n".join(source_passages(q, g)), len(g["atoms"]),
                       len(core)])
         arows += [[q, a["id"], a["role"], a["text"]] for a in g["atoms"]]
     write_csv(D_DATA / "eApples benchmark questions.csv",
-              ["qid", "question", "eapples_source_page", "reference_answer", "source_passages", "n_ground_truth_claims",
+              ["qid", "question", "eapples_page_url", "reference_answer", "source_passages", "n_ground_truth_claims",
                "n_core"], qrows)
     write_csv(D_DATA / "ground-truth claims.csv", ["qid", "claim_id", "role", "claim"], arows)
     jdump(D_DATA / "ground-truth claims (judge copy).json", {q: gold[q] for q in qids})
@@ -516,16 +528,16 @@ What each system was sent for each question. See its README.
 
 ## Dataset/
 
-- `eApples benchmark questions.csv`: {questions} questions. For each: the eApples PDF it was written from, the reference
-  answer, and `source_passages`, the original PDF text the reference answer is based on.
-  - The reference answers were written from the PDF, not copied from it. They are what the systems were scored
-    against, so they are kept exactly as used.
-  - `source_passages` is the PDF text, unchanged. Some passages keep PDF text-extraction glitches: letter pairs
-    like "fi" shown as another character (`speciCc` = specific), bullet marks (►), or a figure caption inside a
-    sentence.
+- `eApples benchmark questions.csv`: {questions} questions from 232 eApples web pages (a few pages have more than one
+  question). For each: the page it was written from (`eapples_page_url`), the reference answer, and
+  `source_passages`, the original page text the reference answer is based on.
+  - The reference answers were written from the page, not copied from it. They are what the systems were
+    scored against, so they are kept exactly as used.
+  - `source_passages` is the page text, unchanged. It was taken from a saved copy of each page, so some
+    passages keep text-extraction glitches: letter pairs like "fi" shown as another character
+    (`speciCc` = specific), bullet marks (►), or a figure caption inside a sentence.
 - `ground-truth claims.csv`: the reference answers split into {claims:,} single-fact claims ({core} core, {detail} detail).
   Core claims are the ones a correct answer must contain; detail claims are extra.
-- `eApples source pages/<qid>.txt`: the full text of each question's PDF page.
 
 ## Results/
 
