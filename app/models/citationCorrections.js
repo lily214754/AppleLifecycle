@@ -1,0 +1,46 @@
+// Corrections from the 2026-12-10 citation check (every source the portal shows was opened and read).
+// Applied LAST, to what the stage endpoint would otherwise serve:
+//   - a source whose link is broken, is not a link, or whose page does not contain the item is removed;
+//   - an item with no valid source left is hidden (it is listed in the data file, so it can come back);
+//   - an item whose text said more than its sources is shown with rewritten text that only says what they say.
+// A card keeps the sources of the items it still shows; a card with no item left is not shown.
+// Data: app/data/citationCorrections.json (built from the check, not hand-edited).
+const data = require('../data/citationCorrections.json');
+
+const norm = s => String(s || '').replace(/\s+/g, ' ').trim().toLowerCase();
+const itemKey = (stage, item) => [stage, item.subsection, item.summary, item.description].map(norm).join('|');
+const refKey = ref => `${norm(ref.link)}|${norm(ref.page_number)}`;
+
+const byItem = new Map(Object.entries(data.items || {}));
+
+function correctItem(stage, item) {
+    const fix = byItem.get(itemKey(stage, item));
+    if (!fix) return item;
+    if (fix.hide) return null;
+    const drop = new Set(fix.drop_refs || []);
+    const references = (item.references || []).filter(ref => !drop.has(refKey(ref)));
+    if (!references.length) return null;
+    const out = { ...item, references };
+    if (fix.summary !== undefined) out.summary = fix.summary;
+    if (fix.description !== undefined) out.description = fix.description;
+    return out;
+}
+
+function applyCitationCorrections(stage, ops) {
+    const out = [];
+    for (const op of ops || []) {
+        if (!Array.isArray(op.items)) { out.push(op); continue; }
+        const items = op.items.map(item => correctItem(stage, item)).filter(Boolean);
+        if (!items.length) continue;
+        const seen = new Set();
+        const references = [];
+        for (const ref of items.flatMap(item => item.references || [])) {
+            const id = JSON.stringify(ref);
+            if (!seen.has(id)) { seen.add(id); references.push(ref); }
+        }
+        out.push({ ...op, items, references });
+    }
+    return out;
+}
+
+module.exports = { applyCitationCorrections, itemKey, refKey };

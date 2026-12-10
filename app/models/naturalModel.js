@@ -1,5 +1,6 @@
 const { mergeDiscoverabilityOperations } = require('./portalDiscoverability');
 const { applyCardPlacement } = require('./cardPlacement');
+const { applyCitationCorrections } = require('./citationCorrections');
 const { replaceOregonEditionOperations, replaceOregonEditionProtocol } = require('./oregonEditionReplacement');
 const { mergeSourceReviewOperations, enrichSourceReviewProtocol } = require('./sourceReview');
 const { mergeNewJerseyOperations, enrichNewJerseyProtocol } = require('./newJerseyGuide');
@@ -163,7 +164,8 @@ const rawOperationsByStageCode = async (stage_code) => {
   // Cards as the sources place them, then moved to the stage they were reviewed into
   // and given their one-line page summary (see cardPlacement.js).
   const getAllOperationByStageCode = async (stage_code) =>
-    applyCardPlacement(stage_code, await rawOperationsByStageCode(stage_code), rawOperationsByStageCode);
+    applyCitationCorrections(stage_code,
+      await applyCardPlacement(stage_code, await rawOperationsByStageCode(stage_code), rawOperationsByStageCode));
   
 
 
