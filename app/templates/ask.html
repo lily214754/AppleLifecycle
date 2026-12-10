@@ -62,17 +62,17 @@
     <form id="settingsForm">
       <label for="serverUrl">Answer server (optional)</label>
       <input id="serverUrl" placeholder="https://xxxx.trycloudflare.com" autocomplete="off">
-      <div class="row" style="margin-top:.7rem">
-        <div><label for="provider">Answer model</label>
-          <select id="provider" style="width:100%;font:inherit;font-size:15px;padding:.55rem;border:1px solid #ccc;border-radius:8px;background:#fff">
-            <option value="openai">OpenAI (GPT)</option><option value="anthropic">Anthropic (Claude)</option>
-          </select></div>
-        <div><label for="modelName">Model name</label><input id="modelName" placeholder="gpt-5-mini" autocomplete="off"></div>
-      </div>
-      <label for="openaiKey" style="margin-top:.7rem">OpenAI API key</label>
+      <label for="openaiKey" style="margin-top:.7rem">API key</label>
       <input id="openaiKey" type="password" placeholder="sk-…" autocomplete="off">
-      <label for="anthropicKey" style="margin-top:.7rem">Anthropic API key (for Claude only)</label>
-      <input id="anthropicKey" type="password" placeholder="sk-ant-…" autocomplete="off">
+      <div class="row" style="margin-top:.7rem">
+        <div><label for="modelPick">Model</label>
+          <select id="modelPick" style="width:100%;font:inherit;font-size:15px;padding:.55rem;border:1px solid #ccc;border-radius:8px;background:#fff">
+            <option value="gpt-5-mini">gpt-5-mini (default)</option><option value="gpt-5">gpt-5</option>
+            <option value="gpt-4.1-mini">gpt-4.1-mini</option><option value="gpt-4.1">gpt-4.1</option>
+            <option value="other">Other…</option>
+          </select></div>
+        <div id="modelOtherBox" class="hidden"><label for="modelName">Model name</label><input id="modelName" placeholder="model name" autocomplete="off"></div>
+      </div>
       <div class="actions"><button type="submit">Save</button><button type="button" class="ghost" id="settingsClose">Close</button>
         <button type="button" class="ghost" id="clearKeys">Forget my keys</button>
         <span class="status" id="settingsStatus"></span></div>
@@ -126,7 +126,7 @@ async function call(path, body) {
   const headers = { 'content-type': 'application/json', 'x-applemind-auth': AUTH };
   const own = localStorage.getItem('answerServer') || '';
   if (own) headers['x-answer-server'] = own;
-  for (const [k, h] of [['openaiKey', 'x-openai-key'], ['anthropicKey', 'x-anthropic-key'],
+  for (const [k, h] of [['openaiKey', 'x-openai-key'],
                         ['answerProvider', 'x-answer-provider'], ['answerModel', 'x-answer-model']]) {
     const v = localStorage.getItem(k); if (v) headers[h] = v;
   }
@@ -264,8 +264,7 @@ function renderTurn(tid, question, answer, claims, selected, state) {
 // Plain words for the errors a visitor can fix themselves.
 function friendlyError(e) {
   const t = String(e || '');
-  if (/OPENAI_API_KEY is not set/.test(t)) return 'No OpenAI API key. Open Settings (top right) and enter your OpenAI API key.';
-  if (/ANTHROPIC_API_KEY/.test(t)) return 'No Anthropic API key. Open Settings and enter your Anthropic API key, or choose OpenAI.';
+  if (/OPENAI_API_KEY is not set/.test(t)) return 'No API key. Open Settings (top right) and enter your API key.';
   if (/Incorrect API key|invalid_api_key|invalid x-api-key|authentication_error|HTTP 401/i.test(t)) return 'Your API key was not accepted. Check it in Settings (top right).';
   if (/insufficient_quota|exceeded your current quota|credit balance/i.test(t)) return 'Your API account has no credit left. Add credit with your model provider, or use another key.';
   if (/model_not_found|does not exist|not_found_error|HTTP 404/i.test(t)) return 'That model name was not found. Check the model name in Settings.';
@@ -322,28 +321,36 @@ $('askForm').addEventListener('submit', async (ev) => {
   }
 });
 
+// Older visits could pick another provider; this page now offers one key and a model list.
+if (localStorage.getItem('answerProvider') === 'anthropic') {
+  ['answerProvider', 'answerModel', 'anthropicKey'].forEach(k => localStorage.removeItem(k));
+}
 function needKey() {
-  if (!localStorage.getItem('openaiKey')) return true;
-  return localStorage.getItem('answerProvider') === 'anthropic' && !localStorage.getItem('anthropicKey');
+  return !localStorage.getItem('openaiKey');
 }
 function openSettings(msg) {
   fillSettings();
   $('settingsBox').classList.remove('hidden');
   if (msg) $('settingsStatus').innerHTML = '<span class="err">' + msg + '</span>';
-  $(localStorage.getItem('openaiKey') ? 'anthropicKey' : 'openaiKey').focus();
+  $('openaiKey').focus();
 }
 function fillSettings() {
   $('serverUrl').value = localStorage.getItem('answerServer') || ''; $('settingsStatus').textContent = '';
-  $('provider').value = localStorage.getItem('answerProvider') || 'openai';
-  $('modelName').value = localStorage.getItem('answerModel') || '';
+  const m = localStorage.getItem('answerModel') || 'gpt-5-mini';
+  const listed = [...$('modelPick').options].some(o => o.value === m && m !== 'other');
+  $('modelPick').value = listed ? m : 'other'; $('modelName').value = listed ? '' : m;
+  $('modelOtherBox').classList.toggle('hidden', listed);
   $('openaiKey').value = localStorage.getItem('openaiKey') || '';
-  $('anthropicKey').value = localStorage.getItem('anthropicKey') || '';
 }
+$('modelPick').addEventListener('change', () => {
+  const other = $('modelPick').value === 'other';
+  $('modelOtherBox').classList.toggle('hidden', !other); if (other) $('modelName').focus();
+});
 $('settingsLink').addEventListener('click', (ev) => { ev.preventDefault(); fillSettings(); $('settingsBox').classList.toggle('hidden'); });
 $('settingsClose').addEventListener('click', () => $('settingsBox').classList.add('hidden'));
 $('clearKeys').addEventListener('click', () => {
   ['openaiKey', 'anthropicKey', 'answerProvider', 'answerModel'].forEach(k => localStorage.removeItem(k));
-  $('openaiKey').value = ''; $('anthropicKey').value = ''; $('provider').value = ''; $('modelName').value = '';
+  $('openaiKey').value = ''; $('modelName').value = ''; $('modelPick').value = 'gpt-5-mini'; $('modelOtherBox').classList.add('hidden');
   $('settingsStatus').textContent = 'Keys removed from this browser.';
 });
 $('settingsForm').addEventListener('submit', async (ev) => {
@@ -352,10 +359,12 @@ $('settingsForm').addEventListener('submit', async (ev) => {
   if (v && !/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(v)) {
     $('settingsStatus').innerHTML = '<span class="err">Use the address your server printed: https://xxxx.trycloudflare.com</span>'; return; }
   if (v) localStorage.setItem('answerServer', v); else localStorage.removeItem('answerServer');
-  const model = $('modelName').value.trim();
+  const model = $('modelPick').value === 'other' ? $('modelName').value.trim() : $('modelPick').value;
+  if (!model) { $('settingsStatus').innerHTML = '<span class="err">Enter a model name.</span>'; return; }
   if (model && !/^[A-Za-z0-9._:-]{1,64}$/.test(model)) { $('settingsStatus').innerHTML = '<span class="err">Model name: letters, digits and . _ : - only</span>'; return; }
-  for (const [k, val] of [['answerProvider', $('provider').value], ['answerModel', model],
-                          ['openaiKey', $('openaiKey').value.trim()], ['anthropicKey', $('anthropicKey').value.trim()]]) {
+  localStorage.removeItem('anthropicKey');
+  for (const [k, val] of [['answerProvider', 'openai'], ['answerModel', model],
+                          ['openaiKey', $('openaiKey').value.trim()]]) {
     if (val) localStorage.setItem(k, val); else localStorage.removeItem(k);
   }
   $('settingsStatus').textContent = 'Checking…';
