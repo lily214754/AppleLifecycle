@@ -5,6 +5,7 @@
 //   - an item whose text said more than its sources is shown with rewritten text that only says what they say.
 // A card keeps the sources of the items it still shows; a card with no item left is not shown.
 // Data: app/data/citationCorrections.json (built from the check, not hand-edited).
+//   - a source name that names something other than what its link opens is replaced (source_names).
 const data = require('../data/citationCorrections.json');
 
 const norm = s => String(s || '').replace(/\s+/g, ' ').trim().toLowerCase();
@@ -42,7 +43,24 @@ const markNotes = item => ({ ...item, references: (item.references || []).map(re
 const headlines = new Map(Object.entries(data.headlines || {}));
 const headKey = (stage, op) => [stage, op.section, op.subsection, op.summary].map(norm).join('|');
 
+// Source names that do not name what their link opens (checked 2026-12-11): the link is kept, the name shown
+// becomes the name the linked page gives itself. Keyed by link + old name, so a name stays where it is right.
+const sourceNames = new Map(Object.entries(data.source_names || {}));
+const renameRef = ref => {
+    if (!ref || !ref.link) return ref;
+    const to = sourceNames.get(`${norm(ref.link)}|${norm(ref.third_party_database)}`);
+    return to ? { ...ref, third_party_database: to } : ref;
+};
+const renameRefs = obj => (Array.isArray(obj.references) ? { ...obj, references: obj.references.map(renameRef) } : obj);
+
 function applyCitationCorrections(stage, ops) {
+    return correctOps(stage, ops).map(op => {
+        const o = renameRefs(op);
+        return Array.isArray(o.items) ? { ...o, items: o.items.map(renameRefs) } : o;
+    });
+}
+
+function correctOps(stage, ops) {
     const out = [];
     for (const op of ops || []) {
         if (!Array.isArray(op.items)) { out.push(op); continue; }
